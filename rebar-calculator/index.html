@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebar Calculator — How Much Rebar for a Slab? | BrickWise</title>
+<meta name="description" content="Free rebar calculator: how many bars, total length and weight of rebar your concrete slab needs, by bar size and spacing, with lap/waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/rebar-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Rebar Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/rebar-calculator/",
+      "description": "Calculate how many rebar bars, total length and weight a concrete slab needs, by bar size and spacing, with lap and waste allowance and estimated cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Rebar Calculator",
+          "item": "https://www.brickwisecalc.com/rebar-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much rebar do I need for a 20x20 slab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 20 by 20 foot slab with #4 bars at 12 inches on centre both ways needs 21 bars each way, 42 bars in total, 840 feet of bar, 561 lb net, or 617 lb with a 10 percent lap and waste allowance. At $0.60 per lb that is about $370."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size rebar should I use for a concrete slab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "#4 bar (1/2 inch diameter, 0.668 lb per foot) at 12 inches on centre is the usual choice for a 4 inch residential slab, patio or driveway. #3 bar (3/8 inch) suits light patios and footings, while #5 and #6 bars are for thicker slabs and heavier loads. Check your local code and your engineer's drawings — the bar size and spacing on a structural slab are not a DIY decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far apart should rebar be spaced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "12 inches on centre is the standard spacing for a residential slab. Use 6 inches on centre where the slab takes heavy loads, such as a driveway with trucks or a workshop floor, and 18 inches on centre only for light-duty work such as a garden path. Closer spacing adds bars and weight quickly — halving the spacing roughly doubles the steel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate rebar weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the total length of bar in feet by the weight per foot for the bar size: #3 is 0.376 lb per foot, #4 is 0.668 lb per foot, #5 is 1.043 lb per foot and #6 is 1.502 lb per foot (ASTM A615). So 840 feet of #4 bar weighs 840 × 0.668 = 561 lb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do rebar bars need to overlap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Where one bar ends and the next begins, the bars must lap — overlap — so the load transfers from one bar to the other. A common rule is a lap of about 40 bar diameters, which is 20 inches for #4 bar, and longer where the code or the engineer calls for it. The calculator's lap and waste allowance covers these overlaps plus cutting offcuts; bars are commonly sold in 20 foot lengths, so a slab longer than 20 feet will always need laps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is rebar or wire mesh better for a slab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rebar is stronger and holds its position in the slab better than wire mesh, which is often found pushed to the bottom where it does little good. Use rebar for driveways, garage floors and any slab that takes vehicle or heavy loads. Welded wire mesh is fine for a light patio or path, and is cheaper and faster to lay. Either way, the steel must sit in the middle of the slab on chairs or dobies, not on the ground."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/" aria-current="page">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Rebar Calculator</p>
+    <h1>Rebar Calculator — How Much Rebar for a Slab?</h1>
+    <p class="lede">Enter your slab size, bar size and spacing, and get the bars
+    each way, the total length and weight of steel, and the cost — with lap
+    and waste included.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ ASTM A615 bar weights</li>
+      <li>✓ Lap &amp; waste included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Rebar calculator">
+    <h2>Calculate your slab</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Slab size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="slabLength">Slab length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="slabLength" value="20" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="slabWidth">Slab width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="slabWidth" value="20" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Measure the finished slab area. The grid runs both ways,
+      so the length and width can be swapped without changing the result for a
+      rectangular slab.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bar size and spacing</legend>
+      <div class="field">
+        <label for="barSize">Bar size (ASTM A615)</label>
+        <select id="barSize">
+          <option value="b3">#3 — 3/8 in diameter, 0.376 lb/ft</option>
+          <option value="b4" selected>#4 — 1/2 in diameter, 0.668 lb/ft</option>
+          <option value="b5">#5 — 5/8 in diameter, 1.043 lb/ft</option>
+          <option value="b6">#6 — 3/4 in diameter, 1.502 lb/ft</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="spacing">Bar spacing (on centre)</label>
+        <select id="spacing">
+          <option value="6">6 in — heavy loads</option>
+          <option value="12" selected>12 in — standard slab</option>
+          <option value="18">18 in — light duty</option>
+        </select>
+        <span class="hint">Halving the spacing roughly doubles the steel, so
+        do not go closer than your engineer or local code calls for.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Lap, waste and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Lap &amp; waste allowance (%)</label>
+          <input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">10% covers bar laps and cutting offcuts. Raise it
+          for a slab longer than 20 ft, where every bar needs a lap.</span>
+        </div>
+        <div class="field">
+          <label for="pricePerLb">Cost per lb ($)</label>
+          <input type="number" id="pricePerLb" value="0.60" min="0" step="0.05" inputmode="decimal">
+          <span class="hint">Enter your supplier's quote per pound.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">617 lb</span><br>
+      of rebar to order, including lap &amp; waste</p>
+      <div class="result-line"><span>Bars along the length</span><span class="value" id="outBarsLength">21</span></div>
+      <div class="result-line"><span>Bars along the width</span><span class="value" id="outBarsWidth">21</span></div>
+      <div class="result-line"><span>Total bars</span><span class="value" id="outTotalBars">42</span></div>
+      <div class="result-line"><span>Total bar length</span><span class="value" id="outTotalLength">840 ft</span></div>
+      <div class="result-line"><span>Net weight</span><span class="value" id="outNetWeight">561 lb</span></div>
+      <div class="result-line"><span>Weight with waste</span><span class="value" id="outWeightWaste">617 lb (280 kg)</span></div>
+      <div class="result-line"><span>Slab area</span><span class="value" id="outArea">400 sq ft (37.16 m²)</span></div>
+      <div class="result-line"><span>Estimated rebar cost</span><span class="value" id="outCost">$370.34</span></div>
+      <p class="notice">Rebar cost only — concrete, chairs, ties and delivery
+      are extra. Bars are commonly sold in 20 ft lengths, so a slab longer
+      than 20 ft needs lapped joints. All figures are estimates; confirm
+      quantities with your supplier and your engineer.</p>
+    </div>
+  </section>
+
+  <p>Rebar is a grid, not a pile of steel: one set of bars runs the length of
+  the slab and another set runs the width, tied together where they cross. The
+  count in each direction is the slab dimension divided by the spacing, plus
+  one bar for the edge — so a 20 foot slab at 12 inch spacing needs 21 bars
+  each way, not 20. That extra edge bar is the one people forget, and it is
+  why a count worked out as "length divided by spacing" always comes up
+  short.</p>
+  <p>The weight follows from the bar size. Each size has a fixed weight per
+  foot under ASTM A615 — #3 at 0.376 lb/ft, #4 at 0.668 lb/ft, #5 at 1.043
+  lb/ft and #6 at 1.502 lb/ft — so the total weight is just the total length
+  of bar times the weight per foot. The lap and waste allowance then covers
+  the two things every real order needs: the overlaps where one bar ends and
+  the next begins, and the offcuts from cutting bars to length.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Bars per direction</strong> = floor(slab dimension ÷ spacing) + 1 — one bar at each edge, plus one every spacing interval between them.</p>
+    <p><strong>Total bars</strong> = bars along the length + bars along the width.</p>
+    <p><strong>Total length</strong> = (bars along the length × slab length) + (bars along the width × slab width).</p>
+    <p><strong>Net weight</strong> = total length × weight per foot for the bar size (#3: 0.376, #4: 0.668, #5: 1.043, #6: 1.502 lb/ft).</p>
+    <p><strong>Weight to order</strong> = net weight × (1 + lap &amp; waste %).</p>
+    <p><strong>Estimated cost</strong> = weight to order × price per lb.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 20 × 20 ft slab
+    with #4 bars at 12 in on centre needs floor(240 ÷ 12) + 1 = 21 bars across
+    the length and 21 bars across the width, 42 bars in total. 21 × 20 ft +
+    21 × 20 ft = 840 ft of bar. 840 × 0.668 = 561 lb net, and 561 × 1.10 =
+    617 lb with 10% lap and waste.</p>
+  </div>
+  <p>Two placement rules matter as much as the count. First, the steel must
+  sit in the middle of the slab — on chairs or dobies, held up off the
+  ground — because rebar lying on the soil does nothing; it needs concrete
+  all around it to work. Second, the lap: where one bar ends and the next
+  begins, overlap them by about 40 bar diameters (20 inches for #4 bar), and
+  tie the lap, or the load cannot pass from one bar to the other. On a slab
+  longer than 20 feet, every bar needs a lap, since bars are sold in 20 foot
+  lengths — that is when the 10% allowance earns its keep.</p>
+
+  <h2>Rebar weight per foot by bar size</h2>
+  <p>Weights below are the ASTM A615 nominal weights per foot. The bar number
+  is the diameter in eighths of an inch: #4 is 4/8 inch, or 1/2 inch.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Bar size</th><th>Diameter</th><th>Weight per foot</th><th>Weight per 20 ft bar</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>#3</td><td>3/8 in</td><td>0.376 lb/ft</td><td>7.52 lb</td></tr>
+        <tr><td>#4</td><td>1/2 in</td><td>0.668 lb/ft</td><td>13.36 lb</td></tr>
+        <tr><td>#5</td><td>5/8 in</td><td>1.043 lb/ft</td><td>20.86 lb</td></tr>
+        <tr><td>#6</td><td>3/4 in</td><td>1.502 lb/ft</td><td>30.04 lb</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How much rebar do I need for a 20x20 slab?</summary>
+      <p>A 20 by 20 foot slab with #4 bars at 12 inches on centre both ways
+      needs 21 bars each way, 42 bars in total, 840 feet of bar, 561 lb net,
+      or 617 lb with a 10 percent lap and waste allowance. At $0.60 per lb
+      that is about $370.</p>
+    </details>
+    <details>
+      <summary>What size rebar should I use for a concrete slab?</summary>
+      <p>#4 bar (1/2 inch diameter, 0.668 lb per foot) at 12 inches on centre
+      is the usual choice for a 4 inch residential slab, patio or driveway.
+      #3 bar (3/8 inch) suits light patios and footings, while #5 and #6
+      bars are for thicker slabs and heavier loads. Check your local code and
+      your engineer's drawings — the bar size and spacing on a structural
+      slab are not a DIY decision.</p>
+    </details>
+    <details>
+      <summary>How far apart should rebar be spaced?</summary>
+      <p>12 inches on centre is the standard spacing for a residential slab.
+      Use 6 inches on centre where the slab takes heavy loads, such as a
+      driveway with trucks or a workshop floor, and 18 inches on centre only
+      for light-duty work such as a garden path. Closer spacing adds bars and
+      weight quickly — halving the spacing roughly doubles the steel.</p>
+    </details>
+    <details>
+      <summary>How do you calculate rebar weight?</summary>
+      <p>Multiply the total length of bar in feet by the weight per foot for
+      the bar size: #3 is 0.376 lb per foot, #4 is 0.668 lb per foot, #5 is
+      1.043 lb per foot and #6 is 1.502 lb per foot (ASTM A615). So 840 feet
+      of #4 bar weighs 840 × 0.668 = 561 lb.</p>
+    </details>
+    <details>
+      <summary>Do rebar bars need to overlap?</summary>
+      <p>Yes. Where one bar ends and the next begins, the bars must lap —
+      overlap — so the load transfers from one bar to the other. A common rule
+      is a lap of about 40 bar diameters, which is 20 inches for #4 bar, and
+      longer where the code or the engineer calls for it. The calculator's lap
+      and waste allowance covers these overlaps plus cutting offcuts; bars
+      are commonly sold in 20 foot lengths, so a slab longer than 20 feet
+      will always need laps.</p>
+    </details>
+    <details>
+      <summary>Is rebar or wire mesh better for a slab?</summary>
+      <p>Rebar is stronger and holds its position in the slab better than wire
+      mesh, which is often found pushed to the bottom where it does little
+      good. Use rebar for driveways, garage floors and any slab that takes
+      vehicle or heavy loads. Welded wire mesh is fine for a light patio or
+      path, and is cheaper and faster to lay. Either way, the steel must sit
+      in the middle of the slab on chairs or dobies, not on the ground.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> — work out the concrete volume for the same slab.</li>
+      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> — block counts for the walls that sit on the slab.</li>
+      <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a> — footing widths, depths and reinforcement for a wall.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Bar sizes, spacing and lap
+  lengths are set by your local code and your engineer's drawings — always
+  confirm quantities with your supplier and your engineer before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var LB_PER_KG = 0.45359237;
+
+  var BAR_WEIGHTS = {
+    b3: { label: "#3", weight: 0.376 },
+    b4: { label: "#4", weight: 0.668 },
+    b5: { label: "#5", weight: 1.043 },
+    b6: { label: "#6", weight: 1.502 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("slabLength", 20);
+    var wid = readNum("slabWidth", 20);
+    var bar = BAR_WEIGHTS[$("barSize").value] || BAR_WEIGHTS.b4;
+    var spacingIn = parseFloat($("spacing").value);
+    if (!isFinite(spacingIn) || spacingIn <= 0) spacingIn = 12;
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 10;
+    if (wastePct > 50) wastePct = 50;
+    var price = parseFloat($("pricePerLb").value);
+    if (!isFinite(price) || price < 0) price = 0.60;
+
+    var lenFt, widFt, lenM, widM;
+    if (unit === "ft") {
+      lenFt = len; widFt = wid;
+      lenM = len * FT_TO_M; widM = wid * FT_TO_M;
+    } else {
+      lenM = len; widM = wid;
+      lenFt = len / FT_TO_M; widFt = wid / FT_TO_M;
+    }
+    var lenIn = lenFt * 12;
+    var widIn = widFt * 12;
+
+    var barsAlongLength = Math.floor(widIn / spacingIn) + 1; /* run parallel to length, spaced across the width */
+    var barsAlongWidth = Math.floor(lenIn / spacingIn) + 1;  /* run parallel to width, spaced across the length */
+    var totalBars = barsAlongLength + barsAlongWidth;
+    var totalLengthFt = barsAlongLength * lenFt + barsAlongWidth * widFt;
+    var netWeight = totalLengthFt * bar.weight;
+    var weightWithWaste = netWeight * (1 + wastePct / 100);
+    var weightKg = weightWithWaste * LB_PER_KG;
+    var areaM2 = lenM * widM;
+    var areaSqFt = lenFt * widFt;
+    var cost = weightWithWaste * price;
+    var money = function (n) { return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+
+    $("outWithWaste").textContent = fmt(weightWithWaste) + " lb";
+    $("outBarsLength").textContent = fmt(barsAlongLength);
+    $("outBarsWidth").textContent = fmt(barsAlongWidth);
+    $("outTotalBars").textContent = fmt(totalBars);
+    $("outTotalLength").textContent = fmt(totalLengthFt) + " ft";
+    $("outNetWeight").textContent = fmt(netWeight) + " lb";
+    $("outWeightWaste").textContent = fmt(weightWithWaste) + " lb (" + fmt(weightKg) + " kg)";
+    $("outArea").textContent = fmt(areaSqFt) + " sq ft (" + areaM2.toFixed(2) + " m²)";
+    $("outCost").textContent = money(cost);
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var widLabel = unit === "ft" ? wid + " ft" : wid + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + widLabel + " slab with " + bar.label + " bars at " + spacingIn +
+      " in on centre needs floor(" + fmt(lenIn) + " ÷ " + spacingIn + ") + 1 = " +
+      fmt(barsAlongWidth) + " bars across the length and floor(" + fmt(widIn) +
+      " ÷ " + spacingIn + ") + 1 = " + fmt(barsAlongLength) +
+      " bars across the width, " + fmt(totalBars) + " bars in total. " +
+      fmt(barsAlongLength) + " × " + fmt(lenFt) + " ft + " + fmt(barsAlongWidth) +
+      " × " + fmt(widFt) + " ft = " + fmt(totalLengthFt) + " ft of bar. " +
+      fmt(totalLengthFt) + " × " + bar.weight.toFixed(3) + " = " + fmt(netWeight) +
+      " lb net, and " + fmt(netWeight) + " × " + (1 + wastePct / 100).toFixed(2) +
+      " = " + fmt(weightWithWaste) + " lb with " + wastePct + "% lap and waste.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var lenEl = $("slabLength"), widEl = $("slabWidth");
+    var len = parseFloat(lenEl.value), wid = parseFloat(widEl.value);
+    if (next === "m") {
+      if (isFinite(len)) lenEl.value = (len * FT_TO_M).toFixed(2);
+      if (isFinite(wid)) widEl.value = (wid * FT_TO_M).toFixed(2);
+    } else {
+      if (isFinite(len)) lenEl.value = (len / FT_TO_M).toFixed(2);
+      if (isFinite(wid)) widEl.value = (wid / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["slabLength", "slabWidth", "barSize", "spacing", "waste", "pricePerLb"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

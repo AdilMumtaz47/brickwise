@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonotube Calculator — Concrete for Footings &amp; Fence Posts | BrickWise</title>
+<meta name="description" content="Free Sonotube calculator: how much concrete a cardboard tube footing holds and how many 60 lb or 80 lb bags it takes, for footings, deck posts and fence posts.">
+<link rel="canonical" href="https://www.brickwisecalc.com/sonotube-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Sonotube Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/sonotube-calculator/",
+      "description": "Calculate the concrete volume and bag count for Sonotube cardboard tube footings, deck posts and fence posts, in cubic feet, cubic yards and bags.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sonotube Calculator",
+          "item": "https://www.brickwisecalc.com/sonotube-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many bags of concrete for a 12 inch Sonotube 4 feet deep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One 12 inch diameter tube, 4 feet deep, holds 3.14 cubic feet of concrete — pi times a 0.5 foot radius squared, times 4 feet. That is 6 bags of 80 lb concrete at 0.6 cubic feet per bag, or 7 bags of 60 lb at 0.45 cubic feet per bag. Eight such tubes take 42 bags of 80 lb, or 56 bags of 60 lb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much concrete does a Sonotube hold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Sonotube holds pi times the radius squared times the depth, with the radius in feet. A 12 inch tube 4 feet deep holds 3.14 cubic feet, a 10 inch tube 3 feet deep holds 1.64 cubic feet, and an 18 inch tube 4 feet deep holds 7.07 cubic feet. The calculator works it out for any diameter and depth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How deep should a Sonotube footing be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A footing must sit below the local frost line, so the depth depends on where you build — often 3 to 4 feet in cold climates and less where the ground does not freeze. The bottom of the tube should rest on undisturbed soil, and the footing must be wide enough for the load it carries. Check your local building code for the frost depth and footing size it requires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use ready-mix concrete for Sonotubes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For a few tubes, bagged concrete mixed on site is usually cheaper and simpler. Once the total is around a cubic yard or more — about eight 12 inch tubes 4 feet deep is 0.93 cubic yards — ready-mix starts to make sense, because mixing 40 or more bags by hand is a long day. Check the ready-mix supplier's minimum load and short-load fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a fence post inside the tube change how much concrete I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a little. The post sits inside the tube and displaces the concrete that would have filled that space, so the true volume is slightly less than the empty-tube volume. The calculator's bag count is therefore a slight over-estimate for fence posts — buy to the calculator's figure and treat the small surplus as margin, rather than trying to subtract the post's volume."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many 80 lb bags of concrete for one 10 inch tube 3 feet deep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 10 inch tube, 3 feet deep, holds 1.64 cubic feet of concrete: pi times a 5/12 foot radius squared, times 3 feet. At 0.6 cubic feet per 80 lb bag, that is 2.73 bags, rounded up to 3 bags of 80 lb."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/" aria-current="page">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Sonotube Calculator</p>
+    <h1>Sonotube Calculator — Concrete for Footings &amp; Fence Posts</h1>
+    <p class="lede">Pick your tube diameter and depth, say how many tubes you
+    are pouring, and get the concrete volume and the bag count — plus the point
+    where ready-mix beats mixing bags by hand.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ 60 lb and 80 lb bag counts</li>
+      <li>✓ Volume in cu ft, cu yd &amp; m³</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Sonotube calculator">
+    <h2>Calculate your Sonotubes</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Tube size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="diameter">Tube diameter (in)</label>
+          <select id="diameter">
+            <option value="8">8 in</option>
+            <option value="10">10 in</option>
+            <option value="12" selected>12 in</option>
+            <option value="14">14 in</option>
+            <option value="16">16 in</option>
+            <option value="18">18 in</option>
+          </select>
+          <span class="hint">Sonotubes are sold by diameter in inches.</span>
+        </div>
+        <div class="field">
+          <label for="depth">Depth (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="depth" value="4" min="0.5" step="0.5" inputmode="decimal">
+          <span class="hint">How deep the tube is set — below the frost line for
+          footings.</span>
+        </div>
+        <div class="field">
+          <label for="tubeCount">Number of tubes</label>
+          <input type="number" id="tubeCount" value="8" min="1" step="1" inputmode="numeric">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bag size</legend>
+      <div class="field">
+        <label for="bagSize">Bag size</label>
+        <select id="bagSize">
+          <option value="80" selected>80 lb bag — 0.6 cu ft yield</option>
+          <option value="60">60 lb bag — 0.45 cu ft yield</option>
+        </select>
+        <span class="hint">Yields are the Quikrete figures for bagged concrete
+        mix: 0.6 cu ft per 80 lb bag, 0.45 cu ft per 60 lb bag.</span>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outBags">42 bags</span><br>
+      <span id="outBagsSub">of 80 lb concrete mix</span></p>
+      <div class="result-line"><span>Volume per tube</span><span class="value" id="outPerTube">3.14 cu ft</span></div>
+      <div class="result-line"><span>Total volume</span><span class="value" id="outTotalVol">25.13 cu ft (0.93 cu yd)</span></div>
+      <div class="result-line"><span>Total volume in cubic metres</span><span class="value" id="outTotalM3">0.71 m³</span></div>
+      <div class="result-line"><span>Bags if you used the other size</span><span class="value" id="outOtherBags">56 bags of 60 lb</span></div>
+      <div class="result-line"><span>Ready-mix note</span><span class="value" id="outReadyMix">Under 1 cu yd — bagged is usually cheaper</span></div>
+      <p class="notice">A fence post inside the tube displaces a little
+      concrete, so the bag count is a slight over-estimate for posts — treat
+      the surplus as margin. Footings must sit below the local frost line;
+      check your local building code for the depth it requires. All figures
+      are estimates; confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>A Sonotube is a cylinder, so the volume is the circle formula: pi times
+  the radius squared, times the depth. The trap is the units — the diameter is
+  sold in inches, the depth is measured in feet, and the radius is half the
+  diameter. A 12 inch tube is 1 foot across, so its radius is 0.5 feet, and at
+  4 feet deep it holds pi × 0.5² × 4 = 3.14 cubic feet. Work that out for one
+  tube, multiply by the number of tubes, and divide by the yield of the bag
+  you are buying: 0.6 cubic feet per 80 lb bag, 0.45 per 60 lb bag.</p>
+  <p>The bag count is only half the decision. Mixing 42 bags of 80 lb concrete
+  by hand is a long day — about 3,360 lb of dry mix to wheel, pour and mix —
+  so once the total passes about a cubic yard, ready-mix starts to make sense.
+  Eight 12 inch tubes 4 feet deep is 0.93 cubic yards, just under that line.
+  Check the ready-mix supplier's minimum load and short-load fee before you
+  decide; a short load fee can wipe out the saving on a small pour.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Radius</strong> = tube diameter ÷ 2, converted to feet (diameter in inches ÷ 12 ÷ 2).</p>
+    <p><strong>Volume per tube</strong> = π × radius² × depth, in cubic feet.</p>
+    <p><strong>Total volume</strong> = volume per tube × number of tubes. <strong>Cubic yards</strong> = total cubic feet ÷ 27. <strong>Cubic metres</strong> = total cubic feet × 0.0283168.</p>
+    <p><strong>Bags needed</strong> = total volume ÷ bag yield, rounded up. Bag yields (Quikrete): 80 lb bag = 0.6 cu ft, 60 lb bag = 0.45 cu ft.</p>
+    <p>A fence post inside the tube displaces a little concrete, so the bag
+    count is a slight over-estimate for posts.</p>
+    <p id="workedExample"><strong>Worked example:</strong> 8 tubes, 12 in
+    diameter, 4 ft deep. The radius is 12 ÷ 2 ÷ 12 = 0.5 ft, so one tube holds
+    π × 0.5² × 4 = 3.14 cu ft. Eight tubes hold 8 × 3.14 = 25.13 cu ft, which
+    is 25.13 ÷ 27 = 0.93 cu yd (0.71 m³). At 0.6 cu ft per 80 lb bag, 25.13 ÷
+    0.6 = 41.9, rounded up to 42 bags; with 60 lb bags at 0.45 cu ft, 25.13 ÷
+    0.45 = 55.8, rounded up to 56 bags.</p>
+  </div>
+  <p>Set the tube plumb and braced before you pour — a tube that leans while
+  the concrete goes in will not straighten afterwards. Fill it in lifts and
+  rod or vibrate each lift to work out the air pockets, especially around a
+  post, and finish the top with a slight crown so water runs off the post
+  rather than pooling against it. Do not backfill around the tube until the
+  concrete has set.</p>
+
+  <h2>Volume per tube by diameter and depth</h2>
+  <p>Cubic feet of concrete per tube. Multiply by the number of tubes for the
+  total, then divide by 0.6 (80 lb bags) or 0.45 (60 lb bags).</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Diameter</th><th>3 ft deep</th><th>4 ft deep</th><th>5 ft deep</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>8 in</td><td>1.05 cu ft</td><td>1.40 cu ft</td><td>1.75 cu ft</td></tr>
+        <tr><td>10 in</td><td>1.64 cu ft</td><td>2.18 cu ft</td><td>2.73 cu ft</td></tr>
+        <tr><td>12 in</td><td>2.36 cu ft</td><td>3.14 cu ft</td><td>3.93 cu ft</td></tr>
+        <tr><td>14 in</td><td>3.21 cu ft</td><td>4.28 cu ft</td><td>5.35 cu ft</td></tr>
+        <tr><td>16 in</td><td>4.19 cu ft</td><td>5.59 cu ft</td><td>6.98 cu ft</td></tr>
+        <tr><td>18 in</td><td>5.30 cu ft</td><td>7.07 cu ft</td><td>8.84 cu ft</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many bags of concrete for a 12 inch Sonotube 4 feet deep?</summary>
+      <p>One 12 inch diameter tube, 4 feet deep, holds 3.14 cubic feet of
+      concrete — pi times a 0.5 foot radius squared, times 4 feet. That is 6
+      bags of 80 lb concrete at 0.6 cubic feet per bag, or 7 bags of 60 lb at
+      0.45 cubic feet per bag. Eight such tubes take 42 bags of 80 lb, or 56
+      bags of 60 lb.</p>
+    </details>
+    <details>
+      <summary>How much concrete does a Sonotube hold?</summary>
+      <p>A Sonotube holds pi times the radius squared times the depth, with the
+      radius in feet. A 12 inch tube 4 feet deep holds 3.14 cubic feet, a 10
+      inch tube 3 feet deep holds 1.64 cubic feet, and an 18 inch tube 4 feet
+      deep holds 7.07 cubic feet. The calculator works it out for any diameter
+      and depth.</p>
+    </details>
+    <details>
+      <summary>How deep should a Sonotube footing be?</summary>
+      <p>A footing must sit below the local frost line, so the depth depends on
+      where you build — often 3 to 4 feet in cold climates and less where the
+      ground does not freeze. The bottom of the tube should rest on
+      undisturbed soil, and the footing must be wide enough for the load it
+      carries. Check your local building code for the frost depth and footing
+      size it requires.</p>
+    </details>
+    <details>
+      <summary>Can I use ready-mix concrete for Sonotubes?</summary>
+      <p>Yes. For a few tubes, bagged concrete mixed on site is usually cheaper
+      and simpler. Once the total is around a cubic yard or more — about eight
+      12 inch tubes 4 feet deep is 0.93 cubic yards — ready-mix starts to make
+      sense, because mixing 40 or more bags by hand is a long day. Check the
+      ready-mix supplier's minimum load and short-load fee.</p>
+    </details>
+    <details>
+      <summary>Does a fence post inside the tube change how much concrete I need?</summary>
+      <p>Yes, a little. The post sits inside the tube and displaces the
+      concrete that would have filled that space, so the true volume is
+      slightly less than the empty-tube volume. The calculator's bag count is
+      therefore a slight over-estimate for fence posts — buy to the
+      calculator's figure and treat the small surplus as margin, rather than
+      trying to subtract the post's volume.</p>
+    </details>
+    <details>
+      <summary>How many 80 lb bags of concrete for one 10 inch tube 3 feet deep?</summary>
+      <p>A 10 inch tube, 3 feet deep, holds 1.64 cubic feet of concrete: pi
+      times a 5/12 foot radius squared, times 3 feet. At 0.6 cubic feet per 80
+      lb bag, that is 2.73 bags, rounded up to 3 bags of 80 lb.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> — bag and cubic yard counts for slabs, footings and columns.</li>
+      <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a> — footing sizes and depths for walls, where the same volume maths applies.</li>
+      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> — block counts and mortar for the wall above the footing.</li>
+      <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a> — how much the concrete in your tubes weighs, for hauling and handling.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert the total volume into the unit the ready-mix supplier sells in.</li>
+      <li><a href="/gravel-calculator/">Gravel Calculator</a> — the gravel base under and around the footing.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Bag yields vary by
+  product — always check the bag label and confirm quantities with your
+  supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var BAG_YIELD = { "60": 0.45, "80": 0.6 }; /* cu ft per bag (Quikrete yields) */
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var diaIn = parseFloat($("diameter").value);
+    if (!isFinite(diaIn) || diaIn <= 0) diaIn = 12;
+    var depth = readNum("depth", 4);
+    var count = readNum("tubeCount", 8);
+    count = Math.max(1, Math.round(count));
+    var bagSize = $("bagSize").value || "80";
+    var yieldCuFt = BAG_YIELD[bagSize] || 0.6;
+    var otherSize = bagSize === "80" ? "60" : "80";
+    var otherYield = BAG_YIELD[otherSize];
+
+    var radiusFt = (diaIn / 12) / 2;
+    var depthFt = unit === "ft" ? depth : depth / FT_TO_M;
+    var volPerTube = Math.PI * radiusFt * radiusFt * depthFt;
+    var totalCuFt = Math.round(volPerTube * count * 100) / 100;
+    var totalCuYd = totalCuFt / 27;
+    var totalM3 = totalCuFt * 0.0283168;
+    var bags = Math.ceil(totalCuFt / yieldCuFt - 1e-9);
+    var otherBags = Math.ceil(totalCuFt / otherYield - 1e-9);
+
+    $("outBags").textContent = fmt(bags) + (bags === 1 ? " bag" : " bags");
+    $("outBagsSub").textContent = "of " + bagSize + " lb concrete mix";
+    $("outPerTube").textContent = volPerTube.toFixed(2) + " cu ft";
+    $("outTotalVol").textContent = totalCuFt.toFixed(2) + " cu ft (" + totalCuYd.toFixed(2) + " cu yd)";
+    $("outTotalM3").textContent = totalM3.toFixed(2) + " m³";
+    $("outOtherBags").textContent = fmt(otherBags) + " bags of " + otherSize + " lb";
+    $("outReadyMix").textContent = totalCuYd >= 1
+      ? "1 cu yd or more — get a ready-mix quote"
+      : "Under 1 cu yd — bagged is usually cheaper";
+
+    var depthLabel = unit === "ft" ? depth + " ft" : depth + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> " + fmt(count) +
+      " tubes, " + diaIn + " in diameter, " + depthLabel + " deep. The radius is " +
+      diaIn + " ÷ 2 ÷ 12 = " + radiusFt.toFixed(3) + " ft, so one tube holds π × " +
+      radiusFt.toFixed(3) + "² × " + depthFt.toFixed(2) + " = " + volPerTube.toFixed(2) +
+      " cu ft. " + fmt(count) + " tubes hold " + fmt(count) + " × " + volPerTube.toFixed(2) +
+      " = " + totalCuFt.toFixed(2) + " cu ft, which is " + totalCuFt.toFixed(2) + " ÷ 27 = " +
+      totalCuYd.toFixed(2) + " cu yd (" + totalM3.toFixed(2) + " m³). At " + yieldCuFt +
+      " cu ft per " + bagSize + " lb bag, " + totalCuFt.toFixed(2) + " ÷ " + yieldCuFt + " = " +
+      (totalCuFt / yieldCuFt).toFixed(1) + ", rounded up to " + fmt(bags) + " bags; with " +
+      otherSize + " lb bags at " + otherYield + " cu ft, " + totalCuFt.toFixed(2) + " ÷ " +
+      otherYield + " = " + (totalCuFt / otherYield).toFixed(1) + ", rounded up to " +
+      fmt(otherBags) + " bags.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var depthEl = $("depth");
+    var depth = parseFloat(depthEl.value);
+    if (next === "m") {
+      if (isFinite(depth)) depthEl.value = parseFloat((depth * FT_TO_M).toFixed(4));
+    } else {
+      if (isFinite(depth)) depthEl.value = parseFloat((depth / FT_TO_M).toFixed(2));
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["diameter", "depth", "tubeCount", "bagSize"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

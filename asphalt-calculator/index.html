@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asphalt Calculator — Tons of Hot Mix for a Driveway | BrickWise</title>
+<meta name="description" content="Free asphalt calculator: how many tons of hot mix asphalt your driveway needs, from area and compacted thickness, with an allowance for waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/asphalt-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Asphalt Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/asphalt-calculator/",
+      "description": "Calculate how many tons of hot mix asphalt a driveway needs, from area and compacted thickness, with an allowance for waste and estimated cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Asphalt Calculator",
+          "item": "https://www.brickwisecalc.com/asphalt-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many tons of asphalt do I need for a driveway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 40 by 12 foot driveway at 3 inches of compacted asphalt is 480 square feet, 120 cubic feet or 4.44 cubic yards, and 8.7 tons net at 145 lb per cubic foot. With a 5 percent allowance that is 9.1 tons, so order 9.5 tons — suppliers sell in half-ton steps, and it is better to have a little extra than to run short mid-pour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How thick should asphalt be for a driveway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2 to 3 inches of compacted asphalt is the usual depth for a residential driveway, over 4 to 8 inches of compacted gravel base. Use 3 to 4 inches where the driveway takes heavy vehicles, and 2 inches only for a light overlay on a sound existing surface. The thickness in this calculator is the compacted, finished thickness — the loose mix goes down 20 to 25 percent thicker before the roller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between compacted and loose asphalt thickness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hot mix asphalt is laid loose and then compacted by the roller, losing 20 to 25 percent of its depth. So a 3 inch finished driveway is laid at about 3.75 inches loose. Enter the compacted (finished) thickness in this calculator — the density of 145 lb per cubic foot is the compacted density, so entering the loose thickness would over-order by a fifth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does asphalt weigh per cubic yard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compacted hot mix asphalt weighs about 145 lb per cubic foot, which is 3,915 lb per cubic yard, or about 1.96 tons per cubic yard. That is the density this calculator uses by default; you can change it if your supplier quotes a different mix density."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does an asphalt driveway cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The material alone for a 40 by 12 foot driveway at 3 inches is 9.5 tons to order, about $1,140 at $120 per ton. An installed driveway costs far more, because the price includes the gravel base, excavation, edging, labour and the paving crew — installed prices commonly run $3 to $7 per square foot, so the same driveway is roughly $1,400 to $3,400 installed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many tons of asphalt for 1,000 square feet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 3 inches compacted, 1,000 square feet is 250 cubic feet or 9.26 cubic yards, which is 18.1 tons net at 145 lb per cubic foot, or about 19 tons with a 5 percent allowance. At 2 inches the same area takes 12.1 tons net, and at 4 inches it takes 24.2 tons net."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/" aria-current="page">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Asphalt Calculator</p>
+    <h1>Asphalt Calculator — Tons of Hot Mix for a Driveway</h1>
+    <p class="lede">Enter your driveway size and the compacted thickness, and
+    get the tons of hot mix asphalt to order — with an allowance for waste,
+    and the cost.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ Compacted thickness</li>
+      <li>✓ Rounded up to half-ton orders</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Asphalt calculator">
+    <h2>Calculate your driveway</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Driveway size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="driveLength">Driveway length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="driveLength" value="40" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="driveWidth">Driveway width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="driveWidth" value="12" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Measure the finished driveway area. For an irregular
+      shape, measure the smallest rectangle that covers it and allow extra for
+      the edges.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Thickness and density</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="thickness">Compacted thickness (in)</label>
+          <input type="number" id="thickness" value="3" min="0.5" max="8" step="0.5" inputmode="decimal">
+          <span class="hint">This is the FINISHED, compacted thickness — 2–3
+          in for a residential driveway, 3–4 in for heavy vehicles. Loose mix
+          goes down 20–25% thicker before rolling.</span>
+        </div>
+        <div class="field">
+          <label for="density">Density (lb per cu ft)</label>
+          <input type="number" id="density" value="145" min="100" max="160" step="1" inputmode="decimal">
+          <span class="hint">Compacted hot mix asphalt is about 145 lb/cu ft
+          (1.96 tons per cu yd). Change it if your supplier quotes a different
+          mix density.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Allowance and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="allowance">Allowance (%)</label>
+          <input type="number" id="allowance" value="5" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">5% covers spillage, edges and uneven base. Raise
+          it for an irregular shape or a thin overlay.</span>
+        </div>
+        <div class="field">
+          <label for="pricePerTon">Cost per ton ($)</label>
+          <input type="number" id="pricePerTon" value="120" min="0" step="1" inputmode="decimal">
+          <span class="hint">Enter your supplier's quote per ton, delivered
+          if you can.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outToOrder">9.5 tons</span><br>
+      to order, rounded up to the nearest half ton</p>
+      <div class="result-line"><span>Driveway area</span><span class="value" id="outArea">480 sq ft (44.59 m²)</span></div>
+      <div class="result-line"><span>Volume</span><span class="value" id="outVolume">120.0 cu ft (4.44 cu yd)</span></div>
+      <div class="result-line"><span>Tons needed (net)</span><span class="value" id="outTonsNet">8.70 tons</span></div>
+      <div class="result-line"><span>Tons with allowance</span><span class="value" id="outTonsAllowance">9.14 tons</span></div>
+      <div class="result-line"><span>Estimated asphalt cost</span><span class="value" id="outCost">$1,140.00</span></div>
+      <p class="notice">Asphalt material cost only — gravel base, excavation,
+      edging, labour and delivery are extra. Hot mix is ordered by the ton and
+      sold in half-ton steps, so the order is rounded up. All figures are
+      estimates; confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>Asphalt is sold by the ton, so the whole job is a weight calculation: the
+  driveway area times the compacted thickness gives the volume, and the volume
+  times the density gives the weight. Compacted hot mix asphalt weighs about
+  145 lb per cubic foot — 1.96 tons per cubic yard — so a cubic yard of
+  finished asphalt is just under 2 tons. The one number that trips people up
+  is the thickness: it must be the COMPACTED, finished thickness. The loose
+  mix is laid 20 to 25 percent thicker and the roller squeezes it down, so a
+  3 inch finished driveway is laid at about 3¾ inches loose. Enter the loose
+  thickness by mistake and you over-order by a fifth.</p>
+  <p>The allowance is small on purpose. Five percent covers spillage, the
+  edges, and the places where the base dips a little deeper than planned.
+  Raise it for an irregular shape or a thin overlay, where a small absolute
+  error is a large share of the job. And order in half tons: suppliers do not
+  sell to the pound, so the calculator rounds the order up to the nearest
+  half ton — it is better to have a wheelbarrow left over than to run short
+  with the crew standing idle.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Area</strong> = driveway length × driveway width.</p>
+    <p><strong>Volume</strong> = area × compacted thickness ÷ 12 (inches to feet), in cubic feet; divide by 27 for cubic yards.</p>
+    <p><strong>Tons needed (net)</strong> = volume in cubic feet × density (145 lb/cu ft) ÷ 2,000 lb per ton.</p>
+    <p><strong>Tons with allowance</strong> = tons needed × (1 + allowance %).</p>
+    <p><strong>Tons to order</strong> = tons with allowance, rounded up to the nearest 0.5 ton.</p>
+    <p><strong>Estimated cost</strong> = tons to order × price per ton.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 40 × 12 ft
+    driveway is 480 sq ft. At 3 in compacted, 480 × 3 ÷ 12 = 120 cu ft =
+    4.44 cu yd. 120 × 145 ÷ 2,000 = 8.7 tons net, and 8.7 × 1.05 = 9.1 tons
+    with a 5% allowance — order 9.5 tons, the next half ton up.</p>
+  </div>
+  <p>The base under the asphalt decides how long the driveway lasts. The
+  usual build is 4 to 8 inches of compacted crushed gravel under the asphalt,
+  deeper where the ground is soft or the driveway takes heavy vehicles — and
+  the base compacted in lifts, because asphalt laid on a loose base cracks
+  within a season. The asphalt itself goes down in one lift for a 2 to 3 inch
+  driveway; thicker driveways are laid in two lifts so each layer compacts
+  properly. And do not pave on a wet base or in the rain: water trapped under
+  hot mix is a pothole waiting to happen.</p>
+
+  <h2>Tons of asphalt per 100 sq ft</h2>
+  <p>Net tons at 145 lb per cubic foot, before allowance. Add 5% for waste and
+  round up to the nearest half ton for the order.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Compacted thickness</th><th>Volume per 100 sq ft</th><th>Tons per 100 sq ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1.5 in</td><td>0.46 cu yd</td><td>0.91</td></tr>
+        <tr><td>2 in</td><td>0.62 cu yd</td><td>1.21</td></tr>
+        <tr><td>2.5 in</td><td>0.77 cu yd</td><td>1.51</td></tr>
+        <tr><td>3 in</td><td>0.93 cu yd</td><td>1.81</td></tr>
+        <tr><td>4 in</td><td>1.23 cu yd</td><td>2.42</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many tons of asphalt do I need for a driveway?</summary>
+      <p>A 40 by 12 foot driveway at 3 inches of compacted asphalt is 480
+      square feet, 120 cubic feet or 4.44 cubic yards, and 8.7 tons net at
+      145 lb per cubic foot. With a 5 percent allowance that is 9.1 tons, so
+      order 9.5 tons — suppliers sell in half-ton steps, and it is better to
+      have a little extra than to run short mid-pour.</p>
+    </details>
+    <details>
+      <summary>How thick should asphalt be for a driveway?</summary>
+      <p>2 to 3 inches of compacted asphalt is the usual depth for a
+      residential driveway, over 4 to 8 inches of compacted gravel base. Use
+      3 to 4 inches where the driveway takes heavy vehicles, and 2 inches
+      only for a light overlay on a sound existing surface. The thickness in
+      this calculator is the compacted, finished thickness — the loose mix
+      goes down 20 to 25 percent thicker before the roller.</p>
+    </details>
+    <details>
+      <summary>What is the difference between compacted and loose asphalt thickness?</summary>
+      <p>Hot mix asphalt is laid loose and then compacted by the roller,
+      losing 20 to 25 percent of its depth. So a 3 inch finished driveway is
+      laid at about 3.75 inches loose. Enter the compacted (finished)
+      thickness in this calculator — the density of 145 lb per cubic foot is
+      the compacted density, so entering the loose thickness would over-order
+      by a fifth.</p>
+    </details>
+    <details>
+      <summary>How much does asphalt weigh per cubic yard?</summary>
+      <p>Compacted hot mix asphalt weighs about 145 lb per cubic foot, which
+      is 3,915 lb per cubic yard, or about 1.96 tons per cubic yard. That is
+      the density this calculator uses by default; you can change it if your
+      supplier quotes a different mix density.</p>
+    </details>
+    <details>
+      <summary>How much does an asphalt driveway cost?</summary>
+      <p>The material alone for a 40 by 12 foot driveway at 3 inches is 9.5
+      tons to order, about $1,140 at $120 per ton. An installed driveway costs
+      far more, because the price includes the gravel base, excavation,
+      edging, labour and the paving crew — installed prices commonly run $3 to
+      $7 per square foot, so the same driveway is roughly $1,400 to $3,400
+      installed.</p>
+    </details>
+    <details>
+      <summary>How many tons of asphalt for 1,000 square feet?</summary>
+      <p>At 3 inches compacted, 1,000 square feet is 250 cubic feet or 9.26
+      cubic yards, which is 18.1 tons net at 145 lb per cubic foot, or about
+      19 tons with a 5 percent allowance. At 2 inches the same area takes
+      12.1 tons net, and at 4 inches it takes 24.2 tons net.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/gravel-calculator/">Gravel Calculator</a> — work out the compacted gravel base under the asphalt.</li>
+      <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a> — gravel depths and coverage for the base.</li>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> — compare a concrete driveway against asphalt for the same area.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Mix density, thickness and
+  prices vary by supplier and region — always confirm quantities with your
+  supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var LB_PER_TON = 2000;
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  /* Round half-up to 2 decimals: plain toFixed(2) prints 9.13 for 9.135,
+     which is a binary-float artefact (9.135 stores as 9.134999…). */
+  var round2 = function (n) { return Math.round((n + 1e-9) * 100) / 100; };
+  var money = function (n) { return "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("driveLength", 40);
+    var wid = readNum("driveWidth", 12);
+    var thicknessIn = readNum("thickness", 3);
+    var density = readNum("density", 145);
+    var allowancePct = parseFloat($("allowance").value);
+    if (!isFinite(allowancePct) || allowancePct < 0) allowancePct = 5;
+    if (allowancePct > 50) allowancePct = 50;
+    var price = parseFloat($("pricePerTon").value);
+    if (!isFinite(price) || price < 0) price = 120;
+
+    var lenFt, widFt, lenM, widM;
+    if (unit === "ft") {
+      lenFt = len; widFt = wid;
+      lenM = len * FT_TO_M; widM = wid * FT_TO_M;
+    } else {
+      lenM = len; widM = wid;
+      lenFt = len / FT_TO_M; widFt = wid / FT_TO_M;
+    }
+
+    var areaM2 = lenM * widM;
+    var areaSqFt = lenFt * widFt;
+    var volCuFt = areaSqFt * (thicknessIn / 12);
+    var volCuYd = volCuFt / 27;
+    var tonsNet = volCuFt * density / LB_PER_TON;
+    var tonsAllowance = tonsNet * (1 + allowancePct / 100);
+    var tonsToOrder = Math.ceil(tonsAllowance * 2) / 2;
+    var cost = tonsToOrder * price;
+
+    $("outToOrder").textContent = tonsToOrder.toFixed(1) + " tons";
+    $("outArea").textContent = fmt(areaSqFt) + " sq ft (" + areaM2.toFixed(2) + " m²)";
+    $("outVolume").textContent = volCuFt.toFixed(1) + " cu ft (" + volCuYd.toFixed(2) + " cu yd)";
+    $("outTonsNet").textContent = round2(tonsNet).toFixed(2) + " tons";
+    $("outTonsAllowance").textContent = round2(tonsAllowance).toFixed(2) + " tons";
+    $("outCost").textContent = money(cost);
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var widLabel = unit === "ft" ? wid + " ft" : wid + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + widLabel + " driveway is " + fmt(areaSqFt) + " sq ft. At " +
+      thicknessIn + " in compacted, " + fmt(areaSqFt) + " × " + thicknessIn +
+      " ÷ 12 = " + volCuFt.toFixed(0) + " cu ft = " + volCuYd.toFixed(2) +
+      " cu yd. " + volCuFt.toFixed(0) + " × " + density + " ÷ 2,000 = " +
+      tonsNet.toFixed(1) + " tons net, and " + tonsNet.toFixed(1) + " × " +
+      (1 + allowancePct / 100).toFixed(2) + " = " + tonsAllowance.toFixed(1) +
+      " tons with a " + allowancePct + "% allowance — order " +
+      tonsToOrder.toFixed(1) + " tons, the next half ton up.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var lenEl = $("driveLength"), widEl = $("driveWidth");
+    var len = parseFloat(lenEl.value), wid = parseFloat(widEl.value);
+    if (next === "m") {
+      if (isFinite(len)) lenEl.value = (len * FT_TO_M).toFixed(2);
+      if (isFinite(wid)) widEl.value = (wid * FT_TO_M).toFixed(2);
+    } else {
+      if (isFinite(len)) lenEl.value = (len / FT_TO_M).toFixed(2);
+      if (isFinite(wid)) widEl.value = (wid / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["driveLength", "driveWidth", "thickness", "density", "allowance", "pricePerTon"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

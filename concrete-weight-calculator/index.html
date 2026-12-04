@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Weight Calculator — Slab Weight in lb, kg &amp; Tons | BrickWise</title>
+<meta name="description" content="Free concrete weight calculator: how much a slab, footing or block of concrete weighs in pounds, kilograms, short tons and tonnes, from its size and density.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-weight-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Weight Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-weight-calculator/",
+      "description": "Calculate the weight of a concrete slab, footing or pour in pounds, kilograms, short tons and tonnes, from its dimensions and density.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Weight Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-weight-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does a cubic yard of concrete weigh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A cubic yard of normal-weight concrete weighs about 4,050 lb — 150 lb per cubic foot times 27 cubic feet — which is about 2.03 short tons or 1,837 kg. Lightweight concrete is less, around 3,000 lb per cubic yard, so the figure depends on the mix density."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a 4 inch concrete slab weigh per square foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 4 inch slab of normal-weight concrete weighs 50 lb per square foot: 4 inches is one third of a foot, and one third of 150 lb per cubic foot is 50 lb. A 6 inch slab weighs 75 lb per square foot, and an 8 inch slab weighs 100 lb per square foot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How heavy is a 10x12 ft concrete slab 4 inches thick?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 10 by 12 foot slab, 4 inches thick, is 40 cubic feet — 1.48 cubic yards — and at the normal density of 150 lb per cubic foot it weighs 6,000 lb, which is 3.0 short tons or 2,722 kg. That is the worked example in the calculator above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the density of normal-weight concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Normal-weight concrete is 150 lb per cubic foot, or about 2,400 kg per cubic metre. Lightweight concrete is roughly 90 to 115 lb per cubic foot. The calculator defaults to 150 lb per cubic foot, and you can change it for a lightweight mix or for the density on your mix design."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much concrete can a dumpster hold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 10 cubic yard dumpster typically holds about 20,000 lb of debris by weight limit — far less than its volume in concrete, because 10 cubic yards of concrete weighs about 40,500 lb. Concrete demolition is usually hauled in smaller loads or in a dedicated heavy-debris container, and weight limits vary by hauler and by local rules, so check before you order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does rebar change the weight of concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Barely. Steel is denser than concrete, but rebar is only a small fraction of a slab's volume, so it adds roughly 1 to 2 percent to the total weight. For ordering, hauling, and demolition estimates the plain concrete weight is close enough."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/" aria-current="page">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Weight Calculator</p>
+    <h1>Concrete Weight Calculator — Slab Weight in lb, kg &amp; Tons</h1>
+    <p class="lede">Enter the size of your slab, footing or pour, and get its
+    weight in pounds, kilograms, short tons and tonnes — the figure you need
+    before you hire a truck, a crane, or a dumpster.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ lb, kg, short tons &amp; tonnes</li>
+      <li>✓ Volume included for the order</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete weight calculator">
+    <h2>Calculate the weight</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Slab size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="slabLength">Length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="slabLength" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="slabWidth">Width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="slabWidth" value="12" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="slabThick">Thickness (in)</label>
+          <input type="number" id="slabThick" value="4" min="0.5" max="48" step="0.5" inputmode="decimal">
+          <span class="hint">Thickness stays in inches in both unit modes.</span>
+        </div>
+      </div>
+      <p class="hint">Measure the finished slab. For an irregular shape, measure
+      the smallest rectangle that covers it.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Density</legend>
+      <div class="field">
+        <label for="density">Concrete density (lb/ft³)</label>
+        <input type="number" id="density" value="150" min="50" max="200" step="1" inputmode="decimal">
+        <span class="hint">Normal-weight concrete is 150 lb/ft³ (about 2,400
+        kg/m³). Lightweight concrete is roughly 90–115 lb/ft³ — use the
+        density on your mix design if you have it.</span>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWeightLb">6,000 lb</span><br>
+      <span id="outWeightSub">total weight — 3.00 short tons (2,722 kg)</span></p>
+      <div class="result-line"><span>Volume</span><span class="value" id="outVolume">40.0 cu ft (1.48 cu yd)</span></div>
+      <div class="result-line"><span>Volume in cubic metres</span><span class="value" id="outVolumeM3">1.13 m³</span></div>
+      <div class="result-line"><span>Weight in kilograms</span><span class="value" id="outWeightKg">2,722 kg</span></div>
+      <div class="result-line"><span>Weight in short tons</span><span class="value" id="outShortTons">3.00 short tons</span></div>
+      <div class="result-line"><span>Weight in tonnes</span><span class="value" id="outTonnes">2.72 tonnes</span></div>
+      <div class="result-line"><span>Weight per square foot</span><span class="value" id="outPerSqFt">50.0 lb/sq ft</span></div>
+      <p class="notice">Demolition note: concrete is heavy for its volume. A 10
+      cu yd dumpster typically holds about 20,000 lb of debris by weight
+      limit — a full 10 cu yd of concrete weighs about 40,500 lb, so it will
+      not fit in one load. Check your hauler's weight limit and local rules
+      before you order a container. All figures are estimates; confirm with
+      your supplier or hauler.</p>
+    </div>
+  </section>
+
+  <p>Concrete weight is a volume times a density, and the density is the part
+  people get wrong. Normal-weight concrete is 150 lb per cubic foot — about
+  2,400 kg per cubic metre — which means a cubic yard weighs about 4,050 lb,
+  just over 2 short tons. A 4 inch patio slab weighs 50 lb per square foot, so
+  even a small patio is measured in tons, not pounds. That is why the weight
+  matters before anything is poured: it decides the truck, the crane, the
+  trailer, and the dumpster.</p>
+  <p>The other common mistake is the thickness. A slab measured in inches has
+  to be divided by 12 before it multiplies the area, and a slab that is 4
+  inches in the middle and 6 inches at the edges weighs more than the
+  4-inch figure. Measure the thickness at several points and use the average
+  if it varies. Rebar barely changes the answer — it adds roughly 1 to 2
+  percent — so the plain concrete weight is close enough for ordering,
+  hauling, and demolition estimates.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Volume</strong> = length × width × (thickness in inches ÷ 12), in cubic feet.</p>
+    <p><strong>Volume in cubic yards</strong> = volume in cubic feet ÷ 27.</p>
+    <p><strong>Volume in cubic metres</strong> = volume in cubic feet × 0.0283168.</p>
+    <p><strong>Weight in lb</strong> = volume in cubic feet × density (lb/ft³).</p>
+    <p><strong>Weight in kg</strong> = weight in lb × 0.45359237. <strong>Short tons</strong> = weight in lb ÷ 2,000. <strong>Tonnes</strong> = weight in kg ÷ 1,000.</p>
+    <p>Density used here: normal-weight concrete 150 lb/ft³ (about 2,400 kg/m³). Lightweight concrete is roughly 90–115 lb/ft³.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 10 × 12 ft slab,
+    4 in thick, is 10 × 12 × (4 ÷ 12) = 40 cu ft, which is 40 ÷ 27 = 1.48 cu
+    yd (1.13 m³). At 150 lb/ft³, 40 × 150 = 6,000 lb, which is 6,000 ÷ 2,000
+    = 3.00 short tons, or 6,000 × 0.45359237 = 2,722 kg (2.72 tonnes).</p>
+  </div>
+  <p>For demolition, work the other way round from the hauler's limit. If the
+  container is rated for 20,000 lb, that is about 133 cubic feet of
+  normal-weight concrete — roughly 4.9 cubic yards — and no more, however much
+  volume is left in the box. Breaking a slab into pieces does not change its
+  weight, and a container loaded past its limit will either be refused or
+  charged overage. Ask the hauler for the weight limit, not just the volume,
+  and split the load accordingly.</p>
+
+  <h2>Concrete weight by slab thickness</h2>
+  <p>Weight per square foot of normal-weight concrete (150 lb/ft³), before
+  rebar. Multiply by the slab area for the total weight.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Slab thickness</th><th>Weight per sq ft</th><th>Weight per sq yd</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>3 in</td><td>37.5 lb</td><td>338 lb</td></tr>
+        <tr><td>4 in</td><td>50.0 lb</td><td>450 lb</td></tr>
+        <tr><td>5 in</td><td>62.5 lb</td><td>563 lb</td></tr>
+        <tr><td>6 in</td><td>75.0 lb</td><td>675 lb</td></tr>
+        <tr><td>8 in</td><td>100.0 lb</td><td>900 lb</td></tr>
+        <tr><td>12 in</td><td>150.0 lb</td><td>1,350 lb</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How much does a cubic yard of concrete weigh?</summary>
+      <p>A cubic yard of normal-weight concrete weighs about 4,050 lb — 150 lb
+      per cubic foot times 27 cubic feet — which is about 2.03 short tons or
+      1,837 kg. Lightweight concrete is less, around 3,000 lb per cubic yard,
+      so the figure depends on the mix density.</p>
+    </details>
+    <details>
+      <summary>How much does a 4 inch concrete slab weigh per square foot?</summary>
+      <p>A 4 inch slab of normal-weight concrete weighs 50 lb per square foot:
+      4 inches is one third of a foot, and one third of 150 lb per cubic foot
+      is 50 lb. A 6 inch slab weighs 75 lb per square foot, and an 8 inch slab
+      weighs 100 lb per square foot.</p>
+    </details>
+    <details>
+      <summary>How heavy is a 10x12 ft concrete slab 4 inches thick?</summary>
+      <p>A 10 by 12 foot slab, 4 inches thick, is 40 cubic feet — 1.48 cubic
+      yards — and at the normal density of 150 lb per cubic foot it weighs
+      6,000 lb, which is 3.0 short tons or 2,722 kg. That is the worked
+      example in the calculator above.</p>
+    </details>
+    <details>
+      <summary>What is the density of normal-weight concrete?</summary>
+      <p>Normal-weight concrete is 150 lb per cubic foot, or about 2,400 kg
+      per cubic metre. Lightweight concrete is roughly 90 to 115 lb per cubic
+      foot. The calculator defaults to 150 lb per cubic foot, and you can
+      change it for a lightweight mix or for the density on your mix
+      design.</p>
+    </details>
+    <details>
+      <summary>How much concrete can a dumpster hold?</summary>
+      <p>A 10 cubic yard dumpster typically holds about 20,000 lb of debris by
+      weight limit — far less than its volume in concrete, because 10 cubic
+      yards of concrete weighs about 40,500 lb. Concrete demolition is usually
+      hauled in smaller loads or in a dedicated heavy-debris container, and
+      weight limits vary by hauler and by local rules, so check before you
+      order.</p>
+    </details>
+    <details>
+      <summary>Does rebar change the weight of concrete?</summary>
+      <p>Barely. Steel is denser than concrete, but rebar is only a small
+      fraction of a slab's volume, so it adds roughly 1 to 2 percent to the
+      total weight. For ordering, hauling, and demolition estimates the plain
+      concrete weight is close enough.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> — how many bags or cubic yards a slab, footing or column needs.</li>
+      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> — block counts and mortar for a block wall.</li>
+      <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a> — footing sizes and depths, where the concrete volume and weight both matter.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert the volume into the unit the supplier sells in.</li>
+      <li><a href="/gravel-calculator/">Gravel Calculator</a> — the base under the slab, by weight and volume.</li>
+      <li><a href="/rebar-calculator/">Rebar Calculator</a> — the steel inside the slab, which adds about 1–2% to the weight.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Density varies by mix —
+  always use the density on your mix design where you have it, and confirm
+  weights with your supplier or hauler before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var CUFT_PER_M3 = 35.3147;
+  var LB_PER_KG = 2.20462;
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("slabLength", 10);
+    var wid = readNum("slabWidth", 12);
+    var thickIn = readNum("slabThick", 4);
+    var density = readNum("density", 150);
+
+    var lenFt = unit === "ft" ? len : len / FT_TO_M;
+    var widFt = unit === "ft" ? wid : wid / FT_TO_M;
+    var areaSqFt = lenFt * widFt;
+    var volCuFt = Math.round(areaSqFt * (thickIn / 12) * 100) / 100;
+    var volCuYd = volCuFt / 27;
+    var volM3 = volCuFt / CUFT_PER_M3;
+    var weightLb = volCuFt * density;
+    var weightKg = weightLb / LB_PER_KG;
+    var shortTons = weightLb / 2000;
+    var tonnes = weightKg / 1000;
+    var perSqFt = (thickIn / 12) * density;
+
+    $("outWeightLb").textContent = fmt(weightLb) + " lb";
+    $("outWeightSub").textContent = "total weight — " + shortTons.toFixed(2) + " short tons (" + fmt(weightKg) + " kg)";
+    $("outVolume").textContent = volCuFt.toFixed(1) + " cu ft (" + volCuYd.toFixed(2) + " cu yd)";
+    $("outVolumeM3").textContent = volM3.toFixed(2) + " m³";
+    $("outWeightKg").textContent = fmt(weightKg) + " kg";
+    $("outShortTons").textContent = shortTons.toFixed(2) + " short tons";
+    $("outTonnes").textContent = tonnes.toFixed(2) + " tonnes";
+    $("outPerSqFt").textContent = perSqFt.toFixed(1) + " lb/sq ft";
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var widLabel = unit === "ft" ? wid + " ft" : wid + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + widLabel + " slab, " + thickIn + " in thick, is " + lenFt.toFixed(1) +
+      " × " + widFt.toFixed(1) + " × (" + thickIn + " ÷ 12) = " + volCuFt.toFixed(1) +
+      " cu ft, which is " + volCuFt.toFixed(1) + " ÷ 27 = " + volCuYd.toFixed(2) +
+      " cu yd (" + volM3.toFixed(2) + " m³). At " + density + " lb/ft³, " +
+      volCuFt.toFixed(1) + " × " + density + " = " + fmt(weightLb) + " lb, which is " +
+      fmt(weightLb) + " ÷ 2,000 = " + shortTons.toFixed(2) + " short tons, or " +
+      fmt(weightKg) + " kg (" + tonnes.toFixed(2) + " tonnes).";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var lenEl = $("slabLength"), widEl = $("slabWidth");
+    var len = parseFloat(lenEl.value), wid = parseFloat(widEl.value);
+    if (next === "m") {
+      if (isFinite(len)) lenEl.value = parseFloat((len * FT_TO_M).toFixed(4));
+      if (isFinite(wid)) widEl.value = parseFloat((wid * FT_TO_M).toFixed(4));
+    } else {
+      if (isFinite(len)) lenEl.value = parseFloat((len / FT_TO_M).toFixed(2));
+      if (isFinite(wid)) widEl.value = parseFloat((wid / FT_TO_M).toFixed(2));
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["slabLength", "slabWidth", "slabThick", "density"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>
