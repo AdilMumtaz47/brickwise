@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Veneer Calculator — How Much Thin Brick &amp; Full-Depth Veneer? | BrickWise</title>
+<meta name="description" content="Free brick veneer calculator: how many thin bricks or full-depth veneer pieces, corner pieces, wall ties and mortar you need for a wall, with waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/brick-veneer-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Brick Veneer Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/brick-veneer-calculator/",
+      "description": "Calculate how many thin-brick or full-depth veneer pieces, corner pieces, wall ties and mortar you need for a wall, with waste allowance and estimated cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brick Veneer Calculator",
+          "item": "https://www.brickwisecalc.com/brick-veneer-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many thin bricks per square foot of veneer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 6.75 thin bricks per square foot, the same as full modular brick, because thin brick is cut from the same face size with the same 3/8-inch joint. This calculator uses the geometric figure of 6.86 per square foot for US modular brick. Corner pieces are counted separately by the linear foot, not by the square foot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does brick veneer need wall ties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for full-depth veneer. Wall ties anchor the brick skin to the framed wall behind it, at about one tie per 2.67 square feet of veneer — a 16-inch by 24-inch grid, the maximum tributary area per tie in TMS 402 and the IRC. Thin adhered brick does not use ties; it is glued to the substrate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I count corner pieces for brick veneer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Measure the total linear feet of outside corners and opening reveals, and enter it in the calculator. Each corner piece covers one course height, so a wall in US modular brick needs about 4.57 corner pieces per linear foot of corner before waste. Corner pieces are ordered in addition to the flat pieces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between thin brick and full-depth veneer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thin brick is real brick sliced about 1/2 to 1 inch thick and glued to the wall; it is a finish only and carries no load. Full-depth veneer is a full brick laid as a single-wythe skin over a framed wall, set in mortar joints with wall ties, and it needs a foundation ledge or shelf angle to carry its weight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does brick veneer cost per square foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thin-brick material runs about $3 to $13 per square foot and installation about $8 to $18 per square foot, on retailer planning figures. A broader installed range across differently scoped estimates is about $8 to $28 per square foot, and one itemized benchmark (Homewyse, May 2026) puts it at $14.99 to $24.05 per square foot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much mortar does brick veneer need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Full-depth veneer needs the same mortar as a single-wythe brick wall — about 8.1 cubic feet of mortar in the joints of 1,000 modular bricks, before waste. Thin brick needs far less, because only the joints are filled to the thickness of the thin brick (about 3/4 inch at the midpoint of the 1/2 to 1 inch range), not through a full brick depth."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/" aria-current="page">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Brick Veneer Calculator</p>
+    <h1>Brick Veneer Calculator — How Much Thin Brick Do I Need?</h1>
+    <p class="lede">Enter your wall size and veneer type, and get the flat pieces to
+    order, the corner pieces, the wall ties, the mortar and an estimated cost.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ Thin brick &amp; full-depth veneer</li>
+      <li>✓ Corners, ties &amp; mortar included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Brick veneer calculator">
+    <h2>Calculate your veneer</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Wall size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="wallLength">Wall length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallLength" value="20" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="wallHeight">Wall height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallHeight" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Measure the face of the wall. Subtract doors and windows from
+      the area first if your wall has openings.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Veneer type and brick</legend>
+      <div class="field">
+        <label for="veneerType">Veneer type</label>
+        <select id="veneerType">
+          <option value="thin" selected>Thin brick — adhered, about 1/2 to 1 in thick (glued, no ties)</option>
+          <option value="full">Full-depth veneer — full brick skin, mortar joints + wall ties</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="brickSize">Brick size</label>
+        <select id="brickSize">
+          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joint">Mortar joint</label>
+        <select id="joint">
+          <option value="0.25">1/4 in (6.4 mm)</option>
+          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.5">1/2 in (12.7 mm)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cornerFt">Outside corners &amp; reveals (linear <span class="unit-label">ft</span>)</label>
+        <input type="number" id="cornerFt" value="20" min="0" step="0.5" inputmode="decimal">
+        <span class="hint">Total length of outside corners and opening reveals. Enter 0 if there are none.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">10% covers normal cuts and breakage.</span>
+        </div>
+        <div class="field">
+          <label for="priceSqFt">Veneer price per sq ft ($)</label>
+          <input type="number" id="priceSqFt" value="8" min="0" step="0.5" inputmode="decimal">
+          <span class="hint">Material only. Thin-brick material runs about $3–$13 per sq ft.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">1,510 pieces</span><br>
+      flat veneer to order, including waste</p>
+      <div class="result-line"><span>Flat pieces needed (no waste)</span><span class="value" id="outBase">1,372</span></div>
+      <div class="result-line"><span>Wall area</span><span class="value" id="outArea">200 sq ft (18.58 m²)</span></div>
+      <div class="result-line"><span>Pieces per sq ft</span><span class="value" id="outPerSqFt">6.86</span></div>
+      <div class="result-line"><span>Corner pieces to order</span><span class="value" id="outCorners">101</span></div>
+      <div class="result-line"><span>Wall ties</span><span class="value" id="outTies">None — thin brick is glued</span></div>
+      <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.07 m³ (2.6 cu ft)</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags</span><span class="value" id="outBags">7 bags</span></div>
+      <div class="result-line"><span>Estimated veneer cost (flats, incl. waste)</span><span class="value" id="outCost">$1,760.00</span></div>
+      <p class="notice">Cost covers flat veneer material only — corner pieces,
+      mortar, adhesive, ties, flashing and labour are extra. One 25&nbsp;kg bag
+      of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³; check your
+      product's stated yield. All figures are estimates; confirm quantities
+      with your supplier.</p>
+    </div>
+  </section>
+
+  <p>Brick veneer is the look of a brick wall without the weight of one — but
+  ordering it is not the same as ordering brick for a solid wall. Thin brick is
+  glued on, so it needs no wall ties and far less mortar; full-depth veneer is
+  a real single-wythe brick skin, so it needs ties, full mortar joints and a
+  ledge or shelf angle to sit on. Both are counted by the square foot at the
+  same rate as the brick they are cut from, and both need one thing a plain
+  wall count misses: corner pieces, counted separately by the linear foot.</p>
+  <p>This calculator handles both types. Pick thin brick for a fireplace
+  refacing or an interior feature wall, and full-depth veneer for a house
+  exterior or new build. It gives you the flat pieces, the corner pieces for
+  every outside corner and reveal, the wall ties (full-depth only, at one tie
+  per 2.67 sq ft), the mortar for the joints, and an estimated material cost
+  for the flats.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Pieces per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)) — all in inches. For US modular brick with a 3/8 in joint that is 6.86 per sq ft. (The Brick Veneer Guide quotes about 6.75, the Brick Industry Association coursing figure; the two differ by under 2%.)</p>
+    <p><strong>Wall area</strong> = wall length × wall height.</p>
+    <p><strong>Flat pieces needed</strong> = wall area × pieces per sq ft, rounded up.</p>
+    <p><strong>Flat pieces to order</strong> = flat pieces needed × (1 + waste %).</p>
+    <p><strong>Corner pieces</strong> = corner length × courses per foot, where courses per foot = 12 ÷ (brick height + joint) in inches, then × (1 + waste %), rounded up. Corner pieces are additional to the flat count — the flat count covers the full wall area, so ordering both is conservative by the small corner area.</p>
+    <p><strong>Wall ties</strong> (full-depth veneer only) = wall area ÷ 2.67 sq ft per tie, rounded up — a 16 in × 24 in grid, the maximum tributary area per tie in TMS 402 and the IRC. Thin adhered brick uses no ties.</p>
+    <p><strong>Mortar volume</strong> = joint volume per piece × flat pieces needed, plus 15% for mortar waste. Joint volume per piece is the cell volume minus the brick volume, at the joint depth: the full brick depth for full-depth veneer, and 3/4 in (19 mm) for thin brick — the midpoint of the 1/2 to 1 in thin-brick thickness range. One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 20 × 10 ft wall is
+    200 sq ft. US modular thin brick with a 3/8 in joint takes 6.86 pieces per
+    sq ft, so 200 × 6.86 = 1,372 pieces, and 1,372 × 1.10 = 1,510 pieces to
+    order. With 20 linear ft of corners at 4.57 courses per foot, that is
+    20 × 4.57 × 1.10 = 101 corner pieces.</p>
+  </div>
+  <p>Two figures from the guide are worth keeping in mind. A 500 sq ft front
+  elevation needs about 3,375 thin bricks laid, or about 3,550 with 5% waste
+  — plus corner pieces counted separately. And thin-brick material runs about
+  $3 to $13 per sq ft, with installation about $8 to $18 per sq ft, so a
+  500 sq ft elevation runs roughly $9,000 to $20,000 installed on the broader
+  $8 to $28 per sq ft range. Get at least two local quotes, and ask each one
+  to state exactly what is included: brick, corners, adhesive, flashing and
+  cleanup.</p>
+
+  <h2>Pieces per square foot by brick size</h2>
+  <p>Counts below assume a 3/8-inch joint. Thin brick covers at the same rate
+  as the full brick it is cut from, because the face size is the same.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Brick size</th><th>Face (length × height)</th><th>Pieces per sq ft</th><th>Pieces per 100 sq ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>US modular</td><td>194 × 57 mm (7⅝ × 2¼ in)</td><td>6.86</td><td>686</td></tr>
+        <tr><td>US standard</td><td>203 × 57 mm (8 × 2¼ in)</td><td>6.57</td><td>657</td></tr>
+        <tr><td>UK standard</td><td>215 × 65 mm</td><td>5.55</td><td>555</td></tr>
+        <tr><td>Australian standard</td><td>230 × 76 mm</td><td>4.54</td><td>454</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many thin bricks per square foot of veneer?</summary>
+      <p>About 6.75 thin bricks per square foot, the same as full modular brick,
+      because thin brick is cut from the same face size with the same 3/8-inch
+      joint — this calculator uses the geometric figure of 6.86. Corner pieces
+      are counted separately by the linear foot, not by the square foot.</p>
+    </details>
+    <details>
+      <summary>Does brick veneer need wall ties?</summary>
+      <p>Yes, for full-depth veneer. Wall ties anchor the brick skin to the
+      framed wall behind it, at about one tie per 2.67 square feet of veneer —
+      a 16-inch by 24-inch grid. Thin adhered brick does not use ties; it is
+      glued to the substrate, but the wall still needs flashing and weep holes
+      to drain water.</p>
+    </details>
+    <details>
+      <summary>How do I count corner pieces for brick veneer?</summary>
+      <p>Measure the total linear feet of outside corners and opening reveals
+      and enter it above. Each corner piece covers one course height, so a wall
+      in US modular brick needs about 4.57 corner pieces per linear foot of
+      corner before waste. Order them for every outside corner and every
+      opening reveal — flat pieces on an outside corner look fake from ten feet
+      away.</p>
+    </details>
+    <details>
+      <summary>What is the difference between thin brick and full-depth veneer?</summary>
+      <p>Thin brick is real brick sliced about 1/2 to 1 inch thick and glued to
+      the wall; it is a finish only and carries no load. Full-depth veneer is
+      a full brick laid as a single-wythe skin over a framed wall, set in
+      mortar joints with wall ties, and it needs a foundation ledge or a steel
+      shelf angle to carry its weight.</p>
+    </details>
+    <details>
+      <summary>What does brick veneer cost per square foot?</summary>
+      <p>Thin-brick material runs about $3 to $13 per square foot and
+      installation about $8 to $18 per square foot, on retailer planning
+      figures. A broader installed range across differently scoped estimates is
+      about $8 to $28 per square foot, and one itemized benchmark (Homewyse,
+      May 2026) puts it at $14.99 to $24.05 per square foot. Get a local quote,
+      because the product and the wall system change the price more than the
+      region does.</p>
+    </details>
+    <details>
+      <summary>How much mortar does brick veneer need?</summary>
+      <p>Full-depth veneer needs the same mortar as a single-wythe brick wall —
+      about 8.1 cubic feet of mortar in the joints of 1,000 modular bricks,
+      before waste. Thin brick needs far less, because only the joints are
+      filled to the thickness of the thin brick, about 3/4 inch at the midpoint
+      of the 1/2 to 1 inch range, not through a full brick depth.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a> — thin brick vs full-depth, cost per square foot, and the mistakes that spoil a veneer.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> — the full-brick count and mortar for a solid single-wythe wall.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> — the counts behind this calculator, size by size.</li>
+      <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a> — US, UK and Australian brick dimensions explained.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — the full cost of a wall, labour included.</li>
+      <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a> — thin brick is the usual choice for a fireplace refacing.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Brick sizes, joint widths, bag
+  yields and prices vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var MM_PER_IN = 25.4;
+  var FT_TO_M = 0.3048;
+  var SQFT_PER_M2 = 10.7639;
+  var CUFT_PER_M3 = 35.3147;
+  var BAG_M3 = 0.012;          /* one 25 kg bag of pre-mixed mortar ~ 0.012 m3 (assumed yield) */
+  var MORTAR_WASTE = 1.15;     /* 15% mortar waste allowance */
+  var TIE_AREA_SQFT = 2.67;    /* one wall tie per 2.67 sq ft (TMS 402 / IRC, 16 x 24 in grid) */
+  var THIN_DEPTH_MM = 19.05;   /* thin-brick joint depth: 3/4 in, midpoint of 1/2-1 in range */
+
+  var PRESETS = {
+    modular:  { label: "US modular",       l: 194, h: 57, d: 92 },
+    standard: { label: "US standard",      l: 203, h: 57, d: 92 },
+    uk:       { label: "UK standard",      l: 215, h: 65, d: 102.5 },
+    au:       { label: "Australian standard", l: 230, h: 76, d: 110 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("wallLength", 20);
+    var hgt = readNum("wallHeight", 10);
+    var corner = readNum("cornerFt", 20);
+    var thin = $("veneerType").value !== "full";
+    var preset = PRESETS[$("brickSize").value] || PRESETS.modular;
+    var jointIn = parseFloat($("joint").value) || 0.375;
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 10;
+    if (wastePct > 50) wastePct = 50;
+    var price = parseFloat($("priceSqFt").value);
+    if (!isFinite(price) || price < 0) price = 8;
+
+    var lenM = unit === "ft" ? len * FT_TO_M : len;
+    var hgtM = unit === "ft" ? hgt * FT_TO_M : hgt;
+    var cornerM = unit === "ft" ? corner * FT_TO_M : corner;
+    var jointMm = jointIn * MM_PER_IN;
+
+    var areaM2 = lenM * hgtM;
+    var areaSqFt = areaM2 * SQFT_PER_M2;
+    var cornerFt = cornerM / FT_TO_M;
+    var perM2 = 1e6 / ((preset.l + jointMm) * (preset.h + jointMm));
+    var perSqFt = perM2 / SQFT_PER_M2;
+    var base = Math.ceil(areaM2 * perM2);
+    var withWaste = Math.ceil(areaM2 * perM2 * (1 + wastePct / 100));
+    var coursesPerFt = 12 / (preset.h / MM_PER_IN + jointIn);
+    var corners = Math.ceil(cornerFt * coursesPerFt * (1 + wastePct / 100));
+    var ties = thin ? 0 : Math.ceil(areaSqFt / TIE_AREA_SQFT);
+
+    /* Mortar: joint volume per piece at the joint depth, plus 15% waste. */
+    var depthMm = thin ? THIN_DEPTH_MM : preset.d;
+    var mortarPerPiece = ((preset.l + jointMm) * (preset.h + jointMm)
+      - preset.l * preset.h) * depthMm / 1e9; /* m3 */
+    var wetOrder = base * mortarPerPiece * MORTAR_WASTE;
+    var bags = Math.ceil(wetOrder / BAG_M3);
+    var cost = areaSqFt * price * (1 + wastePct / 100);
+
+    $("outWithWaste").textContent = fmt(withWaste) + " pieces";
+    $("outBase").textContent = fmt(base);
+    $("outArea").textContent = fmt(areaSqFt) + " sq ft (" + areaM2.toFixed(2) + " m²)";
+    $("outPerSqFt").textContent = perSqFt.toFixed(2);
+    $("outCorners").textContent = fmt(corners);
+    $("outTies").textContent = thin ? "None — thin brick is glued" : fmt(ties) + " ties";
+    $("outMortarVol").textContent = wetOrder.toFixed(2) + " m³ (" + (wetOrder * CUFT_PER_M3).toFixed(1) + " cu ft)";
+    $("outBags").textContent = fmt(bags) + (bags === 1 ? " bag" : " bags");
+    $("outCost").textContent = "$" + cost.toFixed(2);
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var hgtLabel = unit === "ft" ? hgt + " ft" : hgt + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + hgtLabel + " wall is " + fmt(areaSqFt) + " sq ft. " + preset.label +
+      " " + (thin ? "thin brick" : "full-depth veneer") + " with a " + jointIn +
+      " in joint takes " + perSqFt.toFixed(2) + " pieces per sq ft, so " +
+      fmt(areaSqFt) + " × " + perSqFt.toFixed(2) + " = " + fmt(base) +
+      " pieces, and " + fmt(base) + " × " + (1 + wastePct / 100).toFixed(2) +
+      " = " + fmt(withWaste) + " pieces to order. With " + cornerFt.toFixed(1) +
+      " linear ft of corners at " + coursesPerFt.toFixed(2) + " courses per foot, that is " +
+      fmt(corners) + " corner pieces.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var fields = ["wallLength", "wallHeight", "cornerFt"];
+    for (var i = 0; i < fields.length; i++) {
+      var el = $(fields[i]);
+      var v = parseFloat(el.value);
+      if (!isFinite(v)) continue;
+      el.value = next === "m" ? (v * FT_TO_M).toFixed(2) : (v / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var j = 0; j < labels.length; j++) labels[j].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["wallLength", "wallHeight", "veneerType", "brickSize", "joint", "cornerFt", "waste", "priceSqFt"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

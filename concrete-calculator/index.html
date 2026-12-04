@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Calculator — Slab, Footing &amp; Column | BrickWise</title>
+<meta name="description" content="Free concrete calculator: volume in cubic feet, cubic yards and cubic metres for slabs, footings and columns, bags of concrete mix needed, ready-mix quantity, weight and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-calculator/",
+      "description": "Calculate concrete volume, bags of mix, ready-mix quantity, weight and cost for slabs, footings and columns.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many 80 lb bags of concrete are in a cubic yard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "45 bags of 80 lb concrete mix make one cubic yard, because each 80 lb bag yields 0.60 cubic feet and a cubic yard is 27 cubic feet (27 divided by 0.60 is 45). A 60 lb bag yields 0.45 cubic feet, so 60 bags make a yard; a 40 lb bag yields 0.30 cubic feet, so 90 bags make a yard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many cubic feet are in a cubic yard of concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "27 cubic feet. A cubic yard is a cube 3 ft by 3 ft by 3 ft, so 3 times 3 times 3 is 27 cubic feet, or about 0.76 cubic metres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much concrete do I need for a 10x12 ft slab 4 inches thick?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 10 by 12 ft slab 4 inches thick is 40 cubic feet, or 1.48 cubic yards, before waste. With the default 5% waste allowance that is 42 cubic feet, needing 70 bags of 80 lb mix, or 2 cubic yards of ready-mix ordered to the nearest half yard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does concrete weigh per cubic foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 150 lb per cubic foot for normal-weight concrete, or about 4,050 lb per cubic yard. The default 10 by 12 ft slab above weighs about 6,300 lb including its 5% waste allowance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I order bags or ready-mix concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bags suit small jobs: up to about half a cubic yard, mixing bag by bag is practical. Above that, ready-mix delivered by truck is usually cheaper per cubic yard and far faster, and it avoids the strength risk of a slab poured in many small batches over hours. This calculator prices both so you can compare."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/" aria-current="page">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Calculator</p>
+    <h1>Concrete Calculator</h1>
+    <p class="lede">How much concrete for your slab, footing or column — the volume in
+    cubic feet, cubic yards and cubic metres, the bags of mix to buy, the
+    ready-mix to order, the weight, and what each option costs.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ Slab, footing &amp; column</li>
+      <li>✓ Bags vs ready-mix priced</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete calculator">
+    <h2>Calculate your concrete</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Shape</legend>
+      <div class="field">
+        <label for="mode">What are you pouring?</label>
+        <select id="mode">
+          <option value="slab" selected>Slab — length × width × depth</option>
+          <option value="footing">Footing — length × width × depth</option>
+          <option value="column">Column / post — diameter × height</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset id="rectFields">
+      <legend>Slab / footing size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="length">Length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="length" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="width">Width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="width" value="12" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field">
+        <label for="depth">Depth (<span class="depth-label">in</span>)</label>
+        <input type="number" id="depth" value="4" min="0.5" step="0.5" inputmode="decimal">
+        <span class="hint">4 in is standard for a patio slab; 6 in for a driveway or anything carrying vehicles.</span>
+      </div>
+    </fieldset>
+
+    <fieldset id="columnFields" style="display:none">
+      <legend>Column / post size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="diameter">Diameter (<span class="depth-label">in</span>)</label>
+          <input type="number" id="diameter" value="12" min="1" step="1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="height">Height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="height" value="4" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field">
+        <label for="columnCount">Number of identical columns</label>
+        <input type="number" id="columnCount" value="1" min="1" step="1" inputmode="numeric">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and prices</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">5% covers spillage and uneven ground. Use 10% on rough or sloping ground.</span>
+        </div>
+        <div class="field">
+          <label for="bagPrice">Price per 80 lb bag ($)</label>
+          <input type="number" id="bagPrice" value="5.50" min="0" step="0.1" inputmode="decimal">
+          <span class="hint">Enter your supplier's price for the 80 lb bag.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="readyMixPrice">Ready-mix price per cu yd ($)</label>
+        <input type="number" id="readyMixPrice" value="150" min="0" step="5" inputmode="decimal">
+        <span class="hint">Delivered ready-mix, per cubic yard. Enter your supplier's quote.</span>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outVolume">42.0 cu ft</span><br>
+      <span id="outVolumeSub">including 5% waste — 1.56 cu yd (1.19 m³)</span></p>
+      <div class="result-line"><span>Volume before waste</span><span class="value" id="outBaseVolume">40.0 cu ft (1.48 cu yd)</span></div>
+      <div class="result-line"><span>80 lb bags (0.60 cu ft each)</span><span class="value" id="outBags80">70 bags</span></div>
+      <div class="result-line"><span>60 lb bags (0.45 cu ft each)</span><span class="value" id="outBags60">94 bags</span></div>
+      <div class="result-line"><span>40 lb bags (0.30 cu ft each)</span><span class="value" id="outBags40">140 bags</span></div>
+      <div class="result-line"><span>Ready-mix to order</span><span class="value" id="outReadyMix">2.0 cu yd</span></div>
+      <div class="result-line"><span>Weight</span><span class="value" id="outWeight">6,300 lb (2,858 kg)</span></div>
+      <div class="result-line"><span>Cost in 80 lb bags</span><span class="value" id="outBagCost">$385.00</span></div>
+      <div class="result-line"><span>Cost as ready-mix</span><span class="value" id="outReadyMixCost">$300.00</span></div>
+      <p class="notice">Ready-mix is rounded up to the nearest 0.5 cu yd — suppliers do not
+      sell smaller fractions, and a short load costs more than a little extra
+      concrete. All figures are estimates; confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>Concrete is sold by volume, but the volume is the easy part — the expensive
+  mistake is ordering the wrong form of it. A small footing mixed from bags is
+  cheap and practical; the same job in ready-mix can cost double once the
+  truck's minimum load and delivery fee are added. A big slab done in bags is
+  the opposite mistake: dozens of bags, hours of mixing, and a slab poured in
+  batches that cure at different rates. This calculator gives you both numbers
+  for the same pour, so you can see which side of that line your job falls on.</p>
+  <p>It covers the three shapes most jobs need — a rectangular slab or footing,
+  and a round column or post hole — in feet or metres. Bag yields are the
+  standard Quikrete figures: an 80 lb bag yields 0.60 cubic feet, a 60 lb bag
+  0.45 cubic feet and a 40 lb bag 0.30 cubic feet, so 45, 60 and 90 bags
+  respectively make one cubic yard. Ready-mix is rounded up to the nearest
+  half cubic yard, the way suppliers sell it, and the weight uses 150 lb per
+  cubic foot, the standard figure for normal-weight concrete.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Slab / footing volume</strong> = length × width × depth.</p>
+    <p><strong>Column volume</strong> = π × (diameter ÷ 2)² × height, × number of columns.</p>
+    <p><strong>Volume with waste</strong> = volume × (1 + waste %).</p>
+    <p><strong>1 cu yd = 27 cu ft</strong>; 1 cu ft = 0.0283 m³.</p>
+    <p><strong>Bags needed</strong> = volume with waste ÷ bag yield (80 lb: 0.60 cu ft; 60 lb: 0.45 cu ft; 40 lb: 0.30 cu ft), rounded up.</p>
+    <p><strong>Ready-mix to order</strong> = volume with waste in cu yd, rounded up to the nearest 0.5 cu yd.</p>
+    <p><strong>Weight</strong> = volume with waste × 150 lb per cu ft.</p>
+    <p><strong>Cost in bags</strong> = 80 lb bags × price per bag. <strong>Cost as ready-mix</strong> = ready-mix cu yd × price per cu yd.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 10 × 12 ft slab 4 in (0.333 ft) thick is 10 × 12 × 0.333 = 40 cu ft. With 5% waste that is 42 cu ft, or 42 ÷ 27 = 1.56 cu yd. Bags: 42 ÷ 0.60 = 70 bags of 80 lb mix. Ready-mix: 1.56 cu yd rounded up to the nearest 0.5 cu yd is 2.0 cu yd. Weight: 42 × 150 = 6,300 lb.</p>
+  </div>
+
+  <h2>Bags per cubic yard</h2>
+  <p>Standard Quikrete yields — the same figures the calculator uses.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Bag size</th><th>Yield per bag</th><th>Bags per cu yd</th><th>Bags per cu ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>80 lb</td><td>0.60 cu ft</td><td>45</td><td>1.67</td></tr>
+        <tr><td>60 lb</td><td>0.45 cu ft</td><td>60</td><td>2.22</td></tr>
+        <tr><td>40 lb</td><td>0.30 cu ft</td><td>90</td><td>3.33</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many 80 lb bags of concrete are in a cubic yard?</summary>
+      <p>45 bags. Each 80 lb bag yields 0.60 cubic feet and a cubic yard is 27
+      cubic feet, so 27 ÷ 0.60 = 45. A 60 lb bag yields 0.45 cubic feet, so 60
+      bags make a yard; a 40 lb bag yields 0.30 cubic feet, so 90 bags make a
+      yard. Add your waste allowance on top — with 5% waste a yard takes
+      about 48 bags of 80 lb mix.</p>
+    </details>
+    <details>
+      <summary>How many cubic feet are in a cubic yard of concrete?</summary>
+      <p>27 cubic feet. A cubic yard is a cube 3 ft by 3 ft by 3 ft, so
+      3 × 3 × 3 = 27 cubic feet, or about 0.76 cubic metres. To convert any
+      volume in cubic feet to cubic yards, divide by 27.</p>
+    </details>
+    <details>
+      <summary>How much concrete do I need for a 10x12 ft slab 4 inches thick?</summary>
+      <p>40 cubic feet, or 1.48 cubic yards, before waste. With the default 5%
+      waste allowance that is 42 cubic feet, needing 70 bags of 80 lb mix, or
+      2 cubic yards of ready-mix ordered to the nearest half yard. The pour
+      weighs about 6,300 lb.</p>
+    </details>
+    <details>
+      <summary>How much does concrete weigh per cubic foot?</summary>
+      <p>About 150 lb per cubic foot for normal-weight concrete, or about
+      4,050 lb per cubic yard. The default 10 by 12 ft slab above weighs about
+      6,300 lb including its 5% waste allowance. Lightweight mixes weigh less;
+      check the mix data sheet if weight matters for your structure.</p>
+    </details>
+    <details>
+      <summary>Should I order bags or ready-mix concrete?</summary>
+      <p>Bags suit small jobs: up to about half a cubic yard, mixing bag by bag
+      is practical. Above that, ready-mix delivered by truck is usually
+      cheaper per cubic yard and far faster, and it avoids the strength risk
+      of a slab poured in many small batches over hours. This calculator
+      prices both so you can compare — for the default slab, bags cost $385
+      against $300 for ready-mix at the default prices, before any delivery
+      fee on the truck.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert any volume into the unit suppliers sell in.</li>
+      <li><a href="/gravel-calculator/">Gravel Calculator</a> — the base layer that goes under a slab.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> — bricks and mortar for the wall on top of your footing.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — what a wall, foundations included, costs to build.</li>
+      <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a> — cubic feet, cubic yards and cubic metres explained.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Bag yields, ready-mix prices and
+  concrete weights vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var CUFT_PER_M3 = 35.3147;
+  var CUFT_PER_CUYD = 27;
+  var IN_PER_FT = 12;
+  var CM_PER_IN = 2.54;
+  var WEIGHT_LB_PER_CUFT = 150;
+  var KG_PER_LB = 0.45359237;
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  var money = function (n) { return "$" + n.toFixed(2); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var mode = $("mode").value || "slab";
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 5;
+    if (wastePct > 50) wastePct = 50;
+    var bagPrice = parseFloat($("bagPrice").value);
+    if (!isFinite(bagPrice) || bagPrice < 0) bagPrice = 5.50;
+    var readyMixPrice = parseFloat($("readyMixPrice").value);
+    if (!isFinite(readyMixPrice) || readyMixPrice < 0) readyMixPrice = 150;
+
+    var baseCuFt, shapeLabel;
+    if (mode === "column") {
+      var dia = readNum("diameter", 12); /* in (ft mode) or cm (m mode) */
+      var hgt = readNum("height", 4);    /* ft or m */
+      var count = parseInt($("columnCount").value, 10);
+      if (!isFinite(count) || count < 1) count = 1;
+      var diaFt = unit === "ft" ? dia / IN_PER_FT : dia / 100 / FT_TO_M;
+      var hgtFt = unit === "ft" ? hgt : hgt / FT_TO_M;
+      baseCuFt = Math.PI * Math.pow(diaFt / 2, 2) * hgtFt * count;
+      shapeLabel = count + (count === 1 ? " column" : " columns") + " of " +
+        dia + (unit === "ft" ? " in" : " cm") + " diameter × " + hgt + " " + unit + " high";
+    } else {
+      var len = readNum("length", 10);   /* ft or m */
+      var wid = readNum("width", 12);
+      var dep = readNum("depth", 4);     /* in (ft mode) or cm (m mode) */
+      var lenFt = unit === "ft" ? len : len / FT_TO_M;
+      var widFt = unit === "ft" ? wid : wid / FT_TO_M;
+      var depFt = unit === "ft" ? dep / IN_PER_FT : dep / 100 / FT_TO_M;
+      baseCuFt = lenFt * widFt * depFt;
+      shapeLabel = (mode === "footing" ? "Footing " : "Slab ") + len + " × " + wid +
+        " " + unit + " × " + dep + (unit === "ft" ? " in" : " cm") + " deep";
+    }
+
+    var volCuFt = baseCuFt * (1 + wastePct / 100);
+    var volCuYd = volCuFt / CUFT_PER_CUYD;
+    var volM3 = volCuFt / CUFT_PER_M3;
+    var baseCuYd = baseCuFt / CUFT_PER_CUYD;
+    var bags80 = Math.ceil(volCuFt / 0.60);
+    var bags60 = Math.ceil(volCuFt / 0.45);
+    var bags40 = Math.ceil(volCuFt / 0.30);
+    var readyMixCuYd = Math.ceil(volCuYd * 2) / 2;
+    var weightLb = volCuFt * WEIGHT_LB_PER_CUFT;
+    var weightKg = weightLb * KG_PER_LB;
+    var bagCost = bags80 * bagPrice;
+    var readyMixCost = readyMixCuYd * readyMixPrice;
+
+    $("outVolume").textContent = volCuFt.toFixed(1) + " cu ft";
+    $("outVolumeSub").textContent = "including " + wastePct + "% waste — " +
+      volCuYd.toFixed(2) + " cu yd (" + volM3.toFixed(2) + " m³)";
+    $("outBaseVolume").textContent = baseCuFt.toFixed(1) + " cu ft (" + baseCuYd.toFixed(2) + " cu yd)";
+    $("outBags80").textContent = fmt(bags80) + (bags80 === 1 ? " bag" : " bags");
+    $("outBags60").textContent = fmt(bags60) + (bags60 === 1 ? " bag" : " bags");
+    $("outBags40").textContent = fmt(bags40) + (bags40 === 1 ? " bag" : " bags");
+    $("outReadyMix").textContent = readyMixCuYd.toFixed(1) + " cu yd";
+    $("outWeight").textContent = fmt(weightLb) + " lb (" + fmt(weightKg) + " kg)";
+    $("outBagCost").textContent = money(bagCost);
+    $("outReadyMixCost").textContent = money(readyMixCost);
+
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> " + shapeLabel +
+      " is " + baseCuFt.toFixed(1) + " cu ft. With " + wastePct + "% waste that is " +
+      volCuFt.toFixed(1) + " cu ft, or " + volCuFt.toFixed(1) + " ÷ 27 = " +
+      volCuYd.toFixed(2) + " cu yd. Bags: " + volCuFt.toFixed(1) + " ÷ 0.60 = " +
+      bags80 + " bags of 80 lb mix. Ready-mix: " + volCuYd.toFixed(2) +
+      " cu yd rounded up to the nearest 0.5 cu yd is " + readyMixCuYd.toFixed(1) +
+      " cu yd. Weight: " + volCuFt.toFixed(1) + " × 150 = " + fmt(weightLb) + " lb.";
+
+    if ($("rectFields")) $("rectFields").style.display = (mode === "column") ? "none" : "";
+    if ($("columnFields")) $("columnFields").style.display = (mode === "column") ? "" : "none";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    /* Lengths/heights convert ft <-> m; depths/diameters convert in <-> cm. */
+    var lenIds = ["length", "width", "height"];
+    for (var i = 0; i < lenIds.length; i++) {
+      var el = $(lenIds[i]), v = parseFloat(el.value);
+      if (!isFinite(v)) continue;
+      el.value = next === "m" ? (v * FT_TO_M).toFixed(4) : (v / FT_TO_M).toFixed(4);
+    }
+    var smallIds = ["depth", "diameter"];
+    for (var j = 0; j < smallIds.length; j++) {
+      var el2 = $(smallIds[j]), v2 = parseFloat(el2.value);
+      if (!isFinite(v2)) continue;
+      el2.value = next === "m" ? (v2 * CM_PER_IN).toFixed(2) : (v2 / CM_PER_IN).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var k = 0; k < labels.length; k++) labels[k].textContent = unit;
+    var dlabels = document.querySelectorAll(".depth-label");
+    for (var m = 0; m < dlabels.length; m++) dlabels[m].textContent = unit === "ft" ? "in" : "cm";
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["mode", "length", "width", "depth", "diameter", "height", "columnCount",
+    "waste", "bagPrice", "readyMixPrice"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

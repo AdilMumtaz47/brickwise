@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stair Calculator — Risers, Treads &amp; Stringer Length | BrickWise</title>
+<meta name="description" content="Free stair calculator: enter total rise and tread depth to get the number of risers, actual riser height, total run and stringer length, checked against US IRC limits. Includes a live stair diagram.">
+<link rel="canonical" href="https://www.brickwisecalc.com/stair-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Stair Calculator",
+      "url": "https://www.brickwisecalc.com/stair-calculator/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "description": "Calculate stair risers, treads, total run and stringer length from total rise, with IRC code checks and a live diagram.",
+      "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is the maximum riser height allowed by code?", "acceptedAnswer": { "@type": "Answer", "text": "Under the US International Residential Code (IRC R311.7.5.1), the maximum riser height is 7 3/4 inches (197 mm). Local amendments can allow more, and the UK Building Regulations (Approved Document K) allow a maximum riser of 220 mm." } },
+        { "@type": "Question", "name": "What is the minimum tread depth for stairs?", "acceptedAnswer": { "@type": "Answer", "text": "The IRC requires a minimum tread depth of 10 inches (254 mm). The UK Building Regulations require a minimum going of 220 mm. Deeper treads are more comfortable; 11 inches is a common choice." } },
+        { "@type": "Question", "name": "How many risers do I need for a 9 foot rise?", "acceptedAnswer": { "@type": "Answer", "text": "A 9 foot (108 inch) rise with a target riser of 7.5 inches needs 15 risers, giving an actual riser height of 7.2 inches. With 15 risers there are 14 treads." } },
+        { "@type": "Question", "name": "How do you calculate stringer length?", "acceptedAnswer": { "@type": "Answer", "text": "By Pythagoras: stringer length is the square root of (total rise squared + total run squared). For a 108 inch rise and a 154 inch run, that is the square root of 35,380, or about 188 inches." } },
+        { "@type": "Question", "name": "What is the 2R + T rule for comfortable stairs?", "acceptedAnswer": { "@type": "Answer", "text": "A comfortable stair has twice the riser height plus the tread depth between about 24 and 26 inches (610 to 660 mm). For example, a 7.2 inch riser with an 11 inch tread gives 2 x 7.2 + 11 = 25.4 inches." } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.brickwisecalc.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Stair Calculator", "item": "https://www.brickwisecalc.com/stair-calculator/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/" aria-current="page">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap narrow">
+<p class="breadcrumb"><a href="/">Home</a> › Stair Calculator</p>
+<h1>Stair Calculator</h1>
+<p class="lede">Risers, treads, total run and stringer length from one measurement — the total rise.</p>
+
+<p>A staircase is a piece of arithmetic before it is a piece of carpentry. You know the total rise — the floor-to-floor height, measured from the finished floor below to the finished floor above — and from that one number the whole flight follows: how many risers you need, how high each one actually is, how many treads, how far the stair runs across the floor, and how long the stringer board must be. This stair calculator does all of it as you type, draws the flight to scale, and checks the result against the building code, so a stair that looks right on paper is also one you are allowed to build.</p>
+<p>The code limits matter because they are safety limits, not suggestions. Under the US International Residential Code (IRC R311.7.5), a riser may be no higher than 7&nbsp;¾ inches and a tread no less than 10 inches deep, and the largest riser in a flight may not exceed the smallest by more than ⅜ inch — which is why every riser in a flight is cut to exactly the same height. The UK Building Regulations (Approved Document K) differ: a maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm. Comfort has its own rule of thumb on top of the code: twice the riser plus the tread (2R&nbsp;+&nbsp;T) should land between 24 and 26 inches. Measure the rise carefully, including the thickness of the finished flooring at both ends, because a quarter inch of error there is spread across every step.</p>
+
+<section class="calc" aria-label="Stair calculator">
+  <fieldset>
+    <legend>Units</legend>
+    <div class="toggle" role="group" aria-label="Measurement units">
+      <button type="button" id="unitIn" aria-pressed="true">Inches</button>
+      <button type="button" id="unitMm" aria-pressed="false">Millimetres</button>
+    </div>
+  </fieldset>
+  <div class="field-row">
+    <div class="field">
+      <label for="rise">Total rise, floor to floor <span class="hint" id="riseUnit">(in)</span></label>
+      <input type="number" id="rise" min="0" step="any" value="108">
+    </div>
+    <div class="field">
+      <label for="tread">Tread depth <span class="hint" id="treadUnit">(in)</span></label>
+      <input type="number" id="tread" min="0" step="any" value="11">
+    </div>
+  </div>
+  <fieldset>
+    <legend>How do you want to set the risers?</legend>
+    <div class="toggle" role="group" aria-label="Riser mode">
+      <button type="button" id="modeTarget" aria-pressed="true">Target riser height</button>
+      <button type="button" id="modeCount" aria-pressed="false">Number of risers</button>
+    </div>
+  </fieldset>
+  <div class="field-row">
+    <div class="field" id="targetField">
+      <label for="targetRiser">Desired riser height <span class="hint" id="targetUnit">(in)</span></label>
+      <input type="number" id="targetRiser" min="0" step="any" value="7.5">
+    </div>
+    <div class="field" id="countField" hidden>
+      <label for="riserCount">Number of risers</label>
+      <input type="number" id="riserCount" min="1" step="1" value="15">
+    </div>
+  </div>
+  <div class="diagram">
+    <svg id="stairSvg" viewBox="0 0 600 360" role="img" aria-label="Stair profile diagram showing risers, treads, total rise, total run and stringer"></svg>
+  </div>
+  <div class="results" aria-live="polite">
+    <h2>Your stair</h2>
+    <p><span class="result-big" id="outRisers">15 risers × 7.2 in</span></p>
+    <div class="result-line"><span>Number of risers</span><span class="value" id="outRiserCount">15</span></div>
+    <div class="result-line"><span>Actual riser height</span><span class="value" id="outRiser">7.20 in</span></div>
+    <div class="result-line"><span>Number of treads</span><span class="value" id="outTreads">14</span></div>
+    <div class="result-line"><span>Total run</span><span class="value" id="outRun">154.0 in (12 ft 10 in)</span></div>
+    <div class="result-line"><span>Stringer length</span><span class="value" id="outStringer">188.1 in (15 ft 8 in)</span></div>
+    <div class="result-line"><span>Stair angle</span><span class="value" id="outAngle">35.0°</span></div>
+    <div class="result-line"><span>Comfort check (2R + T)</span><span class="value" id="outComfort">25.4 in — comfortable</span></div>
+    <div class="result-line"><span>IRC riser ≤ 7¾ in</span><span class="value" id="checkRiser">✓ Pass</span></div>
+    <div class="result-line"><span>IRC tread ≥ 10 in</span><span class="value" id="checkTread">✓ Pass</span></div>
+    <p class="notice" id="warnNote"></p>
+  </div>
+</section>
+
+<h2>How the stair calculation works</h2>
+<div class="formula">
+  <p><strong>Formulas</strong></p>
+  <p><code>Number of risers = Total rise ÷ desired riser height, rounded up</code></p>
+  <p><code>Actual riser height = Total rise ÷ number of risers</code></p>
+  <p><code>Number of treads = Number of risers − 1</code></p>
+  <p><code>Total run = Number of treads × tread depth</code></p>
+  <p><code>Stringer length = √(total rise² + total run²)</code></p>
+  <p><code>Stair angle = arctan(total rise ÷ total run)</code></p>
+</div>
+<p>Risers are rounded <em>up</em>, never down: rounding down would make each riser taller than the one you asked for, and a riser over the code maximum is the one mistake that forces a rebuild. Because the total rise is divided evenly, every riser in the flight is identical, which also satisfies the code rule that risers in one flight vary by no more than ⅜ inch. There is one fewer tread than risers, because the top step is the upper floor itself. The stringer is the hypotenuse of the right triangle formed by the total rise and the total run, so Pythagoras gives its length directly — add a little extra board length for the cuts at each end. The limits checked on this page are the US IRC: maximum riser 7&nbsp;¾&nbsp;in (R311.7.5.1) and minimum tread 10&nbsp;in (R311.7.5.2). In the UK, Approved Document K allows a maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm, and also requires 2R&nbsp;+&nbsp;G to fall between 550&nbsp;mm and 700&nbsp;mm. Your local code may amend these figures — always confirm with your building department.</p>
+
+<h2>Worked example</h2>
+<p>A 9&nbsp;ft floor-to-floor rise is 108 inches. With a desired riser of 7.5 inches: 108 ÷ 7.5 = 14.4, rounded up to 15 risers, so the actual riser is 108 ÷ 15 = 7.2 inches. There are 14 treads; at 11 inches each the total run is 154 inches (12&nbsp;ft 10&nbsp;in). The stringer is √(108² + 154²) = √35,380 ≈ 188.1 inches (15&nbsp;ft 8&nbsp;in), at an angle of 35.0°. The comfort check is 2 × 7.2 + 11 = 25.4 inches, inside the 24–26 inch band, and both IRC limits pass.</p>
+
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<details>
+  <summary>What is the maximum riser height allowed by code?</summary>
+  <p>Under the US International Residential Code (IRC R311.7.5.1), the maximum riser height is 7&nbsp;¾ inches (197&nbsp;mm). Local amendments can allow more — some jurisdictions permit 8&nbsp;¼ inches. The UK Building Regulations (Approved Document K) allow a maximum riser of 220&nbsp;mm. There is no IRC minimum riser, but risers under 4 inches are a tripping hazard.</p>
+</details>
+<details>
+  <summary>What is the minimum tread depth for stairs?</summary>
+  <p>The IRC requires a minimum tread depth of 10 inches (254&nbsp;mm), measured nosing to nosing. The UK Building Regulations require a minimum going of 220&nbsp;mm. Deeper treads are more comfortable; 11 inches is a common choice, and the nosing projection of ¾ to 1&nbsp;¼ inches adds to the usable depth.</p>
+</details>
+<details>
+  <summary>How many risers do I need for a 9 foot rise?</summary>
+  <p>A 9 foot (108 inch) rise with a target riser of 7.5 inches needs 15 risers, giving an actual riser height of 7.2 inches. With 15 risers there are 14 treads. Always round the riser count up, so the actual riser never exceeds the height you planned for.</p>
+</details>
+<details>
+  <summary>How do you calculate stringer length?</summary>
+  <p>By Pythagoras: stringer length is the square root of (total rise squared + total run squared). For a 108 inch rise and a 154 inch run, that is the square root of 35,380, or about 188 inches. Buy the board a little long — the plumb and level cuts at each end eat into the length.</p>
+</details>
+<details>
+  <summary>What is the 2R + T rule for comfortable stairs?</summary>
+  <p>A comfortable stair has twice the riser height plus the tread depth between about 24 and 26 inches (610 to 660&nbsp;mm). For example, a 7.2 inch riser with an 11 inch tread gives 2 × 7.2 + 11 = 25.4 inches. Stairs outside that band still meet code, but they feel steep or awkward to climb.</p>
+</details>
+</section>
+
+<section class="related">
+<h2>Related calculators and guides</h2>
+<ul>
+  <li><a href="/brick-calculator/">Brick Calculator</a> — bricks and mortar for the walls around the stair.</li>
+  <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — volume for a concrete stair base or landing.</li>
+  <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar for a brick or block stair.</li>
+  <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a> — the code limits and comfort rules in full.</li>
+</ul>
+</section>
+
+<p class="notice">All calculations are estimates and a code check, not a substitute for your local building code. Confirm the adopted edition and any local amendments with your building department before you build.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  var unit = 'in'; // 'in' or 'mm'
+  var mode = 'target'; // 'target' or 'count'
+  var $ = function (id) { return document.getElementById(id); };
+  var IN_PER_MM = 1 / 25.4;
+  var MAX_RISER_IN = 7.75, MIN_TREAD_IN = 10;
+
+  function fmt(n, dp) {
+    return n.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp });
+  }
+  function ftIn(totalIn) {
+    var ft = Math.floor(totalIn / 12);
+    var inch = totalIn - ft * 12;
+    return ft + ' ft ' + fmt(inch, Math.abs(inch - Math.round(inch)) < 1e-9 ? 0 : 1) + ' in';
+  }
+  function showLen(inches) {
+    return unit === 'in' ? fmt(inches, 2) + ' in' : fmt(inches * 25.4, 0) + ' mm';
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+  function calc() {
+    var riseIn = (parseFloat($('rise').value) || 0) * (unit === 'mm' ? IN_PER_MM : 1);
+    var treadIn = (parseFloat($('tread').value) || 0) * (unit === 'mm' ? IN_PER_MM : 1);
+    var risers;
+    if (mode === 'target') {
+      var target = (parseFloat($('targetRiser').value) || 0) * (unit === 'mm' ? IN_PER_MM : 1);
+      risers = target > 0 && riseIn > 0 ? Math.ceil(riseIn / target) : 0;
+    } else {
+      risers = Math.max(0, Math.round(parseFloat($('riserCount').value) || 0));
+    }
+    if (riseIn <= 0 || risers <= 0 || treadIn <= 0) {
+      $('outRisers').textContent = 'Enter a rise, tread and riser to see your stair.';
+      ['outRiserCount', 'outRiser', 'outTreads', 'outRun', 'outStringer', 'outAngle', 'outComfort', 'checkRiser', 'checkTread'].forEach(function (id) { $(id).textContent = '—'; });
+      $('warnNote').textContent = '';
+      $('stairSvg').innerHTML = '';
+      return;
+    }
+    var riserIn = riseIn / risers;
+    var treads = risers - 1;
+    var runIn = treads * treadIn;
+    var stringerIn = Math.sqrt(riseIn * riseIn + runIn * runIn);
+    var angle = Math.atan2(riseIn, runIn) * 180 / Math.PI;
+    var twoRT = 2 * riserIn + treadIn;
+
+    $('outRisers').textContent = risers + ' risers × ' + (unit === 'in' ? fmt(riserIn, 2) + ' in' : fmt(riserIn * 25.4, 0) + ' mm');
+    $('outRiserCount').textContent = risers;
+    $('outRiser').textContent = showLen(riserIn);
+    $('outTreads').textContent = treads;
+    $('outRun').textContent = unit === 'in' ? fmt(runIn, 1) + ' in (' + ftIn(runIn) + ')' : fmt(runIn * 25.4, 0) + ' mm';
+    $('outStringer').textContent = unit === 'in' ? fmt(stringerIn, 1) + ' in (' + ftIn(stringerIn) + ')' : fmt(stringerIn * 25.4, 0) + ' mm';
+    $('outAngle').textContent = fmt(angle, 1) + '°';
+    $('outComfort').textContent = (unit === 'in' ? fmt(twoRT, 1) + ' in' : fmt(twoRT * 25.4, 0) + ' mm') +
+      (twoRT >= 24 && twoRT <= 26 ? ' — comfortable' : ' — outside the 24–26 in comfort band');
+
+    var riserOk = riserIn <= MAX_RISER_IN + 1e-9;
+    var treadOk = treadIn >= MIN_TREAD_IN - 1e-9;
+    $('checkRiser').textContent = riserOk ? '✓ Pass' : '✗ Fail — over 7¾ in';
+    $('checkTread').textContent = treadOk ? '✓ Pass' : '✗ Fail — under 10 in';
+    var warn = '';
+    if (!riserOk) {
+      var need = Math.ceil(riseIn / MAX_RISER_IN);
+      warn = 'Riser exceeds the IRC maximum of 7¾ in. Use at least ' + need + ' risers (' +
+        (unit === 'in' ? fmt(riseIn / need, 2) + ' in' : fmt(riseIn / need * 25.4, 0) + ' mm') + ' each) to comply.';
+    } else if (!treadOk) {
+      warn = 'Tread is under the IRC minimum of 10 in. Increase the tread depth to at least 10 in (254 mm).';
+    }
+    $('warnNote').textContent = warn;
+
+    draw(risers, riserIn, treads, treadIn, riseIn, runIn);
+  }
+
+  function draw(risers, riserIn, treads, treadIn, riseIn, runIn) {
+    var W = 600, H = 360, padL = 70, padR = 20, padT = 30, padB = 50;
+    var sx = (W - padL - padR) / Math.max(runIn, 1);
+    var sy = (H - padT - padB) / Math.max(riseIn, 1);
+    var s = Math.min(sx, sy);
+    var x0 = padL, yBase = H - padB;
+    var x = x0, y = yBase, d = 'M ' + x.toFixed(1) + ' ' + y.toFixed(1);
+    for (var i = 0; i < risers; i++) {
+      y -= riserIn * s;
+      d += ' L ' + x.toFixed(1) + ' ' + y.toFixed(1);
+      if (i < treads) { x += treadIn * s; d += ' L ' + x.toFixed(1) + ' ' + y.toFixed(1); }
+    }
+    var xTop = x, yTop = y;
+    var depthPx = Math.max(10, 7 * s); // stringer depth, about 7 in
+    var dx = runIn * s, dy = -(riseIn * s);
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var nx = -dy / len * (depthPx / 2), ny = dx / len * (depthPx / 2);
+    var runLabel = unit === 'in' ? 'Total run ' + fmt(runIn, 1) + ' in' : 'Total run ' + fmt(runIn * 25.4, 0) + ' mm';
+    var riseLabel = unit === 'in' ? 'Rise ' + fmt(riseIn, 1) + ' in' : 'Rise ' + fmt(riseIn * 25.4, 0) + ' mm';
+    var stepLabel = unit === 'in' ? 'Riser ' + fmt(riserIn, 2) + ' in × tread ' + fmt(treadIn, 1) + ' in' :
+      'Riser ' + fmt(riserIn * 25.4, 0) + ' mm × tread ' + fmt(treadIn * 25.4, 0) + ' mm';
+    $('stairSvg').innerHTML =
+      '<line x1="' + (x0 + nx).toFixed(1) + '" y1="' + (yBase + ny).toFixed(1) + '" x2="' + (xTop + nx).toFixed(1) + '" y2="' + (yTop + ny).toFixed(1) + '" stroke="#f4ede3" stroke-width="' + depthPx.toFixed(1) + '"/>' +
+      '<line x1="' + (x0 + 2 * nx).toFixed(1) + '" y1="' + (yBase + 2 * ny).toFixed(1) + '" x2="' + (xTop + 2 * nx).toFixed(1) + '" y2="' + (yTop + 2 * ny).toFixed(1) + '" stroke="#a83c2a" stroke-width="1.5"/>' +
+      '<path d="' + d + '" fill="none" stroke="#23201d" stroke-width="2.5"/>' +
+      '<line x1="' + (x0 - 12) + '" y1="' + yBase + '" x2="' + (x0 - 12) + '" y2="' + yTop + '" stroke="#5c564f" stroke-width="1"/>' +
+      '<line x1="' + x0 + '" y1="' + (yBase + 12) + '" x2="' + xTop + '" y2="' + (yBase + 12) + '" stroke="#5c564f" stroke-width="1"/>' +
+      '<text x="' + (x0 - 18) + '" y="' + ((yBase + yTop) / 2) + '" font-size="13" fill="#23201d" text-anchor="middle" transform="rotate(-90 ' + (x0 - 18) + ' ' + ((yBase + yTop) / 2) + ')">' + esc(riseLabel) + '</text>' +
+      '<text x="' + ((x0 + xTop) / 2) + '" y="' + (yBase + 32) + '" font-size="13" fill="#23201d" text-anchor="middle">' + esc(runLabel) + '</text>' +
+      '<text x="' + (W / 2) + '" y="18" font-size="13" font-weight="bold" fill="#23201d" text-anchor="middle">' + esc(stepLabel) + ' — ' + risers + ' risers, ' + treads + ' treads</text>';
+  }
+
+  function setUnit(u) {
+    if (u === unit) return;
+    var f = (u === 'mm') ? 25.4 : IN_PER_MM;
+    ['rise', 'tread', 'targetRiser'].forEach(function (id) {
+      var v = parseFloat($(id).value);
+      if (!isNaN(v)) $(id).value = Math.round(v * f * 10) / 10;
+    });
+    unit = u;
+    $('unitIn').setAttribute('aria-pressed', u === 'in' ? 'true' : 'false');
+    $('unitMm').setAttribute('aria-pressed', u === 'mm' ? 'true' : 'false');
+    $('riseUnit').textContent = u === 'in' ? '(in)' : '(mm)';
+    $('treadUnit').textContent = u === 'in' ? '(in)' : '(mm)';
+    $('targetUnit').textContent = u === 'in' ? '(in)' : '(mm)';
+    calc();
+  }
+
+  function setMode(m) {
+    mode = m;
+    $('modeTarget').setAttribute('aria-pressed', m === 'target' ? 'true' : 'false');
+    $('modeCount').setAttribute('aria-pressed', m === 'count' ? 'true' : 'false');
+    $('targetField').hidden = m !== 'target';
+    $('countField').hidden = m !== 'count';
+    calc();
+  }
+
+  ['rise', 'tread', 'targetRiser', 'riserCount'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  $('unitIn').addEventListener('click', function () { setUnit('in'); });
+  $('unitMm').addEventListener('click', function () { setUnit('mm'); });
+  $('modeTarget').addEventListener('click', function () { setMode('target'); });
+  $('modeCount').addEventListener('click', function () { setMode('count'); });
+  calc();
+})();
+</script>
+</body>
+</html>

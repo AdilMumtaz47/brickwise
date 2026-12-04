@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combined Brick Calculator — Walls, Openings, Bond &amp; Cost | BrickWise</title>
+<meta name="description" content="Free combined brick calculator: up to four walls with doors and windows, bond-pattern waste, courses, mortar, materials and labour cost, and total weight — in one calculation.">
+<link rel="canonical" href="https://www.brickwisecalc.com/combined-brick-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Combined Brick Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/combined-brick-calculator/",
+      "description": "Calculate bricks, mortar, courses, cost and weight for up to four walls with openings and a bond pattern, in one calculation.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Combined Brick Calculator",
+          "item": "https://www.brickwisecalc.com/combined-brick-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many bricks do I need for two 10x8 ft walls with a door?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two 10 by 8 ft walls are 160 sq ft; subtracting one 3 by 6.67 ft door (20 sq ft) leaves 140 sq ft. In US modular brick at 6.86 bricks per sq ft that is 961 bricks before waste, or 1,010 with the 5% running-bond allowance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much extra waste does a herringbone bond need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 45-degree herringbone bond needs about 15% extra bricks for cuts, against 5% for running bond, 3% for stack bond, 7% for English bond, 10% for Flemish bond and 8% for basket weave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does bricklaying labour cost per square foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Published 2026 guides put bricklaying labour at roughly $10 to $20 per square foot of wall. The calculator defaults to $15 per square foot, the middle of that range; enter your bricklayer's quote for a figure that matches your job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a brick weigh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A US modular brick weighs about 4.3 lb, and a pallet of about 525 of them weighs around 2,250 lb. Larger bricks weigh more in proportion to their volume: a UK standard brick is about 6.1 lb and an Australian standard brick about 8.1 lb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I subtract doors and windows from the brick count?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Measure each opening and subtract its area from the wall area before multiplying by bricks per square foot. A standard door is about 20 sq ft, a window about 12 sq ft and a single garage door about 56 sq ft. Do not subtract the brickwork around the opening, such as soldier courses or lintel bearings."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/" aria-current="page">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Combined Brick Calculator</p>
+    <h1>Combined Brick Calculator</h1>
+    <p class="lede">A whole job in one calculation: up to four walls, doors and windows
+    subtracted, your bond pattern's waste, the courses, the mortar, and the
+    materials, labour and total cost — plus the weight of the bricks.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ Up to 4 walls &amp; openings</li>
+      <li>✓ Bond, mortar &amp; cost included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Combined brick calculator">
+    <h2>Calculate your whole job</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Walls (leave unused walls at 0)</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="len1">Wall 1 length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="len1" value="10" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="hgt1">Wall 1 height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="hgt1" value="8" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="len2">Wall 2 length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="len2" value="10" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="hgt2">Wall 2 height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="hgt2" value="8" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="len3">Wall 3 length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="len3" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="hgt3">Wall 3 height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="hgt3" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="len4">Wall 4 length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="len4" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="hgt4">Wall 4 height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="hgt4" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Openings to subtract</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="doors">Doors (3 × 6.67 ft = 20 sq ft each)</label>
+          <input type="number" id="doors" value="1" min="0" step="1" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="windows">Windows (3 × 4 ft = 12 sq ft each)</label>
+          <input type="number" id="windows" value="0" min="0" step="1" inputmode="numeric">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="garage">Garage doors (8 × 7 ft = 56 sq ft each)</label>
+          <input type="number" id="garage" value="0" min="0" step="1" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="customOpening">Other openings, total area (<span id="customUnitLabel">sq ft</span>)</label>
+          <input type="number" id="customOpening" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Opening sizes are the standard sizes above. If an opening is a
+      different size, put its area in "Other openings" instead of counting it
+      as a standard door or window.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Brick, joint and bond</legend>
+      <div class="field">
+        <label for="brickSize">Brick size</label>
+        <select id="brickSize">
+          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joint">Mortar joint</label>
+        <select id="joint">
+          <option value="0.25">1/4 in (6.4 mm)</option>
+          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.5">1/2 in (12.7 mm)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="bond">Bond pattern (waste allowance)</label>
+        <select id="bond">
+          <option value="running" selected>Running bond — +5%</option>
+          <option value="stack">Stack bond — +3%</option>
+          <option value="english">English bond — +7%</option>
+          <option value="flemish">Flemish bond — +10%</option>
+          <option value="basket">Basket weave — +8%</option>
+          <option value="herringbone">Herringbone 45° — +15%</option>
+        </select>
+        <span class="hint">The bond waste replaces a generic waste allowance — do not add another one on top.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Prices</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="pricePer1000">Cost per 1,000 bricks ($)</label>
+          <input type="number" id="pricePer1000" value="650" min="0" step="10" inputmode="decimal">
+          <span class="hint">Enter your supplier's quote.</span>
+        </div>
+        <div class="field">
+          <label for="labourPerSqFt">Labour cost per sq ft ($)</label>
+          <input type="number" id="labourPerSqFt" value="15" min="0" step="1" inputmode="decimal">
+          <span class="hint">Published 2026 guides: $10–$20 per sq ft. Default $15 is the middle of that range.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">1,010 bricks</span><br>
+      to order, including bond waste</p>
+      <div class="result-line"><span>Gross wall area</span><span class="value" id="outGrossArea">160 sq ft</span></div>
+      <div class="result-line"><span>Openings subtracted</span><span class="value" id="outOpenings">20 sq ft</span></div>
+      <div class="result-line"><span>Net wall area</span><span class="value" id="outNetArea">140 sq ft (13.01 m²)</span></div>
+      <div class="result-line"><span>Bricks per sq ft</span><span class="value" id="outPerSqFt">6.86</span></div>
+      <div class="result-line"><span>Bricks needed (no waste)</span><span class="value" id="outBase">961</span></div>
+      <div class="result-line"><span>Bond waste</span><span class="value" id="outBondWaste">+5% (running bond)</span></div>
+      <div class="result-line"><span>Total courses (all walls)</span><span class="value" id="outCourses">74</span></div>
+      <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.25 m³ (8.9 cu ft)</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags</span><span class="value" id="outBags">22 bags</span></div>
+      <div class="result-line"><span>Or site mix: cement</span><span class="value" id="outCement">97 kg (4 × 25 kg bags)</span></div>
+      <div class="result-line"><span>Or site mix: sand</span><span class="value" id="outSand">430 kg (0.27 m³)</span></div>
+      <div class="result-line"><span>Total brick weight</span><span class="value" id="outWeight">4,343 lb (1,970 kg)</span></div>
+      <div class="result-line"><span>Materials cost (bricks)</span><span class="value" id="outBrickCost">$656.50</span></div>
+      <div class="result-line"><span>Labour cost</span><span class="value" id="outLabourCost">$2,100.00</span></div>
+      <div class="result-line"><span>Total cost (bricks + labour)</span><span class="value" id="outTotalCost">$2,756.50</span></div>
+      <p class="notice">Total is bricks plus labour only — mortar, sand, cement, foundations,
+      scaffolding and delivery are extra. All figures are estimates; confirm
+      quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>Most brick jobs are not one wall. They are two garden walls and a pier, or
+  a house front with a door and three windows, and adding those up wall by wall
+  is where counts go wrong — an opening forgotten here, a waste allowance
+  applied twice there. This calculator does the whole job at once. Enter up to
+  four walls, count the doors, windows and garage doors to subtract, pick your
+  brick size and bond, and it gives you one brick count, one course total, one
+  mortar quantity, one weight and one cost for the job.</p>
+  <p>It reuses the exact maths of the
+  <a href="/brick-calculator/">brick calculator</a>: the same bricks per square
+  foot for each size and joint (6.86 per sq ft for US modular with a 3/8-inch
+  joint), the same mortar method — the joints of 1,000 modular bricks hold about
+  8.1 cubic feet of mortar, plus 15% waste — and the same site-mix figures
+  (1:4 cement to sand, dry factor 1.33, cement 1,440 kg/m³, sand 1,600 kg/m³).
+  The only difference is the waste: instead of a flat 10%, the bond pattern
+  sets it, because a herringbone floor cuts far more bricks than a running-bond
+  wall. Labour uses the published 2026 range from the
+  <a href="/guides/brick-wall-cost-guide/">brick wall cost guide</a> — $10 to
+  $20 per square foot, defaulting to $15.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Bricks per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)) — all in inches.</p>
+    <p><strong>Gross area</strong> = sum of (wall length × wall height) over all walls.</p>
+    <p><strong>Openings</strong> = doors × 20 + windows × 12 + garage doors × 56 sq ft, plus any custom opening area.</p>
+    <p><strong>Net area</strong> = gross area − openings.</p>
+    <p><strong>Bricks needed</strong> = net area × bricks per sq ft, rounded up.</p>
+    <p><strong>Bricks to order</strong> = bricks needed × (1 + bond waste %).</p>
+    <p><strong>Courses</strong> = sum over walls of (wall height ÷ course height), each rounded up; course height = brick height + joint.</p>
+    <p><strong>Mortar volume</strong> = wall volume − brick volume (one brick cell minus the brick itself, through the full depth of the wall), plus 15% for mortar waste. One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³ — an assumption used across this site, not a verified manufacturer figure; check your bag. Site mix uses a 1:4 cement-to-sand ratio by volume, with dry volume = wet volume × 1.33, cement at 1,440&nbsp;kg/m³ and sand at 1,600&nbsp;kg/m³.</p>
+    <p><strong>Brick weight</strong> = bricks to order × weight per brick. A US modular brick weighs about 4.3 lb; other sizes scale by brick volume.</p>
+    <p><strong>Materials cost</strong> = bricks to order × price per 1,000 ÷ 1,000. <strong>Labour cost</strong> = net area × labour per sq ft. <strong>Total cost</strong> = materials cost + labour cost.</p>
+    <p id="workedExample"><strong>Worked example:</strong> two 10 × 8 ft walls are 160 sq ft gross. Less one door (20 sq ft) leaves 140 sq ft net. US modular brick with a 3/8 in joint takes 6.86 bricks per sq ft, so 140 × 6.86 = 961 bricks. Running bond adds 5%: 961 × 1.05 = 1,010 bricks to order. At $650 per 1,000, the bricks cost $656.50; labour at $15 per sq ft over 140 sq ft is $2,100.00; total $2,756.50.</p>
+  </div>
+
+  <h2>Bond patterns and their waste</h2>
+  <p>The waste figure is the extra bricks to allow for the cuts each bond needs. Herringbone is the hungriest bond on this site; stack bond, with its straight vertical joints, cuts the least.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Bond pattern</th><th>Waste allowance</th><th>Where it is used</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Running bond</td><td>+5%</td><td>Standard walls — the default</td></tr>
+        <tr><td>Stack bond</td><td>+3%</td><td>Modern walls, feature panels</td></tr>
+        <tr><td>English bond</td><td>+7%</td><td>Structural walls, alternating courses</td></tr>
+        <tr><td>Flemish bond</td><td>+10%</td><td>Decorative walls, alternating headers and stretchers</td></tr>
+        <tr><td>Basket weave</td><td>+8%</td><td>Paving and feature panels</td></tr>
+        <tr><td>Herringbone 45°</td><td>+15%</td><td>Paving — every edge brick is cut at 45°</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many bricks do I need for two 10x8 ft walls with a door?</summary>
+      <p>Two 10 by 8 ft walls are 160 sq ft; subtracting one 3 by 6.67 ft door
+      (20 sq ft) leaves 140 sq ft. In US modular brick at 6.86 bricks per sq
+      ft that is 961 bricks before waste, or 1,010 with the 5% running-bond
+      allowance. The mortar for those 961 bricks is about 0.25 m³ (8.9 cu ft)
+      including 15% waste, or about 22 bags of 25 kg pre-mixed mortar.</p>
+    </details>
+    <details>
+      <summary>How much extra waste does a herringbone bond need?</summary>
+      <p>About 15% extra bricks for a 45-degree herringbone bond, against 5%
+      for running bond, 3% for stack bond, 7% for English bond, 10% for
+      Flemish bond and 8% for basket weave. On the default two-wall job above,
+      herringbone would need 1,106 bricks instead of 1,010 — nearly 100 extra
+      bricks for the same wall area, all of it in cuts.</p>
+    </details>
+    <details>
+      <summary>How much does bricklaying labour cost per square foot?</summary>
+      <p>Published 2026 guides put bricklaying labour at roughly $10 to $20
+      per square foot of wall. The calculator defaults to $15 per square foot,
+      the middle of that range. For the default job (140 sq ft net) that is
+      $2,100 in labour — more than three times the $656.50 the bricks cost,
+      which is normal: on most brickwork the laying costs more than the bricks.
+      Enter your bricklayer's quote for a figure that matches your job, and
+      see the <a href="/guides/brick-wall-cost-guide/">brick wall cost guide</a>
+      for the full breakdown.</p>
+    </details>
+    <details>
+      <summary>How much does a brick weigh?</summary>
+      <p>A US modular brick weighs about 4.3 lb, and a pallet of about 525 of
+      them weighs around 2,250 lb. Larger bricks weigh more in proportion to
+      their volume: a US standard brick is about 4.5 lb, a UK standard brick
+      about 6.1 lb and an Australian standard brick about 8.1 lb. The default
+      job's 1,010 modular bricks weigh about 4,343 lb — just under two tons,
+      so check the delivery vehicle and the ground they will sit on.</p>
+    </details>
+    <details>
+      <summary>Do I subtract doors and windows from the brick count?</summary>
+      <p>Yes. Measure each opening and subtract its area from the wall area
+      before multiplying by bricks per square foot. A standard door is about
+      20 sq ft, a window about 12 sq ft and a single garage door about 56 sq
+      ft. Do not subtract the brickwork around the opening, such as soldier
+      courses or lintel bearings — those bricks are still laid, so the
+      calculator's opening sizes cover the clear opening only.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/brick-calculator/">Brick Calculator</a> — bricks, mortar and cost for a single wall.</li>
+      <li><a href="/courses-planner/">Courses Planner</a> — courses, heights and the exact joint width for your wall.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — the full cost of a wall, labour included.</li>
+      <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a> — the bonds, how they look and how they are laid.</li>
+      <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a> — the step-by-step method, including openings.</li>
+      <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a> — pallet counts and weights by brick size.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Brick sizes, joint widths, bag
+  yields and prices vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var MM_PER_IN = 25.4;
+  var FT_TO_M = 0.3048;
+  var SQFT_PER_M2 = 10.7639;
+  var CUFT_PER_M3 = 35.3147;
+  var BAG_M3 = 0.012;          /* one 25 kg bag of pre-mixed mortar ~ 0.012 m3 (assumed yield, unverified) */
+  var MORTAR_WASTE = 1.15;     /* 15% mortar waste allowance */
+  var DRY_FACTOR = 1.33;       /* wet-to-dry volume factor for site mix */
+  var CEMENT_DENSITY = 1440;   /* kg per m3 */
+  var SAND_DENSITY = 1600;     /* kg per m3 */
+  var MODULAR_VOLUME = 194 * 92 * 57; /* mm3 */
+  var MODULAR_WEIGHT_LB = 4.3;
+
+  var PRESETS = {
+    modular:  { label: "US modular", l: 194, h: 57, d: 92 },
+    standard: { label: "US standard", l: 203, h: 57, d: 92 },
+    uk:       { label: "UK standard", l: 215, h: 65, d: 102.5 },
+    au:       { label: "Australian standard", l: 230, h: 76, d: 110 }
+  };
+
+  var BONDS = {
+    running:     { label: "running bond", waste: 5 },
+    stack:       { label: "stack bond", waste: 3 },
+    english:     { label: "English bond", waste: 7 },
+    flemish:     { label: "Flemish bond", waste: 10 },
+    basket:      { label: "basket weave", waste: 8 },
+    herringbone: { label: "herringbone 45°", waste: 15 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  var money = function (n) { return "$" + n.toFixed(2); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+
+  function calc() {
+    var preset = PRESETS[$("brickSize").value] || PRESETS.modular;
+    var jointIn = parseFloat($("joint").value) || 0.375;
+    var jointMm = jointIn * MM_PER_IN;
+    var bond = BONDS[$("bond").value] || BONDS.running;
+    var price = readNum("pricePer1000", 650);
+    var labourRate = readNum("labourPerSqFt", 15);
+
+    /* Walls: convert each length/height to metres, then to sq ft. */
+    var grossSqFt = 0, totalCourses = 0;
+    var wallIds = [["len1", "hgt1"], ["len2", "hgt2"], ["len3", "hgt3"], ["len4", "hgt4"]];
+    for (var i = 0; i < wallIds.length; i++) {
+      var len = readNum(wallIds[i][0], 0);
+      var hgt = readNum(wallIds[i][1], 0);
+      if (len <= 0 || hgt <= 0) continue;
+      var lenM = unit === "ft" ? len * FT_TO_M : len;
+      var hgtM = unit === "ft" ? hgt * FT_TO_M : hgt;
+      grossSqFt += lenM * hgtM * SQFT_PER_M2;
+      totalCourses += Math.ceil((hgtM * 1000) / (preset.h + jointMm));
+    }
+
+    var doors = Math.max(0, Math.floor(readNum("doors", 0)));
+    var windows = Math.max(0, Math.floor(readNum("windows", 0)));
+    var garage = Math.max(0, Math.floor(readNum("garage", 0)));
+    var custom = readNum("customOpening", 0);
+    var customSqFt = unit === "ft" ? custom : custom * SQFT_PER_M2;
+    var openingSqFt = doors * 20 + windows * 12 + garage * 56 + customSqFt;
+    var netSqFt = Math.max(0, grossSqFt - openingSqFt);
+    var netM2 = netSqFt / SQFT_PER_M2;
+
+    var perM2 = 1e6 / ((preset.l + jointMm) * (preset.h + jointMm));
+    var perSqFt = perM2 / SQFT_PER_M2;
+    var base = Math.ceil(netM2 * perM2);
+    var withWaste = Math.ceil(base * (1 + bond.waste / 100));
+
+    /* Mortar: same method as the brick calculator, on the base brick count. */
+    var mortarPerBrick = ((preset.l + jointMm) * (preset.h + jointMm) * preset.d
+      - preset.l * preset.h * preset.d) / 1e9; /* m3 */
+    var wetOrder = base * mortarPerBrick * MORTAR_WASTE;
+    var bags = Math.ceil(wetOrder / BAG_M3);
+    var dry = wetOrder * DRY_FACTOR;
+    var cementKg = dry / 5 * CEMENT_DENSITY;
+    var sandKg = dry * 4 / 5 * SAND_DENSITY;
+    var sandM3 = dry * 4 / 5;
+
+    /* Weight: modular 4.3 lb, scaled by brick volume for other sizes. */
+    var weightPerBrick = MODULAR_WEIGHT_LB * (preset.l * preset.h * preset.d) / MODULAR_VOLUME;
+    var weightLb = withWaste * weightPerBrick;
+    var weightKg = weightLb * 0.45359237;
+
+    var brickCost = withWaste * price / 1000;
+    var labourCost = netSqFt * labourRate;
+    var totalCost = brickCost + labourCost;
+
+    $("outWithWaste").textContent = fmt(withWaste) + " bricks";
+    $("outGrossArea").textContent = fmt(grossSqFt) + " sq ft";
+    $("outOpenings").textContent = fmt(openingSqFt) + " sq ft";
+    $("outNetArea").textContent = fmt(netSqFt) + " sq ft (" + netM2.toFixed(2) + " m²)";
+    $("outPerSqFt").textContent = perSqFt.toFixed(2);
+    $("outBase").textContent = fmt(base);
+    $("outBondWaste").textContent = "+" + bond.waste + "% (" + bond.label + ")";
+    $("outCourses").textContent = fmt(totalCourses);
+    $("outMortarVol").textContent = wetOrder.toFixed(2) + " m³ (" + (wetOrder * CUFT_PER_M3).toFixed(1) + " cu ft)";
+    $("outBags").textContent = fmt(bags) + (bags === 1 ? " bag" : " bags");
+    $("outCement").textContent = fmt(cementKg) + " kg (" + Math.ceil(cementKg / 25) + " × 25 kg bags)";
+    $("outSand").textContent = fmt(sandKg) + " kg (" + sandM3.toFixed(2) + " m³)";
+    $("outWeight").textContent = fmt(weightLb) + " lb (" + fmt(weightKg) + " kg)";
+    $("outBrickCost").textContent = money(brickCost);
+    $("outLabourCost").textContent = money(labourCost);
+    $("outTotalCost").textContent = money(totalCost);
+
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> two 10 × 8 ft walls are " +
+      fmt(grossSqFt) + " sq ft gross. Less " + fmt(openingSqFt) + " sq ft of openings leaves " +
+      fmt(netSqFt) + " sq ft net. " + preset.label + " brick with a " + jointIn +
+      " in joint takes " + perSqFt.toFixed(2) + " bricks per sq ft, so " + fmt(netSqFt) +
+      " × " + perSqFt.toFixed(2) + " = " + fmt(base) + " bricks. " + bond.label +
+      " adds " + bond.waste + "%: " + fmt(base) + " × " + (1 + bond.waste / 100).toFixed(2) +
+      " = " + fmt(withWaste) + " bricks to order. At " + money(price) + " per 1,000, the bricks cost " +
+      money(brickCost) + "; labour at " + money(labourRate) + " per sq ft over " + fmt(netSqFt) +
+      " sq ft is " + money(labourCost) + "; total " + money(totalCost) + ".";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var ids = ["len1", "hgt1", "len2", "hgt2", "len3", "hgt3", "len4", "hgt4"];
+    for (var i = 0; i < ids.length; i++) {
+      var el = $(ids[i]), v = parseFloat(el.value);
+      if (!isFinite(v)) continue;
+      el.value = next === "m" ? (v * FT_TO_M).toFixed(2) : (v / FT_TO_M).toFixed(2);
+    }
+    /* Custom opening area converts sq ft <-> m², not ft <-> m. */
+    var co = $("customOpening"), cv = parseFloat(co.value);
+    if (isFinite(cv)) {
+      co.value = next === "m" ? (cv / SQFT_PER_M2).toFixed(2) : (cv * SQFT_PER_M2).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var j = 0; j < labels.length; j++) labels[j].textContent = unit;
+    $("customUnitLabel").textContent = unit === "ft" ? "sq ft" : "m²";
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["len1", "hgt1", "len2", "hgt2", "len3", "hgt3", "len4", "hgt4",
+    "doors", "windows", "garage", "customOpening",
+    "brickSize", "joint", "bond", "pricePer1000", "labourPerSqFt"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

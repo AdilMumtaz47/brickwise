@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mulch Calculator — How Much Mulch Do I Need? | BrickWise</title>
+<meta name="description" content="Free mulch calculator: enter bed length, width and depth to get cubic yards, cubic feet and the number of 2 cu ft bags. Depth guidance for beds, trees and paths included.">
+<link rel="canonical" href="https://www.brickwisecalc.com/mulch-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Mulch Calculator",
+      "url": "https://www.brickwisecalc.com/mulch-calculator/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "description": "Calculate how much mulch you need in cubic yards, cubic feet and 2 cubic foot bags from bed size and depth.",
+      "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How many bags of mulch are in a cubic yard?", "acceptedAnswer": { "@type": "Answer", "text": "One cubic yard holds 27 cubic feet, so it is 13.5 bags of 2 cubic feet, or 9 bags of 3 cubic feet. In practice you buy 14 two-cubic-foot bags per yard." } },
+        { "@type": "Question", "name": "How deep should mulch be?", "acceptedAnswer": { "@type": "Answer", "text": "2 to 3 inches for most flower and shrub beds. Around trees 2 to 4 inches, kept 3 to 6 inches back from the trunk. More than 4 inches can suffocate roots and hold moisture against stems." } },
+        { "@type": "Question", "name": "How much mulch do I need for a 10 ft by 10 ft bed at 3 inches deep?", "acceptedAnswer": { "@type": "Answer", "text": "10 ft x 10 ft x 3 inches is 25 cubic feet, or 0.93 cubic yards — 13 bags of 2 cubic feet. One cubic yard covers 108 square feet at 3 inches deep." } },
+        { "@type": "Question", "name": "Is it cheaper to buy mulch in bulk or in bags?", "acceptedAnswer": { "@type": "Answer", "text": "Bulk by the cubic yard is usually much cheaper once a job passes about 2 to 3 cubic yards. Bags make sense for small beds, top-ups, and anywhere a delivery truck cannot reach." } },
+        { "@type": "Question", "name": "How often should I top up mulch?", "acceptedAnswer": { "@type": "Answer", "text": "Once a year in most gardens, as the old layer decomposes and thins. Measure what is left first — a 1 inch top-up is often enough, rather than a full fresh layer." } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.brickwisecalc.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Mulch Calculator", "item": "https://www.brickwisecalc.com/mulch-calculator/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/" aria-current="page">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap narrow">
+<p class="breadcrumb"><a href="/">Home</a> › Mulch Calculator</p>
+<h1>Mulch Calculator</h1>
+<p class="lede">Work out how much mulch your beds need — in cubic yards for bulk delivery, or bags for the garden centre.</p>
+
+<p>Mulch is sold by volume, and the only question that really matters is depth. A bed that looks like it needs five bags can easily need twelve, or just two, because doubling the depth doubles the order. This mulch calculator turns your bed's length, width and depth into cubic yards, cubic feet and the number of 2&nbsp;cubic&nbsp;foot bags, so you can order once and finish the job instead of making a second trip mid-afternoon.</p>
+<p>For most flower and shrub beds, <strong>2 to 3 inches is the right depth</strong>: enough to hold moisture in the soil and shade out weed seeds, but not so deep that it smothers roots or traps damp against stems. Around trees you can go 2 to 4 inches, keeping the mulch 3 to 6 inches back from the trunk — mulch piled against bark rots it. Paths take 3 to 4 inches, and a yearly top-up of an existing bed usually needs only 1 inch, so measure what is left before you buy a full fresh layer. More than 4 inches does real harm: a thick layer sheds water, starves roots of air and gives pests somewhere to hide. If you work in metres, switch the units and the calculator converts everything for you.</p>
+
+<section class="calc" aria-label="Mulch calculator">
+  <fieldset>
+    <legend>Units</legend>
+    <div class="toggle" role="group" aria-label="Measurement units">
+      <button type="button" id="unitFt" aria-pressed="true">Feet / inches</button>
+      <button type="button" id="unitM" aria-pressed="false">Metres / cm</button>
+    </div>
+  </fieldset>
+  <div class="field-row">
+    <div class="field">
+      <label for="length">Bed length <span class="hint" id="lengthUnit">(ft)</span></label>
+      <input type="number" id="length" min="0" step="any" value="20">
+    </div>
+    <div class="field">
+      <label for="width">Bed width <span class="hint" id="widthUnit">(ft)</span></label>
+      <input type="number" id="width" min="0" step="any" value="10">
+    </div>
+    <div class="field">
+      <label for="depth">Depth <span class="hint" id="depthUnit">(in)</span></label>
+      <input type="number" id="depth" min="0" step="any" value="3">
+    </div>
+  </div>
+  <div class="results" aria-live="polite">
+    <h2>Your mulch</h2>
+    <p><span class="result-big" id="outYd">1.85 cubic yards</span></p>
+    <div class="result-line"><span>Volume</span><span class="value" id="outFt">50.0 cubic feet</span></div>
+    <div class="result-line"><span>2 cu ft bags</span><span class="value" id="outBags2">25 bags</span></div>
+    <div class="result-line"><span>3 cu ft bags</span><span class="value" id="outBags3">17 bags</span></div>
+    <div class="result-line"><span>One cubic yard covers at this depth</span><span class="value" id="outCover">108 sq ft</span></div>
+    <div class="result-line"><span>Bed area</span><span class="value" id="outArea">200 sq ft</span></div>
+    <p class="notice">Depth guidance: 2–3 inches for most beds. More than 4 inches can suffocate roots.</p>
+  </div>
+</section>
+
+<h2>How the mulch calculation works</h2>
+<div class="formula">
+  <p><strong>Formula</strong></p>
+  <p><code>Volume (ft³) = Length (ft) × Width (ft) × Depth (in) ÷ 12</code></p>
+  <p><code>Cubic yards = Volume (ft³) ÷ 27</code></p>
+  <p><code>Bags = Volume (ft³) ÷ bag size (ft³), rounded up</code></p>
+  <p><code>Coverage of 1 cubic yard = 324 ÷ depth (in) square feet</code></p>
+</div>
+<p>One cubic yard is 27 cubic feet, so it holds 13.5 bags of 2 cubic feet, or 9 bags of 3 cubic feet. Coverage follows straight from the same maths: at 3 inches deep one yard covers 108 square feet, at 2 inches it covers 162, and at 4 inches only 81. The depth figures on this page follow the published horticultural consensus used by university extension services — 2 to 3 inches for planted beds, up to 4 inches around trees and on paths, never more.</p>
+
+<h2>How much a cubic yard covers</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Depth</th><th>1 cubic yard covers</th><th>1 bag (2 cu ft) covers</th><th>Use</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1 in</td><td>324 sq ft</td><td>24 sq ft</td><td>Yearly top-up</td></tr>
+    <tr><td>2 in</td><td>162 sq ft</td><td>12 sq ft</td><td>Beds, light cover</td></tr>
+    <tr><td>3 in</td><td>108 sq ft</td><td>8 sq ft</td><td>Standard bed depth</td></tr>
+    <tr><td>4 in</td><td>81 sq ft</td><td>6 sq ft</td><td>Trees, paths</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Worked example</h2>
+<p>A 20&nbsp;ft × 10&nbsp;ft bed at 3 inches deep: 20 × 10 × (3 ÷ 12) = 50 cubic feet, which is 50 ÷ 27 = 1.85 cubic yards. In bags that is 50 ÷ 2 = 25 bags of 2 cubic feet. Bulk yards usually round to the nearest half or quarter yard, so order 2 cubic yards, or buy 25 bags.</p>
+
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<details>
+  <summary>How many bags of mulch are in a cubic yard?</summary>
+  <p>One cubic yard holds 27 cubic feet, so it is 13.5 bags of 2 cubic feet, or 9 bags of 3 cubic feet. In practice you buy 14 two-cubic-foot bags per yard, since you cannot buy half a bag.</p>
+</details>
+<details>
+  <summary>How deep should mulch be?</summary>
+  <p>2 to 3 inches for most flower and shrub beds. Around trees 2 to 4 inches, kept 3 to 6 inches back from the trunk. Paths take 3 to 4 inches. More than 4 inches can suffocate roots, trap moisture against stems and encourage fungal disease.</p>
+</details>
+<details>
+  <summary>How much mulch do I need for a 10 ft by 10 ft bed at 3 inches deep?</summary>
+  <p>10 × 10 × (3 ÷ 12) = 25 cubic feet, or 0.93 cubic yards — 13 bags of 2 cubic feet. One cubic yard covers 108 square feet at 3 inches deep, so a single yard just about covers a 10 × 10 bed.</p>
+</details>
+<details>
+  <summary>Is it cheaper to buy mulch in bulk or in bags?</summary>
+  <p>Bulk by the cubic yard is usually much cheaper once a job passes about 2 to 3 cubic yards, even with a delivery fee. Bags make sense for small beds, top-ups, and anywhere a delivery truck cannot reach. Compare the two with this calculator: multiply the bag count by the store price and set it against a bulk quote.</p>
+</details>
+<details>
+  <summary>How often should I top up mulch?</summary>
+  <p>Once a year in most gardens, as the old layer decomposes and thins. Measure what is left first — a 1 inch top-up is often enough, rather than a full fresh layer. Rake the old mulch level before adding new, and never bury the stems of plants.</p>
+</details>
+</section>
+
+<section class="related">
+<h2>Related calculators and guides</h2>
+<ul>
+  <li><a href="/brick-calculator/">Brick Calculator</a> — bricks and mortar for garden walls and edging.</li>
+  <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert cubic yards to cubic feet, cubic metres, litres and gallons.</li>
+  <li><a href="/gravel-calculator/">Gravel Calculator</a> — the same volume maths for paths and driveways.</li>
+  <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a> — depth by plant type, and the mistakes to avoid.</li>
+</ul>
+</section>
+
+<p class="notice">All calculations are estimates. Bag sizes vary by brand — the cubic feet printed on the bag governs.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  var unit = 'ft';
+  var $ = function (id) { return document.getElementById(id); };
+  var inputs = ['length', 'width', 'depth'];
+
+  function fmt(n, dp) {
+    return n.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp });
+  }
+
+  function calc() {
+    var L = parseFloat($('length').value) || 0;
+    var W = parseFloat($('width').value) || 0;
+    var D = parseFloat($('depth').value) || 0;
+    var volFt3, area, cover, depthIn;
+    if (unit === 'ft') {
+      volFt3 = L * W * (D / 12);
+      area = L * W;
+      depthIn = D;
+    } else {
+      var volM3 = L * W * (D / 100);
+      volFt3 = volM3 * 35.3146667;
+      area = L * W;
+      depthIn = D / 2.54;
+    }
+    var volYd3 = volFt3 / 27;
+    var coverSqFt = depthIn > 0 ? 324 / depthIn : 0;
+    $('outYd').textContent = fmt(volYd3, 2) + ' cubic yards';
+    $('outFt').textContent = fmt(volFt3, 1) + ' cubic feet';
+    $('outBags2').textContent = Math.ceil(volFt3 / 2).toLocaleString('en-US') + ' bags';
+    $('outBags3').textContent = Math.ceil(volFt3 / 3).toLocaleString('en-US') + ' bags';
+    $('outCover').textContent = unit === 'ft' ? fmt(coverSqFt, 0) + ' sq ft' : fmt(coverSqFt * 0.092903, 1) + ' sq m';
+    $('outArea').textContent = unit === 'ft' ? fmt(area, 0) + ' sq ft' : fmt(area, 2) + ' sq m';
+  }
+
+  function setUnit(u) {
+    if (u === unit) return;
+    var f = (u === 'm') ? 0.3048 : 1 / 0.3048;
+    ['length', 'width'].forEach(function (id) {
+      var v = parseFloat($(id).value);
+      if (!isNaN(v)) $(id).value = Math.round(v * f * 100) / 100;
+    });
+    var d = parseFloat($('depth').value);
+    if (!isNaN(d)) $('depth').value = Math.round(d * (u === 'm' ? 2.54 : 1 / 2.54) * 10) / 10;
+    unit = u;
+    $('unitFt').setAttribute('aria-pressed', u === 'ft' ? 'true' : 'false');
+    $('unitM').setAttribute('aria-pressed', u === 'm' ? 'true' : 'false');
+    $('lengthUnit').textContent = u === 'ft' ? '(ft)' : '(m)';
+    $('widthUnit').textContent = u === 'ft' ? '(ft)' : '(m)';
+    $('depthUnit').textContent = u === 'ft' ? '(in)' : '(cm)';
+    calc();
+  }
+
+  inputs.forEach(function (id) { $(id).addEventListener('input', calc); });
+  $('unitFt').addEventListener('click', function () { setUnit('ft'); });
+  $('unitM').addEventListener('click', function () { setUnit('m'); });
+  calc();
+})();
+</script>
+</body>
+</html>

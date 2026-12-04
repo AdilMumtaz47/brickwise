@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chimney &amp; Fireplace Calculator — Bricks, Firebrick &amp; Flue Liner | BrickWise</title>
+<meta name="description" content="Free chimney and fireplace calculator: face bricks for the chimney stack, firebricks for the firebox lining, flue liner length, fire-pit bricks and mortar, with waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/chimney-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Chimney & Fireplace Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/chimney-calculator/",
+      "description": "Calculate face bricks for a chimney stack, firebricks for a firebox lining, flue liner length, fire-pit bricks and mortar, with waste allowance and estimated cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Chimney Calculator",
+          "item": "https://www.brickwisecalc.com/chimney-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many bricks do I need for a chimney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Count the chimney as a wall: measure the outside face area of every side, multiply by the bricks per square foot for your brick (6.86 for modular with a 3/8-inch joint, the geometric figure; the Brick Industry Association coursing figure is 6.75), and add waste. A chimney breast 5 feet wide and 20 feet tall is 100 square feet of face on one side alone, or about 686 modular bricks before waste — and a chimney is usually two wythes thick, so double it for a solid chimney."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use regular bricks inside a firebox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The inside of the firebox must be lined with firebrick — a dense refractory brick, usually 9 by 4.5 inches — laid in refractory mortar, not regular mortar. Regular clay brick and regular mortar crack and spall under direct fire heat. Firebrick costs about $1.50 to $3 each."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bricks for an outdoor fireplace?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no single number — it depends on the size and design. The reliable method is the wall-area method: add up the square footage of every brick face, subtract the firebox opening, and multiply by the bricks per square foot. As a sense of scale, a fireplace 6 feet wide and 4 feet tall with a 4-foot chimney, built as a block core with a modular brick face, takes about 780 face bricks, about 100 concrete blocks and about 75 firebricks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bricks for a brick fire pit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A round fire pit is counted by its circumference, not its wall area. For a pit 3 feet across and 2 feet high, the outside face is about 19 square feet, or about 130 modular bricks before waste — plus firebrick for the inside face if the pit is lined. A fire pit installation typically costs $300 to $1,400."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long a flue liner does a chimney need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The liner runs the full height of the chimney, from the firebox to the top of the stack. This calculator gives the liner length for the stack above the roofline — the part you measured — so add the height from the firebox to the roofline for the full liner length. A flue liner costs about $19.50 to $30 per linear foot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a chimney rebuild cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A chimney rebuild above the roofline typically costs $2,500 to $8,000, and the brick is the smallest part of that bill. The cost is in the staging: roof staging with tie-offs, tear-down and haul-away, a flue liner at $19.50 to $30 per linear foot, a new crown and a stainless cap at $128 to $195."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/" aria-current="page">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Chimney Calculator</p>
+    <h1>Chimney &amp; Fireplace Calculator — Bricks, Firebrick &amp; Flue Liner</h1>
+    <p class="lede">Enter your chimney stack, firebox and optional fire pit, and get
+    the face bricks, firebricks, flue liner length, mortar and estimated cost.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ Chimney, firebox &amp; fire pit in one</li>
+      <li>✓ Waste &amp; cost included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Chimney and fireplace calculator">
+    <h2>Calculate your chimney &amp; fireplace</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Chimney stack (above the roofline)</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="stackW">Stack width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="stackW" value="2" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="stackD">Stack depth (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="stackD" value="2" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="stackH">Stack height above roofline (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="stackH" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field">
+        <label for="wythes">Wall thickness</label>
+        <select id="wythes">
+          <option value="1" selected>1 wythe — single skin (veneer / block core behind)</option>
+          <option value="2">2 wythes — solid chimney (double the face bricks)</option>
+        </select>
+        <span class="hint">A chimney is usually two wythes thick when solid; with a
+        block core, one wythe of face brick is enough.</span>
+      </div>
+      <p class="hint">Measure all four sides of the stack above the roofline, not
+      just the front. The face area is the perimeter × the height.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Brick and joint</legend>
+      <div class="field">
+        <label for="brickSize">Brick size</label>
+        <select id="brickSize">
+          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joint">Mortar joint</label>
+        <select id="joint">
+          <option value="0.25">1/4 in (6.4 mm)</option>
+          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.5">1/2 in (12.7 mm)</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Firebox</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="fbW">Firebox width (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="fbW" value="3" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="fbH">Firebox height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="fbH" value="2.5" min="0" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="fbD">Firebox depth (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="fbD" value="1.5" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field">
+        <label for="lining">Firebrick lining</label>
+        <select id="lining">
+          <option value="yes" selected>Yes — line the firebox with firebrick (back, sides &amp; top)</option>
+          <option value="no">No — no firebox lining (enter 0 for the firebox size instead)</option>
+        </select>
+        <span class="hint">Never line a firebox with regular brick: use firebrick
+        (9 × 4½ in face) laid in refractory mortar.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Fire pit (optional)</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="pitDia">Fire-pit diameter (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="pitDia" value="0" min="0" step="0.1" inputmode="decimal">
+          <span class="hint">Enter 0 for no fire pit.</span>
+        </div>
+        <div class="field">
+          <label for="pitH">Fire-pit height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="pitH" value="0" min="0" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">10% covers normal cuts and breakage.</span>
+        </div>
+        <div class="field">
+          <label for="pricePer1000">Cost per 1,000 face bricks ($)</label>
+          <input type="number" id="pricePer1000" value="650" min="0" step="10" inputmode="decimal">
+          <span class="hint">Enter your supplier's quote. Firebrick is priced separately at $2 each.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">604 face bricks</span><br>
+      to order, including waste</p>
+      <div class="result-line"><span>Chimney face area</span><span class="value" id="outFaceArea">80 sq ft (7.43 m²)</span></div>
+      <div class="result-line"><span>Face bricks needed (no waste)</span><span class="value" id="outBase">549</span></div>
+      <div class="result-line"><span>Bricks per sq ft</span><span class="value" id="outPerSqFt">6.86</span></div>
+      <div class="result-line"><span>Firebricks for the lining</span><span class="value" id="outFirebrick">70</span></div>
+      <div class="result-line"><span>Flue liner length (above roofline)</span><span class="value" id="outLiner">10 ft</span></div>
+      <div class="result-line"><span>Fire-pit bricks</span><span class="value" id="outPit">None</span></div>
+      <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.14 m³ (5.1 cu ft)</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags</span><span class="value" id="outBags">13 bags</span></div>
+      <div class="result-line"><span>Face brick cost</span><span class="value" id="outBrickCost">$392.60</span></div>
+      <div class="result-line"><span>Firebrick cost (@ $2 each)</span><span class="value" id="outFireCost">$140.00</span></div>
+      <div class="result-line"><span>Estimated total (bricks + firebrick)</span><span class="value" id="outCost">$532.60</span></div>
+      <p class="notice">Mortar is for the face bricks (and fire-pit bricks, if
+      any). Firebrick mortar is refractory mortar, not counted here. The flue
+      liner length is for the stack above the roofline only — add the height
+      from the firebox to the roofline for the full liner. One 25&nbsp;kg bag
+      of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³; check your
+      product's stated yield. All figures are estimates; confirm quantities
+      with your supplier.</p>
+    </div>
+  </section>
+
+  <p>There is no single number of bricks for a fireplace or a chimney, because
+  the answer depends entirely on the size and the design. What there is, is one
+  reliable method — the wall-area method — and a handful of published numbers
+  that make it work for every part of the job. A fireplace is several
+  structures stacked together, and each one uses a different material: the face
+  brick on the outside, the firebrick lining the firebox, the concrete block
+  behind the face, and the solid masonry around the firebox and smoke chamber
+  are all counted separately, because they are different sizes and are ordered
+  separately.</p>
+  <p>This calculator counts them as separate lines: the chimney stack by its
+  outside face area (all four sides, one or two wythes), the firebox lining in
+  standard 9 × 4½ inch firebrick, the flue liner by the linear foot, and an
+  optional round fire pit by its circumference — the method the guide uses for
+  a pit 3 feet across and 2 feet high, about 130 modular bricks before waste.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Bricks per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)) — all in inches. For US modular brick with a 3/8 in joint that is 6.86 per sq ft. This calculator uses the 6.86 geometric figure, the same as the <a href="/brick-calculator/">Brick Calculator</a> — not the guide's 6.75 BIA coursing figure, which counts nominal 2⅔-inch courses; the two differ by under 2%.</p>
+    <p><strong>Chimney face area</strong> = 2 × (stack width + stack depth) × stack height — the perimeter times the height, all four sides above the roofline.</p>
+    <p><strong>Face bricks needed</strong> = face area × bricks per sq ft × wythes, rounded up; <strong>to order</strong> = needed × (1 + waste %).</p>
+    <p><strong>Firebricks</strong> = firebox lining area ÷ firebrick face area (9 × 4½ in = 40.5 sq in), rounded up. Lining area = back (width × height) + 2 sides (depth × height) + top (width × depth). Firebrick is priced at $2 each, the midpoint of the guide's $1.50–$3 range.</p>
+    <p><strong>Flue liner length</strong> = stack height above the roofline. The full liner runs from the firebox to the top of the stack, so add the height from the firebox to the roofline.</p>
+    <p><strong>Fire-pit bricks</strong> = circumference ÷ (brick length + joint) × height ÷ (brick height + joint), rounded up — the circumference method. For a pit 3 ft across and 2 ft high in modular brick: π × 36 in ÷ 8 in = 14.14 bricks per course × 24 in ÷ 2.625 in = 9.14 courses = 130 bricks, matching the guide.</p>
+    <p><strong>Mortar volume</strong> = cell volume minus brick volume through the full wall depth, per face brick (stack + fire pit), plus 15% for mortar waste. One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 2 × 2 ft stack,
+    10 ft above the roofline, has a face area of 2 × (2 + 2) × 10 = 80 sq ft.
+    US modular brick at 6.86 per sq ft gives 80 × 6.86 = 549 face bricks, and
+    549 × 1.10 = 604 bricks to order. A 3 × 2.5 × 1.5 ft firebox lined on the
+    back, sides and top needs 19.5 sq ft ÷ 0.281 sq ft per firebrick = 70
+    firebricks.</p>
+  </div>
+  <p>As a sense of scale, the guide's published worked example — a fireplace 6
+  feet wide and 4 feet tall with a 4-foot chimney, built as a block core with
+  a modular brick face — takes about <strong>780 face bricks, about 100
+  concrete blocks and about 75 firebricks</strong>, plus roughly 430 more bricks
+  (before waste) if the hidden solid masonry around the firebox and smoke
+  chamber is built in brick rather than block. Your number will differ with
+  your design — a taller chimney, a wider body or wing walls all add face area
+  — but the method is the same: measure every face, subtract the firebox
+  opening, and multiply. The chimney is the part people undercount: a chimney
+  breast 5 feet wide and 20 feet tall is 100 square feet of face on one side
+  alone, or about 686 modular bricks before waste at the 6.86 figure — and a
+  chimney is usually two wythes thick, so double it for a solid chimney.</p>
+
+  <h2>Face bricks per square foot by brick size</h2>
+  <p>Counts below assume a 3/8-inch joint and a single wythe.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Brick size</th><th>Face (length × height)</th><th>Bricks per sq ft</th><th>Bricks per 100 sq ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>US modular</td><td>194 × 57 mm (7⅝ × 2¼ in)</td><td>6.86</td><td>686</td></tr>
+        <tr><td>US standard</td><td>203 × 57 mm (8 × 2¼ in)</td><td>6.57</td><td>657</td></tr>
+        <tr><td>UK standard</td><td>215 × 65 mm</td><td>5.55</td><td>555</td></tr>
+        <tr><td>Australian standard</td><td>230 × 76 mm</td><td>4.54</td><td>454</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many bricks do I need for a chimney?</summary>
+      <p>Count the chimney as a wall: measure the outside face area of every
+      side, multiply by the bricks per square foot for your brick (6.86 for
+      modular with a 3/8-inch joint, the geometric figure; the Brick Industry
+      Association coursing figure is 6.75), and add waste. A chimney breast 5
+      feet wide and 20 feet tall is 100 square feet of face on one side alone,
+      or about 686 modular bricks before waste — and a chimney is usually two
+      wythes thick, so double it for a solid chimney.</p>
+    </details>
+    <details>
+      <summary>Can I use regular bricks inside a firebox?</summary>
+      <p>No. The inside of the firebox must be lined with firebrick — a dense
+      refractory brick, usually 9 by 4.5 inches — laid in refractory mortar,
+      not regular mortar. Regular clay brick and regular mortar crack and
+      spall under direct fire heat. Firebrick costs about $1.50 to $3 each.</p>
+    </details>
+    <details>
+      <summary>How many bricks for an outdoor fireplace?</summary>
+      <p>There is no single number — it depends on the size and design. The
+      reliable method is the wall-area method: add up the square footage of
+      every brick face, subtract the firebox opening, and multiply by the
+      bricks per square foot. As a sense of scale, a fireplace 6 feet wide and
+      4 feet tall with a 4-foot chimney, built as a block core with a modular
+      brick face, takes about 780 face bricks, about 100 concrete blocks and
+      about 75 firebricks.</p>
+    </details>
+    <details>
+      <summary>How many bricks for a brick fire pit?</summary>
+      <p>A round fire pit is counted by its circumference, not its wall area.
+      For a pit 3 feet across and 2 feet high, the outside face is about 19
+      square feet, or about 130 modular bricks before waste — plus firebrick
+      for the inside face if the pit is lined. A fire pit installation
+      typically costs $300 to $1,400.</p>
+    </details>
+    <details>
+      <summary>How long a flue liner does a chimney need?</summary>
+      <p>The liner runs the full height of the chimney, from the firebox to the
+      top of the stack. This calculator gives the liner length for the stack
+      above the roofline — the part you measured — so add the height from the
+      firebox to the roofline for the full liner length. A flue liner costs
+      about $19.50 to $30 per linear foot.</p>
+    </details>
+    <details>
+      <summary>What does a chimney rebuild cost?</summary>
+      <p>A chimney rebuild above the roofline typically costs $2,500 to $8,000,
+      and the brick is the smallest part of that bill. The cost is in the
+      staging: roof staging with tie-offs, tear-down and haul-away, a flue
+      liner at $19.50 to $30 per linear foot, a new crown and a stainless cap
+      at $128 to $195.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a> — the wall-area method and the worked fireplace example behind this calculator.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> — the face-brick count for any wall, with mortar and cost.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a> — the block core behind a brick-faced fireplace (1.125 blocks per sq ft).</li>
+      <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a> — thin brick is the usual choice for a fireplace refacing.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — the full cost picture, labour included.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Brick sizes, joint widths, bag
+  yields and prices vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var MM_PER_IN = 25.4;
+  var FT_TO_M = 0.3048;
+  var SQFT_PER_M2 = 10.7639;
+  var CUFT_PER_M3 = 35.3147;
+  var BAG_M3 = 0.012;          /* one 25 kg bag of pre-mixed mortar ~ 0.012 m3 (assumed yield) */
+  var MORTAR_WASTE = 1.15;     /* 15% mortar waste allowance */
+  var FIREBRICK_FACE_SQIN = 9 * 4.5; /* standard firebrick face, sq in */
+  var FIREBRICK_PRICE = 2;     /* $ per firebrick, midpoint of guide's $1.50-$3 */
+
+  var PRESETS = {
+    modular:  { label: "US modular",       l: 194, h: 57, d: 92 },
+    standard: { label: "US standard",      l: 203, h: 57, d: 92 },
+    uk:       { label: "UK standard",      l: 215, h: 65, d: 102.5 },
+    au:       { label: "Australian standard", l: 230, h: 76, d: 110 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+
+  function calc() {
+    var w = readNum("stackW", 2);
+    var d = readNum("stackD", 2);
+    var h = readNum("stackH", 10);
+    var wythes = parseInt($("wythes").value, 10) || 1;
+    var preset = PRESETS[$("brickSize").value] || PRESETS.modular;
+    var jointIn = parseFloat($("joint").value) || 0.375;
+    var fbW = readNum("fbW", 3);
+    var fbH = readNum("fbH", 2.5);
+    var fbD = readNum("fbD", 1.5);
+    var lining = $("lining").value === "yes";
+    var pitDia = readNum("pitDia", 0);
+    var pitH = readNum("pitH", 0);
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 10;
+    if (wastePct > 50) wastePct = 50;
+    var price = parseFloat($("pricePer1000").value);
+    if (!isFinite(price) || price < 0) price = 650;
+
+    var toM = function (v) { return unit === "ft" ? v * FT_TO_M : v; };
+    var jointMm = jointIn * MM_PER_IN;
+
+    var faceM2 = 2 * (toM(w) + toM(d)) * toM(h);
+    var faceSqFt = faceM2 * SQFT_PER_M2;
+    var perM2 = 1e6 / ((preset.l + jointMm) * (preset.h + jointMm));
+    var perSqFt = perM2 / SQFT_PER_M2;
+    var base = Math.ceil(faceM2 * perM2 * wythes);
+    var withWaste = Math.ceil(faceM2 * perM2 * wythes * (1 + wastePct / 100));
+
+    /* Firebox lining: back + 2 sides + top, in firebrick faces. */
+    var liningSqFt = 0;
+    if (lining && fbW > 0 && fbH > 0 && fbD > 0) {
+      liningSqFt = fbW * fbH + 2 * fbD * fbH + fbW * fbD;
+    }
+    var liningSqIn = liningSqFt * 144;
+    var firebricks = liningSqFt > 0 ? Math.ceil(liningSqIn / FIREBRICK_FACE_SQIN) : 0;
+
+    /* Fire pit by circumference: bricks per course x courses. */
+    var pitBricks = 0;
+    if (pitDia > 0 && pitH > 0) {
+      var circIn = Math.PI * pitDia * (unit === "ft" ? 12 : 1000 / MM_PER_IN);
+      var heightIn = pitH * (unit === "ft" ? 12 : 1000 / MM_PER_IN);
+      var perCourse = circIn / (preset.l / MM_PER_IN + jointIn);
+      var courses = heightIn / (preset.h / MM_PER_IN + jointIn);
+      pitBricks = Math.ceil(perCourse * courses * (1 + wastePct / 100));
+    }
+
+    /* Mortar: cell minus brick, full depth, for stack + fire-pit bricks. */
+    var mortarPerBrick = ((preset.l + jointMm) * (preset.h + jointMm) * preset.d
+      - preset.l * preset.h * preset.d) / 1e9; /* m3 */
+    var wetOrder = (base + (pitDia > 0 && pitH > 0 ? Math.ceil(pitBricks / (1 + wastePct / 100)) : 0))
+      * mortarPerBrick * MORTAR_WASTE;
+    var bags = Math.ceil(wetOrder / BAG_M3);
+    var brickCost = withWaste * price / 1000;
+    var fireCost = firebricks * FIREBRICK_PRICE;
+
+    $("outWithWaste").textContent = fmt(withWaste) + " face bricks";
+    $("outFaceArea").textContent = fmt(faceSqFt) + " sq ft (" + faceM2.toFixed(2) + " m²)";
+    $("outBase").textContent = fmt(base);
+    $("outPerSqFt").textContent = perSqFt.toFixed(2);
+    $("outFirebrick").textContent = fmt(firebricks);
+    $("outLiner").textContent = (unit === "ft" ? h + " ft" : h + " m");
+    $("outPit").textContent = pitBricks > 0 ? fmt(pitBricks) + " bricks" : "None";
+    $("outMortarVol").textContent = wetOrder.toFixed(2) + " m³ (" + (wetOrder * CUFT_PER_M3).toFixed(1) + " cu ft)";
+    $("outBags").textContent = fmt(bags) + (bags === 1 ? " bag" : " bags");
+    $("outBrickCost").textContent = "$" + brickCost.toFixed(2);
+    $("outFireCost").textContent = "$" + fireCost.toFixed(2);
+    $("outCost").textContent = "$" + (brickCost + fireCost).toFixed(2);
+
+    var wLabel = unit === "ft" ? w + " ft" : w + " m";
+    var dLabel = unit === "ft" ? d + " ft" : d + " m";
+    var hLabel = unit === "ft" ? h + " ft" : h + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + wLabel +
+      " × " + dLabel + " stack, " + hLabel + " above the roofline, has a face area of 2 × (" +
+      w + " + " + d + ") × " + h + " = " + fmt(faceSqFt) + " sq ft. " +
+      preset.label + " brick at " + perSqFt.toFixed(2) + " per sq ft gives " +
+      fmt(faceSqFt) + " × " + perSqFt.toFixed(2) + " = " + fmt(base) +
+      " face bricks, and " + fmt(base) + " × " + (1 + wastePct / 100).toFixed(2) +
+      " = " + fmt(withWaste) + " bricks to order." +
+      (liningSqFt > 0 ? " A " + fbW + " × " + fbH + " × " + fbD + " " +
+      (unit === "ft" ? "ft" : "m") + " firebox lined on the back, sides and top needs " +
+      liningSqFt.toFixed(1) + " sq ft ÷ " + (FIREBRICK_FACE_SQIN / 144).toFixed(3) +
+      " sq ft per firebrick = " + fmt(firebricks) + " firebricks." : "");
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var fields = ["stackW", "stackD", "stackH", "fbW", "fbH", "fbD", "pitDia", "pitH"];
+    for (var i = 0; i < fields.length; i++) {
+      var el = $(fields[i]);
+      var v = parseFloat(el.value);
+      if (!isFinite(v)) continue;
+      el.value = next === "m" ? (v * FT_TO_M).toFixed(2) : (v / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var j = 0; j < labels.length; j++) labels[j].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["stackW", "stackD", "stackH", "wythes", "brickSize", "joint", "fbW", "fbH", "fbD", "lining", "pitDia", "pitH", "waste", "pricePer1000"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

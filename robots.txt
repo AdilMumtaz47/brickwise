@@ -1,0 +1,4 @@
+Sitemap: https://www.brickwisecalc.com/sitemap.xml
+
+User-agent: *
+Allow: /

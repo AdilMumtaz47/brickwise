@@ -1,0 +1,199 @@
+/* BrickWise — shared stylesheet. Mobile-first, system fonts only, no external requests. */
+:root {
+  --brick: #a83c2a;
+  --brick-dark: #7e2b1d;
+  --ink: #23201d;
+  --muted: #5c564f;
+  --paper: #fdfaf6;
+  --card: #ffffff;
+  --line: #e5ddd3;
+  --sand: #f4ede3;
+  --green: #2e6b34;
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; color-scheme: light; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+a { color: var(--brick); }
+a:hover { color: var(--brick-dark); }
+img, svg { max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.25; color: var(--ink); }
+h1 { font-size: 1.9rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.45rem; margin: 2rem 0 .6rem; }
+h3 { font-size: 1.15rem; margin: 1.5rem 0 .4rem; }
+p { margin: 0 0 1rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+li { margin-bottom: .3rem; }
+
+/* Header */
+.site-header { background: var(--ink); color: #fff; }
+.header-inner {
+  max-width: 1080px; margin: 0 auto; padding: .8rem 1rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.2rem;
+}
+.brand { display: flex; align-items: baseline; gap: .45rem; color: #fff; text-decoration: none; }
+.brand-mark { color: #e8a08c; font-size: 1.3rem; }
+.brand-text { font-size: 1.4rem; font-weight: 800; letter-spacing: .01em; }
+.brand-tag { font-size: .8rem; color: #cfc6bb; }
+.site-nav { display: flex; flex-wrap: wrap; gap: .1rem .9rem; margin-left: auto; }
+.site-nav a { color: #f3ece4; text-decoration: none; font-size: .95rem; padding: .2rem 0; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: #fff; text-decoration: underline; }
+
+/* Layout */
+.wrap { max-width: 1080px; margin: 0 auto; padding: 1.2rem 1rem 2.5rem; }
+.narrow { max-width: 760px; }
+.lede { font-size: 1.12rem; color: var(--muted); }
+.breadcrumb { font-size: .88rem; color: var(--muted); margin-bottom: .6rem; }
+.breadcrumb a { color: var(--muted); }
+
+/* Tool cards (homepage + related tools) */
+.cards { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.2rem 0; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+.card h3 { margin: 0 0 .3rem; font-size: 1.12rem; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--brick); }
+.card p { margin: 0; color: var(--muted); font-size: .97rem; }
+.card .cta { display: inline-block; margin-top: .6rem; font-weight: 700; }
+
+/* Calculator */
+.calc {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.1rem; margin: 1.2rem 0;
+}
+.calc fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+.calc legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
+.field { margin-bottom: .8rem; }
+.field label { display: block; font-weight: 600; margin-bottom: .25rem; }
+.field .hint { font-weight: 400; font-size: .88rem; color: var(--muted); }
+.field input[type="number"], .field select {
+  width: 100%; max-width: 320px; padding: .55rem .6rem;
+  border: 1px solid #c9bfb2; border-radius: 6px; font-size: 1rem; background: #fff; color: var(--ink);
+}
+.field-row { display: flex; flex-wrap: wrap; gap: 0 .9rem; }
+.field-row .field { flex: 1 1 140px; }
+.toggle { display: flex; gap: .4rem; flex-wrap: wrap; }
+.toggle button {
+  padding: .45rem .9rem; border: 1px solid #c9bfb2; border-radius: 6px;
+  background: #fff; font-size: .95rem; cursor: pointer; color: var(--ink);
+}
+.toggle button[aria-pressed="true"] { background: var(--brick); border-color: var(--brick); color: #fff; }
+.results {
+  background: var(--sand); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem; margin-top: 1rem;
+}
+.results h2, .results h3 { margin-top: 0; }
+.result-line { display: flex; justify-content: space-between; gap: 1rem; padding: .35rem 0; border-bottom: 1px dashed var(--line); }
+.result-line:last-child { border-bottom: 0; }
+.result-line .value { font-weight: 800; white-space: nowrap; }
+.result-big { font-size: 1.6rem; font-weight: 800; color: var(--brick-dark); }
+.formula {
+  background: #f7f2ea; border-left: 4px solid var(--brick);
+  padding: .8rem 1rem; margin: 1rem 0; font-size: .97rem;
+}
+.formula code { font-size: .92rem; }
+.diagram { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem; margin: 1rem 0; }
+.diagram svg { display: block; margin: 0 auto; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin: 0 0 1.2rem; font-size: .97rem; }
+th, td { border: 1px solid var(--line); padding: .5rem .6rem; text-align: left; }
+th { background: var(--sand); }
+.table-wrap { overflow-x: auto; }
+
+/* FAQ */
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; margin-bottom: .6rem; }
+.faq summary { font-weight: 700; cursor: pointer; }
+.faq details p { margin: .5rem 0 0; }
+
+/* Related links + notice */
+.related { background: var(--sand); border-radius: var(--radius); padding: 1rem 1.1rem; margin: 1.5rem 0; }
+.related ul { margin-bottom: 0; }
+.notice { font-size: .9rem; color: var(--muted); }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #e9e1d6; margin-top: 2rem; }
+.footer-inner {
+  max-width: 1080px; margin: 0 auto; padding: 1.6rem 1rem .6rem;
+  display: grid; grid-template-columns: 1fr; gap: 1.2rem;
+}
+.footer-col strong { color: #fff; }
+.footer-col ul { list-style: none; padding: 0; margin: .4rem 0 0; }
+.footer-col li { margin-bottom: .25rem; }
+.footer-col a { color: #e9e1d6; text-decoration: none; }
+.footer-col a:hover { text-decoration: underline; }
+.footer-base { text-align: center; font-size: .85rem; color: #b7ada0; padding: 0 1rem 1.2rem; margin: 0; }
+
+@media (min-width: 640px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .footer-inner { grid-template-columns: 1.4fr 1fr 1.2fr 0.8fr; }
+  h1 { font-size: 2.2rem; }
+}
+
+/* ---- v2 polish (Dec 1, 2026): warmer, tool-first look. No content or maths changed. ---- */
+
+/* Logo tile: the brick glyph in a solid brick-red square. */
+.brand-mark {
+  background: var(--brick); color: #fff; font-size: 1.05rem;
+  padding: .1rem .4rem; border-radius: 5px; line-height: 1.4;
+}
+
+/* Hero band: deep brick with a subtle brick-course pattern (pure CSS, no images). */
+.hero {
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 2px, transparent 2px 34px),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, transparent 2px 92px),
+    linear-gradient(160deg, #8f3222 0%, var(--brick) 55%, #8a3a28 100%);
+  color: #fff;
+}
+.hero-inner { max-width: 1080px; margin: 0 auto; padding: 2.2rem 1rem 2rem; }
+.hero h1 { color: #fff; margin: 0 0 .5rem; font-size: 2rem; }
+.hero .lede { color: #f6e3da; font-size: 1.15rem; margin-bottom: 1rem; max-width: 720px; }
+.hero .breadcrumb { color: #e8c9bd; margin-bottom: .7rem; }
+.hero .breadcrumb a { color: #f6e3da; }
+.trust { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.trust li {
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35);
+  color: #fff; font-size: .88rem; font-weight: 600;
+  padding: .3rem .7rem; border-radius: 999px;
+}
+
+/* Calculator card: lifted, with a brick top edge so the tool reads as the page. */
+.calc {
+  box-shadow: 0 6px 24px rgba(35,32,29,.10);
+  border-top: 4px solid var(--brick);
+  padding: 1.3rem 1.2rem;
+}
+.calc > h2 { margin-top: 0; }
+.results {
+  background: #fff; border: 1px solid var(--line);
+  border-top: 4px solid var(--brick-dark);
+  box-shadow: 0 3px 12px rgba(35,32,29,.07);
+}
+.result-big { font-size: 2rem; }
+
+/* Tool cards: lift on hover, with a small icon tile. */
+.card { box-shadow: 0 2px 8px rgba(35,32,29,.06); transition: transform .15s ease, box-shadow .15s ease; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(35,32,29,.12); }
+.card-icon {
+  display: inline-block; background: var(--sand); color: var(--brick-dark);
+  font-size: 1.25rem; line-height: 1; padding: .35rem .5rem;
+  border-radius: 6px; margin-bottom: .5rem;
+}
+
+@media (min-width: 640px) {
+  .hero h1 { font-size: 2.5rem; }
+  .hero-inner { padding: 2.8rem 1rem 2.4rem; }
+}
+@media (min-width: 900px) {
+  .cards { grid-template-columns: 1fr 1fr 1fr; }
+}

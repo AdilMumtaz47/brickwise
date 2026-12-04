@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Calculator — How Many Bricks Do I Need? | BrickWise</title>
+<meta name="description" content="Free brick calculator: how many bricks, mortar bags, sand and cement you need for a wall. US, UK and Australian brick sizes, with waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/brick-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Brick Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/brick-calculator/",
+      "description": "Calculate how many bricks, mortar bags, sand and cement you need for a wall, with waste allowance and estimated cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Brick Calculator",
+          "item": "https://www.brickwisecalc.com/brick-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many bricks per 100 sq ft?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 100 sq ft wall takes 686 US modular bricks with a 3/8-inch mortar joint, before waste. The Brick Industry Association's coursing tables list 675 per 100 sq ft, which uses nominal 2 2/3-inch courses instead of a true 3/8-inch joint; the difference is under 2%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bricks for a 12x12 room?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four 12 ft walls at 8 ft high give 384 sq ft of wall, needing about 2,635 US modular bricks before waste, or about 2,899 with a 10% waste allowance. Subtract doors and windows first, and adjust the height if your ceilings are not 8 ft."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate bricks for a wall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Measure the wall length and height, multiply them for the wall area, then multiply by the bricks per square foot for your brick size and joint width. For US modular brick with a 3/8-inch joint that is 6.86 bricks per square foot. Finally add 10% for cuts and breakage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much will 1,000 bricks cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At the calculator's default price of $650 per 1,000 bricks, 1,000 bricks cost $650. Brick prices vary widely by type, region and quantity, so enter your supplier's quote in the calculator for a figure that matches your job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bricks are in a pallet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pallet (cube) of US modular bricks typically holds about 525 bricks and weighs around 2,250 lb. Counts vary by maker and brick size, so check the supplier's pallet quantity before ordering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much mortar do I need per 1,000 bricks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For 1,000 US modular bricks with 3/8-inch joints, the joints hold about 8.1 cubic feet of mortar, or about 22 bags of 25 kg pre-mixed mortar once a 15% waste allowance is included. That is roughly 16 to 17 bags of 80 lb mix."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/" aria-current="page">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Brick Calculator</p>
+    <h1>Brick Calculator — How Many Bricks Do I Need?</h1>
+    <p class="lede">Enter your wall size and brick type, and get the number of bricks to
+    order, the mortar, sand and cement to go with them, and an estimated cost.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ US, UK &amp; Australian sizes</li>
+      <li>✓ Waste &amp; cost included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Brick calculator">
+    <h2>Calculate your bricks</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Wall size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="wallLength">Wall length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallLength" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="wallHeight">Wall height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallHeight" value="8" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Measure the face of the wall. Subtract doors and windows from
+      the area first if your wall has openings — or run them through the
+      calculator separately and subtract the bricks.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Brick and joint</legend>
+      <div class="field">
+        <label for="brickSize">Brick size</label>
+        <select id="brickSize">
+          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joint">Mortar joint</label>
+        <select id="joint">
+          <option value="0.25">1/4 in (6.4 mm)</option>
+          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.5">1/2 in (12.7 mm)</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">10% covers normal cuts and breakage.</span>
+        </div>
+        <div class="field">
+          <label for="pricePer1000">Cost per 1,000 bricks ($)</label>
+          <input type="number" id="pricePer1000" value="650" min="0" step="10" inputmode="decimal">
+          <span class="hint">Enter your supplier's quote.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">604 bricks</span><br>
+      to order, including waste</p>
+      <div class="result-line"><span>Bricks needed (no waste)</span><span class="value" id="outBase">549</span></div>
+      <div class="result-line"><span>Wall area</span><span class="value" id="outArea">80 sq ft (7.43 m²)</span></div>
+      <div class="result-line"><span>Bricks per sq ft</span><span class="value" id="outPerSqFt">6.86</span></div>
+      <div class="result-line"><span>Courses high</span><span class="value" id="outCourses">37</span></div>
+      <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.14 m³ (5.1 cu ft)</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags</span><span class="value" id="outBags">13 bags</span></div>
+      <div class="result-line"><span>Or site mix: cement</span><span class="value" id="outCement">55 kg (3 × 25 kg bags)</span></div>
+      <div class="result-line"><span>Or site mix: sand</span><span class="value" id="outSand">245 kg (0.15 m³)</span></div>
+      <div class="result-line"><span>Estimated brick cost</span><span class="value" id="outCost">$392.60</span></div>
+      <p class="notice">Brick cost only — mortar, sand, cement and delivery are extra.
+      All figures are estimates; confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <section class="diagram" aria-label="Wall diagram">
+    <h2>Your wall</h2>
+    <svg id="wallSvg" viewBox="0 0 560 360" role="img" aria-label="Diagram of the wall with brick courses">
+      <rect x="80" y="25" width="400" height="320" fill="#d08a6a" stroke="#a83c2a" stroke-width="2"></rect>
+      <text x="280" y="350" text-anchor="middle" font-size="14">10 ft long × 8 ft high — 37 courses</text>
+    </svg>
+    <p id="diagramCaption">A 10 ft × 8 ft wall in US modular brick: 37 courses high,
+    about 15 bricks per course.</p>
+  </section>
+
+  <p>A brick wall starts with a simple question — how many bricks do I need? — and
+  a wrong answer costs real money. Order too few and the job stops halfway while
+  you wait for a second delivery, possibly from a different batch that does not
+  quite match. Order too many and you have paid for pallets that sit in the yard.
+  This calculator answers the question properly: it works from the actual face
+  size of your brick plus one mortar joint, so the count changes when you change
+  brick size or joint width, instead of relying on a single rule of thumb.</p>
+  <p>It covers the four brick sizes builders most often ask about — US modular
+  and US standard, UK standard and Australian standard — and it works in feet or
+  metres. You get two brick counts: the exact number the wall needs, and the
+  number to order once waste is added (10% by default, for cuts and breakage).
+  Underneath, it works out the mortar the joints will hold, as 25&nbsp;kg bags
+  of pre-mixed mortar or as separate cement and sand for site mixing, plus an
+  estimated brick cost from your price per 1,000. The diagram shows your wall
+  drawn to scale with its brick courses, so you can see at a glance whether the
+  numbers match the wall in front of you.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Bricks per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)) — all in inches.</p>
+    <p><strong>Wall area</strong> = wall length × wall height.</p>
+    <p><strong>Bricks needed</strong> = wall area × bricks per sq ft, rounded up.</p>
+    <p><strong>Bricks to order</strong> = bricks needed × (1 + waste %).</p>
+    <p><strong>Mortar volume</strong> = wall volume − brick volume (one brick cell
+    minus the brick itself, through the full depth of the wall), plus 15% for
+    mortar waste. One 25&nbsp;kg bag of pre-mixed mortar ≈ 0.012&nbsp;m³.
+    Site mix uses a 1:4 cement-to-sand ratio by volume, with dry volume =
+    wet volume × 1.33, cement at 1,440&nbsp;kg/m³ and sand at 1,600&nbsp;kg/m³.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 10 × 8 ft wall is
+    80 sq ft. US modular brick (7⅝ × 2¼ in face) with a 3/8 in joint takes
+    8 × 2.625 = 21 sq in per brick, so 144 ÷ 21 = 6.86 bricks per sq ft.
+    80 × 6.86 = 549 bricks, and 549 × 1.10 = 604 bricks to order.</p>
+  </div>
+  <p>Two things worth knowing about the 6.86 figure. First, it is the geometric
+  count: each brick plus its share of mortar joint occupies 8 × 2.625 inches.
+  The Brick Industry Association's Technical Note 10 lists 675 modular bricks
+  per 100 sq ft (6.75 per sq ft) because it counts on nominal 2⅔-inch courses —
+  three courses per 8 inches — rather than a true 3/8-inch bed joint. The two
+  methods differ by under 2%, and this calculator uses the face-plus-joint
+  method, which also matches Glen-Gery's published pieces per square foot
+  (6.86 for modular, 6.55 for standard). Second, the mortar rule is geometric
+  too: the mortar in the joints of 1,000 modular bricks is about 8.1 cubic feet
+  net, matching the Brick Industry Association figure, before the 15% waste
+  allowance this calculator adds.</p>
+
+  <h2>Bricks per square foot by brick size</h2>
+  <p>Counts below assume a 3/8-inch joint and a single layer of brick (one wythe).</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Brick size</th><th>Face (length × height)</th><th>Bricks per sq ft</th><th>Bricks per 100 sq ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>US modular</td><td>194 × 57 mm (7⅝ × 2¼ in)</td><td>6.86</td><td>686</td></tr>
+        <tr><td>US standard</td><td>203 × 57 mm (8 × 2¼ in)</td><td>6.57</td><td>657</td></tr>
+        <tr><td>UK standard</td><td>215 × 65 mm</td><td>5.55</td><td>555</td></tr>
+        <tr><td>Australian standard</td><td>230 × 76 mm</td><td>4.54</td><td>454</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many bricks per 100 sq ft?</summary>
+      <p>686 US modular bricks with a 3/8-inch mortar joint, before waste — or
+      755 with a 10% waste allowance. The Brick Industry Association lists 675
+      per 100 sq ft in its coursing tables, which use nominal 2⅔-inch courses
+      instead of a true 3/8-inch joint; the difference is under 2%. For other
+      sizes, use the table above: 657 for US standard, 555 for UK standard and
+      454 for Australian standard per 100 sq ft.</p>
+    </details>
+    <details>
+      <summary>How many bricks for a 12x12 room?</summary>
+      <p>Four 12 ft walls at 8 ft high give 384 sq ft of wall. In US modular
+      brick that is about 2,635 bricks before waste, or about 2,899 with a 10%
+      waste allowance. Subtract the area of doors and windows first, and adjust
+      the height if your ceilings are not 8 ft — at 9 ft ceilings the same room
+      needs about 2,964 bricks before waste.</p>
+    </details>
+    <details>
+      <summary>How do I calculate bricks for a wall?</summary>
+      <p>Measure the wall's length and height and multiply them for the wall
+      area in square feet. Multiply the area by the bricks per square foot for
+      your brick size and joint — 6.86 for US modular with a 3/8-inch joint.
+      Then add 10% for cuts and breakage. For a 10 × 8 ft wall: 80 sq ft × 6.86
+      = 549 bricks, and 549 × 1.10 = 604 bricks to order. The calculator above
+      does all of this, including the mortar and cost.</p>
+    </details>
+    <details>
+      <summary>How much will 1,000 bricks cost?</summary>
+      <p>At the calculator's default price of $650 per 1,000 bricks, 1,000
+      bricks cost $650 — a 10 × 8 ft wall needing 604 bricks costs about
+      $392.60 for the bricks alone. Real prices vary widely by brick type,
+      region, quantity and delivery, so enter your supplier's quote in the
+      calculator for a figure that matches your job, and see the
+      <a href="/guides/what-1000-bricks-cost/">guide to what 1,000 bricks cost</a>
+      for what moves the price.</p>
+    </details>
+    <details>
+      <summary>How many bricks are in a pallet?</summary>
+      <p>A pallet (cube) of US modular bricks typically holds about 525 bricks
+      and weighs around 2,250 lb. Larger bricks come in smaller numbers per
+      pallet — a king-size pallet holds around 368 — and counts vary by maker,
+      so check the pallet quantity on your supplier's quote. For the default
+      10 × 8 ft wall above, 604 bricks is just over one modular pallet.</p>
+    </details>
+    <details>
+      <summary>How much mortar do I need per 1,000 bricks?</summary>
+      <p>For 1,000 US modular bricks with 3/8-inch joints, the joints hold about
+      8.1 cubic feet of mortar — roughly 22 bags of 25&nbsp;kg pre-mixed mortar
+      once a 15% waste allowance is included, or about 16 to 17 bags of
+      80&nbsp;lb mix. If you mix on site at a 1:4 cement-to-sand ratio, 1,000
+      bricks need about 101&nbsp;kg of cement and 447&nbsp;kg of sand. For a
+      precise figure for your brick size, use the
+      <a href="/mortar-calculator/">Mortar Calculator</a>.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> — the counts behind this calculator, size by size.</li>
+      <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a> — US, UK and Australian brick dimensions explained.</li>
+      <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a> — the full step-by-step method, including openings.</li>
+      <li><a href="/guides/what-1000-bricks-cost/">What 1,000 Bricks Cost</a> — brick prices by type and region.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — the full cost of a wall, labour included.</li>
+      <li><a href="/gravel-calculator/">Gravel Calculator</a> — for the base under a patio or driveway.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert any volume into the unit suppliers sell in.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Brick sizes, joint widths, bag
+  yields and prices vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var MM_PER_IN = 25.4;
+  var FT_TO_M = 0.3048;
+  var SQFT_PER_M2 = 10.7639;
+  var CUFT_PER_M3 = 35.3147;
+  var BAG_M3 = 0.012;          /* one 25 kg bag of pre-mixed mortar ~ 0.012 m3 */
+  var MORTAR_WASTE = 1.15;     /* 15% mortar waste allowance (BIA: 15-25%) */
+  var DRY_FACTOR = 1.33;       /* wet-to-dry volume factor for site mix */
+  var CEMENT_DENSITY = 1440;   /* kg per m3 */
+  var SAND_DENSITY = 1600;     /* kg per m3 */
+
+  var PRESETS = {
+    modular:  { label: "US modular",       l: 194, h: 57, d: 92 },
+    standard: { label: "US standard",      l: 203, h: 57, d: 92 },
+    uk:       { label: "UK standard",      l: 215, h: 65, d: 102.5 },
+    au:       { label: "Australian standard", l: 230, h: 76, d: 110 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("wallLength", 10);
+    var hgt = readNum("wallHeight", 8);
+    var preset = PRESETS[$("brickSize").value] || PRESETS.modular;
+    var jointIn = parseFloat($("joint").value) || 0.375;
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 10;
+    if (wastePct > 50) wastePct = 50;
+    var price = parseFloat($("pricePer1000").value);
+    if (!isFinite(price) || price < 0) price = 650;
+
+    var lenM = unit === "ft" ? len * FT_TO_M : len;
+    var hgtM = unit === "ft" ? hgt * FT_TO_M : hgt;
+    var jointMm = jointIn * MM_PER_IN;
+
+    var areaM2 = lenM * hgtM;
+    var areaSqFt = areaM2 * SQFT_PER_M2;
+    var perM2 = 1e6 / ((preset.l + jointMm) * (preset.h + jointMm));
+    var perSqFt = perM2 / SQFT_PER_M2;
+    var base = Math.ceil(areaM2 * perM2);
+    var withWaste = Math.ceil(areaM2 * perM2 * (1 + wastePct / 100));
+    var courses = Math.ceil((hgtM * 1000) / (preset.h + jointMm));
+
+    /* Mortar: cell volume minus brick volume, through the wall depth. */
+    var mortarPerBrick = ((preset.l + jointMm) * (preset.h + jointMm) * preset.d
+      - preset.l * preset.h * preset.d) / 1e9; /* m3 */
+    var wetOrder = base * mortarPerBrick * MORTAR_WASTE;
+    var bags = Math.ceil(wetOrder / BAG_M3);
+    var dry = wetOrder * DRY_FACTOR;
+    var cementKg = dry / 5 * CEMENT_DENSITY;
+    var sandKg = dry * 4 / 5 * SAND_DENSITY;
+    var sandM3 = dry * 4 / 5;
+    var cost = withWaste * price / 1000;
+
+    $("outWithWaste").textContent = fmt(withWaste) + " bricks";
+    $("outBase").textContent = fmt(base);
+    $("outArea").textContent = fmt(areaSqFt) + " sq ft (" + areaM2.toFixed(2) + " m²)";
+    $("outPerSqFt").textContent = perSqFt.toFixed(2);
+    $("outCourses").textContent = fmt(courses);
+    $("outMortarVol").textContent = wetOrder.toFixed(2) + " m³ (" + (wetOrder * CUFT_PER_M3).toFixed(1) + " cu ft)";
+    $("outBags").textContent = fmt(bags) + (bags === 1 ? " bag" : " bags");
+    $("outCement").textContent = fmt(cementKg) + " kg (" + Math.ceil(cementKg / 25) + " × 25 kg bags)";
+    $("outSand").textContent = fmt(sandKg) + " kg (" + sandM3.toFixed(2) + " m³)";
+    $("outCost").textContent = "$" + cost.toFixed(2);
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var hgtLabel = unit === "ft" ? hgt + " ft" : hgt + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + hgtLabel + " wall is " + fmt(areaSqFt) + " sq ft. " + preset.label +
+      " brick (" + preset.l + " × " + preset.h + " mm face) with a " + jointIn +
+      " in joint gives " + perSqFt.toFixed(2) + " bricks per sq ft. " +
+      fmt(areaSqFt) + " × " + perSqFt.toFixed(2) + " = " + fmt(base) +
+      " bricks, and " + fmt(base) + " × " + (1 + wastePct / 100).toFixed(2) +
+      " = " + fmt(withWaste) + " bricks to order.";
+
+    drawDiagram(lenM * 1000, hgtM * 1000, preset, jointMm, courses, lenLabel, hgtLabel);
+  }
+
+  function drawDiagram(lenMm, hgtMm, preset, jointMm, courses, lenLabel, hgtLabel) {
+    var svg = $("wallSvg");
+    var W = 560, H = 360, maxW = 460, maxH = 270;
+    var scale = Math.min(maxW / lenMm, maxH / hgtMm);
+    var wallW = lenMm * scale, wallH = hgtMm * scale;
+    var x0 = (W - wallW) / 2, y0 = 25 + (maxH - wallH) / 2;
+    var coursePx = (preset.h + jointMm) * scale;
+    var brickPx = (preset.l + jointMm) * scale;
+    var perCourse = lenMm / (preset.l + jointMm);
+
+    var s = "";
+    s += '<rect x="' + x0.toFixed(1) + '" y="' + y0.toFixed(1) + '" width="' +
+      wallW.toFixed(1) + '" height="' + wallH.toFixed(1) +
+      '" fill="#d08a6a" stroke="#a83c2a" stroke-width="2"></rect>';
+    /* Horizontal course lines (sampled if the wall is very tall). */
+    var courseStep = Math.max(1, Math.ceil(courses / 45));
+    for (var c = 1; c < courses; c += courseStep) {
+      var y = y0 + c * coursePx;
+      if (y > y0 + wallH) break;
+      s += '<line x1="' + x0.toFixed(1) + '" y1="' + y.toFixed(1) + '" x2="' +
+        (x0 + wallW).toFixed(1) + '" y2="' + y.toFixed(1) +
+        '" stroke="#a83c2a" stroke-width="0.7" opacity="0.55"></line>';
+    }
+    /* Vertical joints, staggered running bond (sampled if very wide). */
+    var brickStep = Math.max(1, Math.ceil(perCourse / 30));
+    for (var r = 0; r < courses; r += courseStep) {
+      var offset = (r % 2 === 0) ? 0 : brickPx / 2;
+      var yTop = y0 + r * coursePx;
+      var yBot = Math.min(y0 + (r + courseStep) * coursePx, y0 + wallH);
+      for (var b = 1; b * brickStep <= perCourse; b++) {
+        var x = x0 + offset + b * brickStep * brickPx;
+        if (x >= x0 + wallW) break;
+        s += '<line x1="' + x.toFixed(1) + '" y1="' + yTop.toFixed(1) + '" x2="' +
+          x.toFixed(1) + '" y2="' + yBot.toFixed(1) +
+          '" stroke="#a83c2a" stroke-width="0.7" opacity="0.55"></line>';
+      }
+    }
+    s += '<text x="' + (W / 2) + '" y="' + (y0 + wallH + 24) +
+      '" text-anchor="middle" font-size="14">' + lenLabel + ' long</text>';
+    s += '<text x="14" y="' + (y0 + wallH / 2) +
+      '" text-anchor="middle" font-size="14" transform="rotate(-90 14 ' +
+      (y0 + wallH / 2) + ')">' + hgtLabel + ' high</text>';
+    svg.innerHTML = s;
+    $("diagramCaption").textContent = "A " + lenLabel + " × " + hgtLabel +
+      " wall in " + preset.label + " brick: " + courses + " courses high, about " +
+      Math.round(perCourse) + " bricks per course.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var lenEl = $("wallLength"), hgtEl = $("wallHeight");
+    var len = parseFloat(lenEl.value), hgt = parseFloat(hgtEl.value);
+    if (next === "m") {
+      if (isFinite(len)) lenEl.value = (len * FT_TO_M).toFixed(2);
+      if (isFinite(hgt)) hgtEl.value = (hgt * FT_TO_M).toFixed(2);
+    } else {
+      if (isFinite(len)) lenEl.value = (len / FT_TO_M).toFixed(2);
+      if (isFinite(hgt)) hgtEl.value = (hgt / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["wallLength", "wallHeight", "brickSize", "joint", "waste", "pricePer1000"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

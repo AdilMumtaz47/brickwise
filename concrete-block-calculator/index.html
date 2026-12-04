@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Block Calculator — How Many CMU Blocks Do I Need? | BrickWise</title>
+<meta name="description" content="Free concrete block calculator: how many CMU blocks, mortar bags, grout and rebar your wall needs. Standard 8x8x16 in blocks, with waste and cost.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-block-calculator/">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Block Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-block-calculator/",
+      "description": "Calculate how many concrete blocks (CMU), mortar bags, grout and rebar a wall needs, with waste allowance and estimated block cost.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Block Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-block-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many concrete blocks per square foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard 8 x 8 x 16 inch concrete block (CMU) takes 1.125 blocks per square foot of wall, or 112.5 blocks per 100 square feet, before waste. The figure comes from the nominal face: 16 by 8 inches with a 3/8-inch mortar joint is 128 square inches, or 8/9 of a square foot, so one square foot needs 9/8 of a block."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a cinder block the same as a concrete block?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For counting, yes. Cinder block, concrete block and CMU (concrete masonry unit) are the same nominal 8 x 8 x 16 inch unit, so they all take 1.125 blocks per square foot. The names describe what the block is made of — cinder blocks historically used cinders as aggregate — not a different size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much mortar do I need for concrete blocks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 12 to 13 standard 8 x 8 x 16 inch blocks per 80 lb bag of pre-mixed mortar, or about 9 blocks per 60 lb bag, at a 3/8-inch joint with face-shell bedding. For a wall of 100 blocks, buy about 8 bags of 80 lb mix. Check the bag, because the maker's figure is the one that governs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to fill concrete block cores with grout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only where the design calls for it — reinforced walls, walls below grade, and the cells that carry vertical rebar. An 8-inch block wall filled solid needs about 1.12 cubic yards of grout per 100 square feet of wall. Most garden and partition walls are left hollow, and filling every core on a wall that does not need it is wasted money and weight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many blocks for a 20x8 ft wall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 20 ft by 8 ft wall is 160 square feet, which takes 180 standard 8 x 8 x 16 inch blocks before waste, or 189 blocks with a 5% waste allowance. Mortar is about 15 bags of 80 lb pre-mixed mortar, and the wall is 12 courses high with 15 blocks per course."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a concrete block wall cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard hollow 8 x 8 x 16 inch block costs roughly $1.25 to $3.60 each. At the calculator's default price of $2.00 per block, a 20 x 8 ft wall needing 189 blocks costs about $378 for the blocks alone, before mortar, grout, rebar and delivery."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/" aria-current="page">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Block Calculator</p>
+    <h1>Concrete Block Calculator — How Many Blocks Do I Need?</h1>
+    <p class="lede">Enter your wall size and block type, and get the number of concrete
+    blocks to order, the mortar to lay them, the grout and rebar if the wall is
+    reinforced, and an estimated block cost.</p>
+    <ul class="trust">
+      <li>✓ Free — no sign-up</li>
+      <li>✓ 1.125 blocks per sq ft</li>
+      <li>✓ Mortar, grout &amp; rebar included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete block calculator">
+    <h2>Calculate your blocks</h2>
+
+    <fieldset>
+      <legend>Units</legend>
+      <div class="toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="unitFt" aria-pressed="true">Feet</button>
+        <button type="button" id="unitM" aria-pressed="false">Metres</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Wall size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="wallLength">Wall length (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallLength" value="20" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="wallHeight">Wall height (<span class="unit-label">ft</span>)</label>
+          <input type="number" id="wallHeight" value="8" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="hint">Measure the face of the wall. Subtract doors and windows from
+      the area first if your wall has openings — or run them through the
+      calculator separately and subtract the blocks.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Block and joint</legend>
+      <div class="field">
+        <label for="blockSize">Block size</label>
+        <select id="blockSize">
+          <option value="standard" selected>Standard CMU — 8 × 8 × 16 in (203 × 203 × 406 mm)</option>
+          <option value="half">Half block — 8 × 8 × 8 in (for corners and ends)</option>
+          <option value="lintel">Lintel / bond beam block — 8 × 8 × 16 in (U-shaped, for bond beams)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="joint">Mortar joint</label>
+        <select id="joint">
+          <option value="0.25">1/4 in (6.4 mm)</option>
+          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.5">1/2 in (12.7 mm)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="wallType">Wall type</label>
+        <select id="wallType">
+          <option value="hollow" selected>Single skin, hollow — no grout, no rebar</option>
+          <option value="partial">Grouted cores with rebar every 48 in</option>
+          <option value="full">Fully grouted + rebar every 48 in</option>
+        </select>
+        <span class="hint">Most garden and partition walls are left hollow. Grout only
+        where the design calls for it — reinforced walls, walls below grade,
+        and the cells that carry vertical rebar.</span>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and price</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">5% covers normal cuts and breakage; use 7–10% for walls
+          with many openings, corners or intersections.</span>
+        </div>
+        <div class="field">
+          <label for="pricePerBlock">Cost per block ($)</label>
+          <input type="number" id="pricePerBlock" value="2" min="0" step="0.1" inputmode="decimal">
+          <span class="hint">Standard blocks run about $1.25–$3.60 each. Enter your
+          supplier's quote.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outWithWaste">189 blocks</span><br>
+      to order, including waste</p>
+      <div class="result-line"><span>Blocks needed (no waste)</span><span class="value" id="outBase">180</span></div>
+      <div class="result-line"><span>Wall area</span><span class="value" id="outArea">160 sq ft (14.86 m²)</span></div>
+      <div class="result-line"><span>Blocks per sq ft</span><span class="value" id="outPerSqFt">1.125</span></div>
+      <div class="result-line"><span>Courses high</span><span class="value" id="outCourses">12</span></div>
+      <div class="result-line"><span>Blocks per course</span><span class="value" id="outPerCourse">15</span></div>
+      <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.23 m³ (8.1 cu ft)</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags*</span><span class="value" id="outBags25">20 bags</span></div>
+      <div class="result-line"><span>Pre-mixed mortar, 80 lb bags</span><span class="value" id="outBags80">15 bags</span></div>
+      <div class="result-line"><span>Or site mix: masonry cement</span><span class="value" id="outCement">6 bags</span></div>
+      <div class="result-line"><span>Or site mix: sand</span><span class="value" id="outSand">0.86 cu yd</span></div>
+      <div class="result-line"><span>Grout for filled cores</span><span class="value" id="outGrout">None — wall left hollow</span></div>
+      <div class="result-line"><span>Vertical rebar</span><span class="value" id="outRebar">None — wall left hollow</span></div>
+      <div class="result-line"><span>Joint reinforcement (ladder wire)</span><span class="value" id="outWire">6 runs × 20 ft</span></div>
+      <div class="result-line"><span>Estimated block cost</span><span class="value" id="outCost">$378.00</span></div>
+      <p class="notice">Block cost only — mortar, grout, rebar and delivery are
+      extra. *One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about
+      0.012&nbsp;m³ — check the bag you are buying, because the maker's yield
+      is the one that governs. All figures are estimates; confirm quantities
+      with your supplier.</p>
+    </div>
+  </section>
+
+  <section class="diagram" aria-label="Wall diagram">
+    <h2>Your wall</h2>
+    <svg id="wallSvg" viewBox="0 0 560 360" role="img" aria-label="Diagram of the block wall with courses">
+      <rect x="80" y="25" width="400" height="320" fill="#c9c2b8" stroke="#6b655c" stroke-width="2"></rect>
+      <text x="280" y="350" text-anchor="middle" font-size="14">20 ft long × 8 ft high — 12 courses</text>
+    </svg>
+    <p id="diagramCaption">A 20 ft × 8 ft wall in standard 8 × 8 × 16 in blocks:
+    12 courses high, 15 blocks per course.</p>
+  </section>
+
+  <p>A concrete block wall is the fast way to build. A single 8&times;8&times;16
+  inch block covers 8/9 of a square foot, so a wall goes up roughly six times
+  faster than the same wall in brick — and the count is simpler too, because
+  every width of block, from 4 inch to 12 inch, shares the same 8&times;16
+  inch nominal face. The number that matters is 1.125 blocks per square foot:
+  multiply your wall area by it, add waste, and you have the order.</p>
+  <p>What complicates the order is everything that goes with the blocks. This
+  calculator works out the mortar two ways — as bags of pre-mixed mortar, and
+  as separate masonry cement and sand for site mixing — and, for reinforced
+  walls, the grout for the filled cores and the vertical rebar that goes in
+  them, plus the ladder wire that ties the courses together. It works in feet
+  or metres, and the diagram shows your wall drawn with its block courses, so
+  you can see at a glance whether the numbers match the wall in front of
+  you.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Blocks per sq ft</strong> = 144 ÷ ((block length + joint) × (block height + joint)) — all in inches. For a standard block with a 3/8 in joint that is 144 ÷ (16 × 8) = 1.125.</p>
+    <p><strong>Wall area</strong> = wall length × wall height.</p>
+    <p><strong>Blocks needed</strong> = wall area × blocks per sq ft, rounded up.</p>
+    <p><strong>Blocks to order</strong> = blocks needed × (1 + waste %).</p>
+    <p><strong>Mortar volume</strong> = cell volume minus block volume, through
+    the full depth of the wall, plus 15% for mortar waste. One 25&nbsp;kg bag
+    of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³ (an assumption,
+    not a verified figure — check the bag). As a cross-check, about 12 to 13
+    blocks go per 80&nbsp;lb bag of pre-mixed mortar. Site mix uses about
+    3 bags of masonry cement per 100 blocks and 1 cubic yard of sand per
+    7 bags of cement.</p>
+    <p><strong>Grout</strong> = wall area × 1.12 cu yd per 100 sq ft for a solid
+    fill of 8-inch block; grouted cores only (rebar every 48 in) use one-sixth
+    of that. <strong>Rebar</strong> = one vertical bar every 4 ft of wall
+    length, each bar as long as the wall is high. <strong>Ladder wire</strong>
+    = one run every second course.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 20 × 8 ft wall is
+    160 sq ft. A standard 8 × 8 × 16 in block takes 1.125 blocks per sq ft.
+    160 × 1.125 = 180 blocks, and 180 × 1.05 = 189 blocks to order.</p>
+  </div>
+  <p>The 1.125 figure comes from the nominal face: a standard block is sold as
+  8&times;8&times;16 inches, but the actual block is 7&#8532;&times;7&#8532;&times;15&#8532;
+  inches and the &#8539;-inch mortar joint makes up the difference, so one
+  block plus its joint covers 16&times;8 = 128 square inches, or 8/9 of a
+  square foot. The industry's estimating guide, NCMA TEK 04-02A, lists 119
+  blocks per 100 square feet — and that figure already includes about 5 percent
+  for waste (112.5 &times; 1.05 = 118.1, rounded up), so using 1.125 and adding
+  5% yourself lands on the same number the trade uses.</p>
+
+  <h2>Blocks per square foot by block size</h2>
+  <p>Counts below assume a 3/8-inch joint. Every width of block shares the same
+  nominal face, so the count per square foot does not change with the width —
+  only the grout volume does.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Block size</th><th>Nominal face (length × height)</th><th>Blocks per sq ft</th><th>Blocks per 100 sq ft</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Standard CMU</td><td>16 × 8 in</td><td>1.125</td><td>112.5</td></tr>
+        <tr><td>Half block</td><td>8 × 8 in</td><td>2.25</td><td>225</td></tr>
+        <tr><td>Lintel / bond beam block</td><td>16 × 8 in</td><td>1.125</td><td>112.5</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Grout for a solid fill, by block width</h2>
+  <p>Only the cores that are filled take grout. A wall filled solid needs the
+  following per 100 square feet of wall; grouted cores only (one cell in six)
+  need one-sixth of these figures.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Block width</th><th>Grout, solid fill (cu yd per 100 sq ft)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>6 in</td><td>0.93</td></tr>
+        <tr><td>8 in</td><td>1.12</td></tr>
+        <tr><td>10 in</td><td>1.30</td></tr>
+        <tr><td>12 in</td><td>1.73</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How many concrete blocks per square foot?</summary>
+      <p>1.125 standard 8 × 8 × 16 inch blocks per square foot of wall, or
+      112.5 blocks per 100 square feet, before waste. The nominal face is
+      16 × 8 inches with a 3/8-inch mortar joint — 128 square inches, or 8/9
+      of a square foot — so one square foot needs 9 ÷ 8 of a block. Half
+      blocks take 2.25 per square foot.</p>
+    </details>
+    <details>
+      <summary>Is a cinder block the same as a concrete block?</summary>
+      <p>For counting, yes. Cinder block, concrete block and CMU (concrete
+      masonry unit) are the same nominal 8 × 8 × 16 inch unit, so they all
+      take 1.125 blocks per square foot. The names describe what the block is
+      made of — cinder blocks historically used cinders as aggregate — not a
+      different size.</p>
+    </details>
+    <details>
+      <summary>How much mortar do I need for concrete blocks?</summary>
+      <p>About 12 to 13 standard blocks per 80 lb bag of pre-mixed mortar, or
+      about 9 blocks per 60 lb bag, at a 3/8-inch joint with face-shell
+      bedding. For a wall of 100 blocks, buy about 8 bags of 80 lb mix. If
+      you mix on site, allow about 3 bags of masonry cement per 100 blocks
+      and 1 cubic yard of sand per 7 bags of cement. Check the bag you are
+      buying, because the maker's coverage figure is the one that
+      governs.</p>
+    </details>
+    <details>
+      <summary>Do I need to fill concrete block cores with grout?</summary>
+      <p>Only where the design calls for it — reinforced walls, walls below
+      grade, and the cells that carry vertical rebar. An 8-inch block wall
+      filled solid needs about 1.12 cubic yards of grout per 100 square feet
+      of wall. Most garden and partition walls are left hollow, and filling
+      every core on a wall that does not need it is wasted money and
+      weight.</p>
+    </details>
+    <details>
+      <summary>How many blocks for a 20x8 ft wall?</summary>
+      <p>A 20 ft by 8 ft wall is 160 square feet: 180 standard blocks before
+      waste, or 189 with a 5% waste allowance. Mortar is about 15 bags of
+      80 lb pre-mixed mortar (about 20 bags of 25 kg, at the assumed yield of
+      0.012 m³ per bag). The wall is 12 courses high with 15 blocks per
+      course, and with rebar every 4 ft it takes 5 vertical bars.</p>
+    </details>
+    <details>
+      <summary>How much does a concrete block wall cost?</summary>
+      <p>A standard hollow 8 × 8 × 16 inch block costs roughly $1.25 to $3.60
+      each, depending on region, block type and whether it is a standard,
+      lightweight or split-face unit. At the calculator's default of $2.00 per
+      block, a 20 × 8 ft wall needing 189 blocks costs about $378 for the
+      blocks alone. Mortar adds about $8 to $13 per 80 lb bag. Get a local
+      quote before budgeting — block prices move with haul distance more than
+      most materials.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a> — the counts behind this calculator, with mortar, grout and rebar.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert grout and sand volumes into the unit suppliers sell in.</li>
+      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> — site-mix ratios for block and brick work.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> — for brick walls rather than block.</li>
+      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> — the brick counts, size by size.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Block sizes, joint widths, bag
+  yields and prices vary by maker and region — always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var FT_TO_M = 0.3048;
+  var SQFT_PER_M2 = 10.7639;
+  var CUFT_PER_M3 = 35.3147;
+  var M3_PER_CUYD = 0.764555;
+  var IN3_PER_M3 = 61023.7;
+  var BAG_M3 = 0.012;          /* one 25 kg bag of pre-mixed mortar ~ 0.012 m3 — ASSUMED yield, not verified */
+  var MORTAR_WASTE = 1.15;     /* 15% mortar waste allowance */
+  var BLOCKS_PER_80LB_BAG = 12.5; /* 12-13 blocks per 80 lb bag (guide) */
+  var GROUT_SOLID_CUYD_PER_100SQFT = 1.12; /* solid fill, 8-in block (guide) */
+  var REBAR_SPACING_FT = 4;    /* one vertical bar every 4 ft (guide) */
+
+  var PRESETS = {
+    standard: { label: "Standard 8 × 8 × 16 in CMU", l: 15.625, h: 7.625, d: 7.625 },
+    half:     { label: "Half block 8 × 8 × 8 in",    l: 7.625,  h: 7.625, d: 7.625 },
+    lintel:   { label: "Lintel / bond beam block",   l: 15.625, h: 7.625, d: 7.625 }
+  };
+
+  var unit = "ft";
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var len = readNum("wallLength", 20);
+    var hgt = readNum("wallHeight", 8);
+    var preset = PRESETS[$("blockSize").value] || PRESETS.standard;
+    var jointIn = parseFloat($("joint").value) || 0.375;
+    var wallType = $("wallType").value || "hollow";
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 5;
+    if (wastePct > 50) wastePct = 50;
+    var price = parseFloat($("pricePerBlock").value);
+    if (!isFinite(price) || price < 0) price = 2;
+
+    var lenM = unit === "ft" ? len * FT_TO_M : len;
+    var hgtM = unit === "ft" ? hgt * FT_TO_M : hgt;
+    var lenFt = lenM / FT_TO_M;
+    var hgtFt = hgtM / FT_TO_M;
+    var jointMm = jointIn * 25.4;
+
+    var areaM2 = lenM * hgtM;
+    var areaSqFt = areaM2 * SQFT_PER_M2;
+    var perSqFt = 144 / ((preset.l + jointIn) * (preset.h + jointIn));
+    var base = Math.ceil(areaSqFt * perSqFt);
+    var withWaste = Math.ceil(areaSqFt * perSqFt * (1 + wastePct / 100));
+    var courses = Math.ceil(hgtFt * 12 / (preset.h + jointIn));
+    var perCourse = lenFt * 12 / (preset.l + jointIn);
+
+    /* Mortar: cell volume minus block volume, through the wall depth. */
+    var mortarPerBlock = ((preset.l + jointIn) * (preset.h + jointIn) * preset.d
+      - preset.l * preset.h * preset.d) / IN3_PER_M3; /* m3 */
+    var wetOrder = base * mortarPerBlock * MORTAR_WASTE;
+    var bags25 = Math.ceil(wetOrder / BAG_M3);
+    var bags80 = Math.ceil(base / BLOCKS_PER_80LB_BAG);
+    var cementBags = Math.ceil(base / 100 * 3);
+    var sandCuYd = cementBags / 7;
+    var cost = withWaste * price;
+
+    /* Grout and rebar. */
+    var groutCuYd = 0;
+    if (wallType === "partial") groutCuYd = areaSqFt / 100 * GROUT_SOLID_CUYD_PER_100SQFT / 6;
+    if (wallType === "full") groutCuYd = areaSqFt / 100 * GROUT_SOLID_CUYD_PER_100SQFT;
+    var grouted = wallType !== "hollow";
+    var bars = grouted ? Math.ceil(lenFt / REBAR_SPACING_FT) : 0;
+    var rebarTotalFt = bars * hgtFt;
+    var wireRuns = Math.ceil(courses / 2);
+
+    $("outWithWaste").textContent = fmt(withWaste) + " blocks";
+    $("outBase").textContent = fmt(base);
+    $("outArea").textContent = fmt(areaSqFt) + " sq ft (" + areaM2.toFixed(2) + " m²)";
+    $("outPerSqFt").textContent = perSqFt.toFixed(3);
+    $("outCourses").textContent = fmt(courses);
+    $("outPerCourse").textContent = perCourse % 1 === 0 ? fmt(perCourse) : perCourse.toFixed(1);
+    $("outMortarVol").textContent = wetOrder.toFixed(2) + " m³ (" + (wetOrder * CUFT_PER_M3).toFixed(1) + " cu ft)";
+    $("outBags25").textContent = fmt(bags25) + (bags25 === 1 ? " bag" : " bags");
+    $("outBags80").textContent = fmt(bags80) + (bags80 === 1 ? " bag" : " bags");
+    $("outCement").textContent = fmt(cementBags) + (cementBags === 1 ? " bag" : " bags");
+    $("outSand").textContent = sandCuYd.toFixed(2) + " cu yd";
+    $("outGrout").textContent = grouted
+      ? groutCuYd.toFixed(2) + " cu yd (" + (groutCuYd * M3_PER_CUYD).toFixed(2) + " m³)"
+      : "None — wall left hollow";
+    $("outRebar").textContent = grouted
+      ? fmt(bars) + " bars × " + hgtFt.toFixed(1) + " ft (" + fmt(rebarTotalFt) + " ft total)"
+      : "None — wall left hollow";
+    $("outWire").textContent = fmt(wireRuns) + " runs × " + lenFt.toFixed(1) + " ft";
+    $("outCost").textContent = "$" + cost.toFixed(2);
+
+    var lenLabel = unit === "ft" ? len + " ft" : len + " m";
+    var hgtLabel = unit === "ft" ? hgt + " ft" : hgt + " m";
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> a " + lenLabel +
+      " × " + hgtLabel + " wall is " + fmt(areaSqFt) + " sq ft. " + preset.label +
+      " takes " + perSqFt.toFixed(3) + " blocks per sq ft. " +
+      fmt(areaSqFt) + " × " + perSqFt.toFixed(3) + " = " + fmt(base) +
+      " blocks, and " + fmt(base) + " × " + (1 + wastePct / 100).toFixed(2) +
+      " = " + fmt(withWaste) + " blocks to order.";
+
+    drawDiagram(lenM * 1000, hgtM * 1000, preset, (preset.h + jointIn) * 25.4, (preset.l + jointIn) * 25.4, courses, perCourse, lenLabel, hgtLabel);
+  }
+
+  function drawDiagram(lenMm, hgtMm, preset, courseMm, blockMm, courses, perCourse, lenLabel, hgtLabel) {
+    var svg = $("wallSvg");
+    var W = 560, H = 360, maxW = 460, maxH = 270;
+    var scale = Math.min(maxW / lenMm, maxH / hgtMm);
+    var wallW = lenMm * scale, wallH = hgtMm * scale;
+    var x0 = (W - wallW) / 2, y0 = 25 + (maxH - wallH) / 2;
+    var coursePx = courseMm * scale;
+    var blockPx = blockMm * scale;
+
+    var s = "";
+    s += '<rect x="' + x0.toFixed(1) + '" y="' + y0.toFixed(1) + '" width="' +
+      wallW.toFixed(1) + '" height="' + wallH.toFixed(1) +
+      '" fill="#c9c2b8" stroke="#6b655c" stroke-width="2"></rect>';
+    var courseStep = Math.max(1, Math.ceil(courses / 20));
+    for (var c = 1; c < courses; c += courseStep) {
+      var y = y0 + c * coursePx;
+      if (y > y0 + wallH) break;
+      s += '<line x1="' + x0.toFixed(1) + '" y1="' + y.toFixed(1) + '" x2="' +
+        (x0 + wallW).toFixed(1) + '" y2="' + y.toFixed(1) +
+        '" stroke="#6b655c" stroke-width="0.7" opacity="0.6"></line>';
+    }
+    var blockStep = Math.max(1, Math.ceil(perCourse / 20));
+    for (var r = 0; r < courses; r += courseStep) {
+      var offset = (r % 2 === 0) ? 0 : blockPx / 2;
+      var yTop = y0 + r * coursePx;
+      var yBot = Math.min(y0 + (r + courseStep) * coursePx, y0 + wallH);
+      for (var b = 1; b * blockStep <= perCourse; b++) {
+        var x = x0 + offset + b * blockStep * blockPx;
+        if (x >= x0 + wallW) break;
+        s += '<line x1="' + x.toFixed(1) + '" y1="' + yTop.toFixed(1) + '" x2="' +
+          x.toFixed(1) + '" y2="' + yBot.toFixed(1) +
+          '" stroke="#6b655c" stroke-width="0.7" opacity="0.6"></line>';
+      }
+    }
+    s += '<text x="' + (W / 2) + '" y="' + (y0 + wallH + 24) +
+      '" text-anchor="middle" font-size="14">' + lenLabel + ' long</text>';
+    s += '<text x="14" y="' + (y0 + wallH / 2) +
+      '" text-anchor="middle" font-size="14" transform="rotate(-90 14 ' +
+      (y0 + wallH / 2) + ')">' + hgtLabel + ' high</text>';
+    svg.innerHTML = s;
+    $("diagramCaption").textContent = "A " + lenLabel + " × " + hgtLabel +
+      " wall in " + preset.label + ": " + courses + " courses high, about " +
+      Math.round(perCourse) + " blocks per course.";
+  }
+
+  function setUnit(next) {
+    if (next === unit) return;
+    var lenEl = $("wallLength"), hgtEl = $("wallHeight");
+    var len = parseFloat(lenEl.value), hgt = parseFloat(hgtEl.value);
+    if (next === "m") {
+      if (isFinite(len)) lenEl.value = (len * FT_TO_M).toFixed(2);
+      if (isFinite(hgt)) hgtEl.value = (hgt * FT_TO_M).toFixed(2);
+    } else {
+      if (isFinite(len)) lenEl.value = (len / FT_TO_M).toFixed(2);
+      if (isFinite(hgt)) hgtEl.value = (hgt / FT_TO_M).toFixed(2);
+    }
+    unit = next;
+    $("unitFt").setAttribute("aria-pressed", unit === "ft" ? "true" : "false");
+    $("unitM").setAttribute("aria-pressed", unit === "m" ? "true" : "false");
+    var labels = document.querySelectorAll(".unit-label");
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = unit;
+    calc();
+  }
+
+  $("unitFt").addEventListener("click", function () { setUnit("ft"); });
+  $("unitM").addEventListener("click", function () { setUnit("m"); });
+  var inputs = ["wallLength", "wallHeight", "blockSize", "joint", "wallType", "waste", "pricePerBlock"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>
