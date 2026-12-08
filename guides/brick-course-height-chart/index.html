@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Course Height Chart — Courses per Wall Height by Brick Size | BrickWise</title>
+<meta name="description" content="Brick course height chart: course heights for US modular, US standard, UK and Australian brick, courses per 8 ft wall, exact joint solver, and a worked example.">
+<link rel="canonical" href="https://www.brickwisecalc.com/guides/brick-course-height-chart/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.brickwisecalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.brickwisecalc.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Brick Course Height Chart", "item": "https://www.brickwisecalc.com/guides/brick-course-height-chart/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many brick courses are in an 8 ft wall?", "acceptedAnswer": {"@type": "Answer", "text": "37 courses in US modular brick with a 3/8-inch joint. Each course is 66.5 mm high (57 mm brick plus 9.5 mm joint), so 8 ft (2,438 mm) needs 37 courses, which build to an actual height of about 8 ft 1 in. In UK standard brick the same wall is 33 courses; in Australian standard brick it is 29."}}, {"@type": "Question", "name": "How tall is 10 courses of brick?", "acceptedAnswer": {"@type": "Answer", "text": "10 courses of US modular brick with a 3/8-inch joint are 665 mm high, about 2 ft 2 in. The same 10 courses in UK standard brick with a 10 mm joint are 750 mm, about 2 ft 5 in, and in Australian standard brick 860 mm, about 2 ft 10 in."}}, {"@type": "Question", "name": "What joint width makes my courses land exactly on my target height?", "acceptedAnswer": {"@type": "Answer", "text": "Use the exact-joint mode of the planner: enter the target height and the number of courses, and it solves the joint width as (target height minus courses times brick height) divided by courses. For example, 37 courses of US modular brick (57 mm) to reach exactly 8 ft (2,438 mm) need a joint of 8.9 mm. The result should stay between about 6 mm and 13 mm; outside that range, change the course count instead of forcing the joint."}}, {"@type": "Question", "name": "What is a brick course?", "acceptedAnswer": {"@type": "Answer", "text": "One horizontal layer of bricks plus the mortar bed joint under it. The course height is the brick height plus one joint, so for US modular brick with a 3/8-inch joint a course is 2 5/8 inches (66.5 mm) high. Bricklayers often work to a gauge \u2014 a marked rod showing each course height \u2014 so the wall stays level as it rises."}}, {"@type": "Question", "name": "How many bricks are in one course of a 10 ft wall?", "acceptedAnswer": {"@type": "Answer", "text": "About 15 US modular bricks per course for a 10 ft wall with a 3/8-inch joint, before cuts. Each brick plus its vertical joint takes 8 inches of wall length, so 120 inches divided by 8 gives 15 bricks. Corners, piers and openings change the count, so treat it as a per-course guide rather than an order quantity on its own."}}]}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/" aria-current="page">Guides</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap narrow">
+<article>
+
+<p class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Brick Course Height Chart</p>
+<h1>Brick Course Height Chart</h1>
+<p class="lede">A course is one layer of bricks plus the mortar bed joint under it, and the course height — brick height plus joint — is the figure that decides how many courses fit in a wall. Plan in whole courses and the wall meets its lintels, sills and wall plate cleanly; plan by height alone and it ends with a cut course at the top. This chart gives the course heights for US, UK and Australian brick, the courses for common wall heights, and the exact joint that lands courses on a fixed height.</p>
+<p>All figures in this guide are estimates for planning — measure your own job and confirm quantities with your supplier before ordering.</p>
+<h2>What a course is</h2>
+<p>One horizontal layer of bricks plus the mortar bed joint under it. The course height is the brick height plus one joint, so for US modular brick with a &#8540;-inch joint a course is 2&#8541; inches (66.5 mm) high. Bricklayers often work to a gauge — a marked rod showing each course height — so the wall stays level as it rises, and every opening, sill and wall plate in the building is set to a course line.</p>
+<p>Coursing is where a brick wall is won or lost. A wall that is planned in whole courses meets its lintels, sills and wall plate cleanly; a wall that is planned by height alone ends with a cut course, a fat joint or a brick trimmed to a sliver at the top. Plan the courses first, and the height follows.</p>
+<h2>Course height chart</h2>
+<p>Course height with a standard joint — the figure that decides how many courses fit in your wall. All four sizes are the ones the <a href="/courses-planner/">courses planner</a> uses.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Brick size</th><th>Brick height</th><th>Standard joint</th><th>Course height</th><th>Courses per 8 ft</th></tr></thead>
+<tbody>
+<tr><td>US modular</td><td>57 mm (2&#188; in)</td><td>9.5 mm (&#8540; in)</td><td>66.5 mm</td><td>37</td></tr>
+<tr><td>US standard</td><td>57 mm (2&#188; in)</td><td>9.5 mm (&#8540; in)</td><td>66.5 mm</td><td>37</td></tr>
+<tr><td>UK standard</td><td>65 mm</td><td>10 mm</td><td>75 mm</td><td>33</td></tr>
+<tr><td>Australian standard</td><td>76 mm</td><td>10 mm</td><td>86 mm</td><td>29</td></tr>
+</tbody></table></div>
+<h2>Courses for common wall heights</h2>
+<p>Courses for a target height are the target height divided by the course height, rounded up to a whole course — because a wall cannot end on part of a course. The actual height is then courses times course height, which is almost never the round number you started with.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Wall height</th><th>US modular / standard</th><th>UK standard</th><th>Australian standard</th></tr></thead>
+<tbody>
+<tr><td>4 ft (1,219 mm)</td><td>19 courses</td><td>17 courses</td><td>15 courses</td></tr>
+<tr><td>6 ft (1,829 mm)</td><td>28 courses</td><td>25 courses</td><td>22 courses</td></tr>
+<tr><td>8 ft (2,438 mm)</td><td>37 courses</td><td>33 courses</td><td>29 courses</td></tr>
+<tr><td>10 ft (3,048 mm)</td><td>46 courses</td><td>41 courses</td><td>36 courses</td></tr>
+</tbody></table></div>
+<h2>Joint width: how far you can bend it</h2>
+<p>The standard joint is &#8540; inch (9.5 mm) in the US and 10 mm in the UK and Australia. A joint should stay within a sensible range — roughly 6 mm to 13 mm (about &#188; inch to &#189; inch). A joint thinner than about 6 mm leaves too little mortar to bed the brick properly, and a joint thicker than about 13 mm shrinks as it cures and weakens the wall.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Joint (US modular brick)</th><th>Course height</th><th>Courses per 8 ft</th></tr></thead>
+<tbody>
+<tr><td>&#188; in (6.4 mm)</td><td>63.4 mm</td><td>39</td></tr>
+<tr><td>&#8540; in (9.5 mm) — standard</td><td>66.5 mm</td><td>37</td></tr>
+<tr><td>&#189; in (12.7 mm)</td><td>69.7 mm</td><td>35</td></tr>
+</tbody></table></div>
+<p>If the actual height overshoots your target by more than you can accept, a slightly thinner or thicker joint within the range, or one course more or fewer, is the honest fix. Do not force a joint outside 6 to 13 mm to hit a number.</p>
+<h2>The exact-joint solver</h2>
+<p>When the height is fixed and cannot move — to meet an existing wall plate, for example — the joint width can be solved exactly: <strong>exact joint = (target height &minus; courses &times; brick height) &divide; courses</strong>. For example, 37 courses of US modular brick (57 mm) to reach exactly 8 feet (2,438 mm) need a joint of (2,438 &minus; 37 &times; 57) &divide; 37 = 8.9 mm. Keep the answer between about 6 mm and 13 mm — outside that range, change the course count instead of forcing the joint.</p>
+<h2>Bricks per course</h2>
+<p>Bricks per course are the wall length divided by the brick length plus one joint, rounded up. For a 10 foot wall with a &#8540;-inch joint: about 15 US modular bricks per course, because each brick plus its vertical joint takes 8 inches of wall length, so 120 inches &divide; 8 = 15 bricks. In UK standard brick the same wall is about 14 bricks per course (3,048 mm &divide; 225 mm), and in Australian standard brick about 13 (3,048 mm &divide; 240 mm). Corners, piers and openings change the count, so treat it as a per-course guide rather than an order quantity on its own — multiply by the course count and add the usual 10% waste for the order.</p>
+<h2>Worked example</h2>
+<p><strong>Worked example.</strong> An 8 foot (2,438 mm) wall in US modular brick (57 mm high) with a &#8540; inch (9.5 mm) joint has a course height of 66.5 mm. 2,438 &divide; 66.5 = 36.7, so 37 courses, building to 37 &times; 66.5 = 2,461 mm (8.08 feet, about 8 feet 1 inch). At 15 bricks per course, that is 555 bricks, or 611 with 10% waste. Use the <a href="/courses-planner/">courses planner</a> for your own brick size, joint and target height.</p>
+<h2>Three costly mistakes</h2>
+<p><strong>1. Planning by height alone.</strong> A wall measured only in feet ends with a cut course or a sliver of brick at the top. Plan in whole courses first, then read off the actual height.</p>
+<p><strong>2. Forcing the joint outside 6 to 13 mm.</strong> A fat joint shrinks and weakens the wall; a thin joint has no bed for the brick. If the exact-joint answer falls outside the range, add or remove a course and solve again.</p>
+<p><strong>3. Forgetting the joint in the brick count.</strong> Bricks per course are the wall length divided by the brick length <em>plus one joint</em> — 8 inches per brick for US modular, not 7&#8541;. Leave the joint out and the order comes up short by about one brick per course.</p>
+<section class="related"><h2>Plan your courses</h2><p><a href="/courses-planner/">courses planner</a> for the courses, height and exact joint for your wall and brick size; <a href="/brick-calculator/">brick calculator</a> for bricks, mortar and cost for a single wall; <a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a> US, UK and Australian brick dimensions explained; <a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a> coursing, gauge rods and keeping a wall level.</p></section>
+<section class="faq"><h2>Frequently asked questions</h2>
+<details><summary>How many brick courses are in an 8 ft wall?</summary><p>37 courses in US modular brick with a 3/8-inch joint. Each course is 66.5 mm high (57 mm brick plus 9.5 mm joint), so 8 ft (2,438 mm) needs 37 courses, which build to an actual height of about 8 ft 1 in. In UK standard brick the same wall is 33 courses; in Australian standard brick it is 29.</p></details>
+<details><summary>How tall is 10 courses of brick?</summary><p>10 courses of US modular brick with a 3/8-inch joint are 665 mm high, about 2 ft 2 in. The same 10 courses in UK standard brick with a 10 mm joint are 750 mm, about 2 ft 5 in, and in Australian standard brick 860 mm, about 2 ft 10 in.</p></details>
+<details><summary>What joint width makes my courses land exactly on my target height?</summary><p>Use the exact-joint mode of the planner: enter the target height and the number of courses, and it solves the joint width as (target height minus courses times brick height) divided by courses. For example, 37 courses of US modular brick (57 mm) to reach exactly 8 ft (2,438 mm) need a joint of 8.9 mm. The result should stay between about 6 mm and 13 mm; outside that range, change the course count instead of forcing the joint.</p></details>
+<details><summary>What is a brick course?</summary><p>One horizontal layer of bricks plus the mortar bed joint under it. The course height is the brick height plus one joint, so for US modular brick with a 3/8-inch joint a course is 2 5/8 inches (66.5 mm) high. Bricklayers often work to a gauge — a marked rod showing each course height — so the wall stays level as it rises.</p></details>
+<details><summary>How many bricks are in one course of a 10 ft wall?</summary><p>About 15 US modular bricks per course for a 10 ft wall with a 3/8-inch joint, before cuts. Each brick plus its vertical joint takes 8 inches of wall length, so 120 inches divided by 8 gives 15 bricks. Corners, piers and openings change the count, so treat it as a per-course guide rather than an order quantity on its own.</p></details>
+</section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+        <li><a href="/guides/stucco-mix-and-coverage-guide/">Stucco Mix &amp; Coverage Guide</a></li>
+        <li><a href="/guides/sonotube-footing-guide/">Sonotube Footing Size Guide</a></li>
+        <li><a href="/guides/concrete-slab-weight-guide/">Concrete Slab Weight &amp; Dumpster Guide</a></li>
+        <li><a href="/guides/brick-course-height-chart/">Brick Course Height Chart</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+</body>
+</html>

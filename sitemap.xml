@@ -91,6 +91,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.brickwisecalc.com/guides/brick-course-height-chart/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.brickwisecalc.com/guides/brick-mailbox/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
@@ -127,6 +132,11 @@
   </url>
   <url>
     <loc>https://www.brickwisecalc.com/guides/concrete-slab-cost/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brickwisecalc.com/guides/concrete-slab-weight-guide/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
@@ -231,12 +241,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.brickwisecalc.com/guides/sonotube-footing-guide/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.brickwisecalc.com/guides/stair-rise-and-run-rules/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.brickwisecalc.com/guides/stone-veneer-guide/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brickwisecalc.com/guides/stucco-mix-and-coverage-guide/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
