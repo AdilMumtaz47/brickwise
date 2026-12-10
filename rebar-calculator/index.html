@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rebar Calculator — How Much Rebar for a Slab? | BrickWise</title>
-<meta name="description" content="Free rebar calculator: how many bars, total length and weight of rebar your concrete slab needs, by bar size and spacing, with lap/waste and cost.">
+<title>Rebar Calculator, How Much Rebar for a Slab? | BrickWise</title>
+<meta name="description" content="Free rebar calculator. How many bars, total length and weight of rebar your concrete slab needs, by bar size and spacing, with lap/waste and cost.">
 <link rel="canonical" href="https://www.brickwisecalc.com/rebar-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -140,12 +140,12 @@
 <section class="hero">
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Rebar Calculator</p>
-    <h1>Rebar Calculator — How Much Rebar for a Slab?</h1>
+    <h1>Rebar Calculator, How Much Rebar for a Slab?</h1>
     <p class="lede">Enter your slab size, bar size and spacing, and get the bars
-    each way, the total length and weight of steel, and the cost — with lap
+    each way, the total length and weight of steel, and the cost, with lap
     and waste included.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ ASTM A615 bar weights</li>
       <li>✓ Lap &amp; waste included</li>
     </ul>
@@ -186,18 +186,18 @@
       <div class="field">
         <label for="barSize">Bar size (ASTM A615)</label>
         <select id="barSize">
-          <option value="b3">#3 — 3/8 in diameter, 0.376 lb/ft</option>
-          <option value="b4" selected>#4 — 1/2 in diameter, 0.668 lb/ft</option>
-          <option value="b5">#5 — 5/8 in diameter, 1.043 lb/ft</option>
-          <option value="b6">#6 — 3/4 in diameter, 1.502 lb/ft</option>
+          <option value="b3">#3, 3/8 in diameter, 0.376 lb/ft</option>
+          <option value="b4" selected>#4, 1/2 in diameter, 0.668 lb/ft</option>
+          <option value="b5">#5, 5/8 in diameter, 1.043 lb/ft</option>
+          <option value="b6">#6, 3/4 in diameter, 1.502 lb/ft</option>
         </select>
       </div>
       <div class="field">
         <label for="spacing">Bar spacing (on centre)</label>
         <select id="spacing">
-          <option value="6">6 in — heavy loads</option>
-          <option value="12" selected>12 in — standard slab</option>
-          <option value="18">18 in — light duty</option>
+          <option value="6">6 in, heavy loads</option>
+          <option value="12" selected>12 in, standard slab</option>
+          <option value="18">18 in, light duty</option>
         </select>
         <span class="hint">Halving the spacing roughly doubles the steel, so
         do not go closer than your engineer or local code calls for.</span>
@@ -233,33 +233,33 @@
       <div class="result-line"><span>Weight with waste</span><span class="value" id="outWeightWaste">617 lb (280 kg)</span></div>
       <div class="result-line"><span>Slab area</span><span class="value" id="outArea">400 sq ft (37.16 m²)</span></div>
       <div class="result-line"><span>Estimated rebar cost</span><span class="value" id="outCost">$370.34</span></div>
-      <p class="notice">Rebar cost only — concrete, chairs, ties and delivery
+      <p class="notice">Rebar cost only, concrete, chairs, ties and delivery
       are extra. Bars are commonly sold in 20 ft lengths, so a slab longer
-      than 20 ft needs lapped joints. All figures are estimates; confirm
+      than 20 ft needs lapped joints. All figures are estimates. Confirm
       quantities with your supplier and your engineer.</p>
     </div>
   </section>
 
-  <p>Rebar is a grid, not a pile of steel: one set of bars runs the length of
+  <p>Rebar is a grid, not a pile of steel. One set of bars runs the length of
   the slab and another set runs the width, tied together where they cross. The
   count in each direction is the slab dimension divided by the spacing, plus
-  one bar for the edge — so a 20 foot slab at 12 inch spacing needs 21 bars
+  one bar for the edge, so a 20 foot slab at 12 inch spacing needs 21 bars
   each way, not 20. That extra edge bar is the one people forget, and it is
   why a count worked out as "length divided by spacing" always comes up
   short.</p>
   <p>The weight follows from the bar size. Each size has a fixed weight per
-  foot under ASTM A615 — #3 at 0.376 lb/ft, #4 at 0.668 lb/ft, #5 at 1.043
-  lb/ft and #6 at 1.502 lb/ft — so the total weight is just the total length
+  foot under ASTM A615, #3 at 0.376 lb/ft, #4 at 0.668 lb/ft, #5 at 1.043
+  lb/ft and #6 at 1.502 lb/ft, so the total weight is just the total length
   of bar times the weight per foot. The lap and waste allowance then covers
-  the two things every real order needs: the overlaps where one bar ends and
+  the two things every real order needs. The overlaps where one bar ends and
   the next begins, and the offcuts from cutting bars to length.</p>
 
   <h2>How the calculation works</h2>
   <div class="formula">
-    <p><strong>Bars per direction</strong> = floor(slab dimension ÷ spacing) + 1 — one bar at each edge, plus one every spacing interval between them.</p>
+    <p><strong>Bars per direction</strong> = floor(slab dimension ÷ spacing) + 1, one bar at each edge, plus one every spacing interval between them.</p>
     <p><strong>Total bars</strong> = bars along the length + bars along the width.</p>
     <p><strong>Total length</strong> = (bars along the length × slab length) + (bars along the width × slab width).</p>
-    <p><strong>Net weight</strong> = total length × weight per foot for the bar size (#3: 0.376, #4: 0.668, #5: 1.043, #6: 1.502 lb/ft).</p>
+    <p><strong>Net weight</strong> = total length × weight per foot for the bar size (#3:0.376, #4:0.668, #5:1.043, #6:1.502 lb/ft).</p>
     <p><strong>Weight to order</strong> = net weight × (1 + lap &amp; waste %).</p>
     <p><strong>Estimated cost</strong> = weight to order × price per lb.</p>
     <p id="workedExample"><strong>Worked example:</strong> a 20 × 20 ft slab
@@ -269,17 +269,17 @@
     617 lb with 10% lap and waste.</p>
   </div>
   <p>Two placement rules matter as much as the count. First, the steel must
-  sit in the middle of the slab — on chairs or dobies, held up off the
-  ground — because rebar lying on the soil does nothing; it needs concrete
-  all around it to work. Second, the lap: where one bar ends and the next
+  sit in the middle of the slab, on chairs or dobies, held up off the
+  ground, because rebar lying on the soil does nothing. It needs concrete
+  all around it to work. Second, the lap. Where one bar ends and the next
   begins, overlap them by about 40 bar diameters (20 inches for #4 bar), and
   tie the lap, or the load cannot pass from one bar to the other. On a slab
   longer than 20 feet, every bar needs a lap, since bars are sold in 20 foot
-  lengths — that is when the 10% allowance earns its keep.</p>
+  lengths, that is when the 10% allowance earns its keep.</p>
 
   <h2>Rebar weight per foot by bar size</h2>
   <p>Weights below are the ASTM A615 nominal weights per foot. The bar number
-  is the diameter in eighths of an inch: #4 is 4/8 inch, or 1/2 inch.</p>
+  is the diameter in eighths of an inch. #4 is 4/8 inch, or 1/2 inch.</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -309,7 +309,7 @@
       is the usual choice for a 4 inch residential slab, patio or driveway.
       #3 bar (3/8 inch) suits light patios and footings, while #5 and #6
       bars are for thicker slabs and heavier loads. Check your local code and
-      your engineer's drawings — the bar size and spacing on a structural
+      your engineer's drawings, the bar size and spacing on a structural
       slab are not a DIY decision.</p>
     </details>
     <details>
@@ -317,23 +317,22 @@
       <p>12 inches on centre is the standard spacing for a residential slab.
       Use 6 inches on centre where the slab takes heavy loads, such as a
       driveway with trucks or a workshop floor, and 18 inches on centre only
-      for light-duty work such as a garden path. Closer spacing adds bars and
-      weight quickly — halving the spacing roughly doubles the steel.</p>
+      for light duty work such as a garden path. Closer spacing adds bars and
+      weight quickly, halving the spacing roughly doubles the steel.</p>
     </details>
     <details>
       <summary>How do you calculate rebar weight?</summary>
       <p>Multiply the total length of bar in feet by the weight per foot for
-      the bar size: #3 is 0.376 lb per foot, #4 is 0.668 lb per foot, #5 is
+      the bar size. #3 is 0.376 lb per foot, #4 is 0.668 lb per foot, #5 is
       1.043 lb per foot and #6 is 1.502 lb per foot (ASTM A615). So 840 feet
       of #4 bar weighs 840 × 0.668 = 561 lb.</p>
     </details>
     <details>
       <summary>Do rebar bars need to overlap?</summary>
-      <p>Yes. Where one bar ends and the next begins, the bars must lap —
-      overlap — so the load transfers from one bar to the other. A common rule
+      <p>Yes. Where one bar ends and the next begins, the bars must lap, overlap, so the load transfers from one bar to the other. A common rule
       is a lap of about 40 bar diameters, which is 20 inches for #4 bar, and
       longer where the code or the engineer calls for it. The calculator's lap
-      and waste allowance covers these overlaps plus cutting offcuts; bars
+      and waste allowance covers these overlaps plus cutting offcuts. Bars
       are commonly sold in 20 foot lengths, so a slab longer than 20 feet
       will always need laps.</p>
     </details>
@@ -351,13 +350,13 @@
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/concrete-calculator/">Concrete Calculator</a> — work out the concrete volume for the same slab.</li>
-      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> — block counts for the walls that sit on the slab.</li>
-      <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a> — footing widths, depths and reinforcement for a wall.</li>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> . Work out the concrete volume for the same slab.</li>
+      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> . Block counts for the walls that sit on the slab.</li>
+      <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a> . Footing widths, depths and reinforcement for a wall.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Bar sizes, spacing and lap
-  lengths are set by your local code and your engineer's drawings — always
+  lengths are set by your local code and your engineer's drawings, always
   confirm quantities with your supplier and your engineer before ordering.</p>
 </main>
 
@@ -449,7 +448,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

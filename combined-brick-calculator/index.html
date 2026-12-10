@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Combined Brick Calculator — Walls, Openings, Bond &amp; Cost | BrickWise</title>
-<meta name="description" content="Free combined brick calculator: up to four walls with doors and windows, bond-pattern waste, courses, mortar, materials and labour cost, and total weight — in one calculation.">
+<title>Combined Brick Calculator, Walls, Openings, Bond &amp; Cost | BrickWise</title>
+<meta name="description" content="Free combined brick calculator. Up to four walls with doors and windows, bond pattern waste, courses, mortar, materials and labour cost, and total weight, in one calculation.">
 <link rel="canonical" href="https://www.brickwisecalc.com/combined-brick-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -133,11 +133,11 @@
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Combined Brick Calculator</p>
     <h1>Combined Brick Calculator</h1>
-    <p class="lede">A whole job in one calculation: up to four walls, doors and windows
+    <p class="lede">A whole job in one calculation. Up to four walls, doors and windows
     subtracted, your bond pattern's waste, the courses, the mortar, and the
-    materials, labour and total cost — plus the weight of the bricks.</p>
+    materials, labour and total cost, plus the weight of the bricks.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ Up to 4 walls &amp; openings</li>
       <li>✓ Bond, mortar &amp; cost included</li>
     </ul>
@@ -232,31 +232,31 @@
       <div class="field">
         <label for="brickSize">Brick size</label>
         <select id="brickSize">
-          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
-          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
-          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
-          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+          <option value="modular" selected>US modular, 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard, 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard, 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard, 230 × 110 × 76 mm</option>
         </select>
       </div>
       <div class="field">
         <label for="joint">Mortar joint</label>
         <select id="joint">
           <option value="0.25">1/4 in (6.4 mm)</option>
-          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.375" selected>3/8 in (9.5 mm), standard</option>
           <option value="0.5">1/2 in (12.7 mm)</option>
         </select>
       </div>
       <div class="field">
         <label for="bond">Bond pattern (waste allowance)</label>
         <select id="bond">
-          <option value="running" selected>Running bond — +5%</option>
-          <option value="stack">Stack bond — +3%</option>
-          <option value="english">English bond — +7%</option>
-          <option value="flemish">Flemish bond — +10%</option>
-          <option value="basket">Basket weave — +8%</option>
-          <option value="herringbone">Herringbone 45° — +15%</option>
+          <option value="running" selected>Running bond, +5%</option>
+          <option value="stack">Stack bond, +3%</option>
+          <option value="english">English bond, +7%</option>
+          <option value="flemish">Flemish bond, +10%</option>
+          <option value="basket">Basket weave, +8%</option>
+          <option value="herringbone">Herringbone 45°, +15%</option>
         </select>
-        <span class="hint">The bond waste replaces a generic waste allowance — do not add another one on top.</span>
+        <span class="hint">The bond waste replaces a generic waste allowance, do not add another one on top.</span>
       </div>
     </fieldset>
 
@@ -271,7 +271,7 @@
         <div class="field">
           <label for="labourPerSqFt">Labour cost per sq ft ($)</label>
           <input type="number" id="labourPerSqFt" value="15" min="0" step="1" inputmode="decimal">
-          <span class="hint">Published 2026 guides: $10–$20 per sq ft. Default $15 is the middle of that range.</span>
+          <span class="hint">Published 2026 guides. $10–$20 per sq ft. Default $15 is the middle of that range.</span>
         </div>
       </div>
     </fieldset>
@@ -288,55 +288,55 @@
       <div class="result-line"><span>Bond waste</span><span class="value" id="outBondWaste">+5% (running bond)</span></div>
       <div class="result-line"><span>Total courses (all walls)</span><span class="value" id="outCourses">74</span></div>
       <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.25 m³ (8.9 cu ft)</span></div>
-      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags</span><span class="value" id="outBags">22 bags</span></div>
+      <div class="result-line"><span>Premixed mortar, 25 kg bags</span><span class="value" id="outBags">22 bags</span></div>
       <div class="result-line"><span>Or site mix: cement</span><span class="value" id="outCement">97 kg (4 × 25 kg bags)</span></div>
       <div class="result-line"><span>Or site mix: sand</span><span class="value" id="outSand">430 kg (0.27 m³)</span></div>
       <div class="result-line"><span>Total brick weight</span><span class="value" id="outWeight">4,343 lb (1,970 kg)</span></div>
       <div class="result-line"><span>Materials cost (bricks)</span><span class="value" id="outBrickCost">$656.50</span></div>
       <div class="result-line"><span>Labour cost</span><span class="value" id="outLabourCost">$2,100.00</span></div>
       <div class="result-line"><span>Total cost (bricks + labour)</span><span class="value" id="outTotalCost">$2,756.50</span></div>
-      <p class="notice">Total is bricks plus labour only — mortar, sand, cement, foundations,
-      scaffolding and delivery are extra. All figures are estimates; confirm
+      <p class="notice">Total is bricks plus labour only, mortar, sand, cement, foundations,
+      scaffolding and delivery are extra. All figures are estimates. Confirm
       quantities with your supplier.</p>
     </div>
   </section>
 
   <p>Most brick jobs are not one wall. They are two garden walls and a pier, or
   a house front with a door and three windows, and adding those up wall by wall
-  is where counts go wrong — an opening forgotten here, a waste allowance
+  is where counts go wrong, an opening forgotten here, a waste allowance
   applied twice there. This calculator does the whole job at once. Enter up to
   four walls, count the doors, windows and garage doors to subtract, pick your
   brick size and bond, and it gives you one brick count, one course total, one
   mortar quantity, one weight and one cost for the job.</p>
   <p>It reuses the exact maths of the
-  <a href="/brick-calculator/">brick calculator</a>: the same bricks per square
+  <a href="/brick-calculator/">brick calculator</a>. The same bricks per square
   foot for each size and joint (6.86 per sq ft for US modular with a 3/8-inch
-  joint), the same mortar method — the joints of 1,000 modular bricks hold about
-  8.1 cubic feet of mortar, plus 15% waste — and the same site-mix figures
+  joint), the same mortar method, the joints of 1,000 modular bricks hold about
+  8.1 cubic feet of mortar, plus 15% waste, and the same site mix figures
   (1:4 cement to sand, dry factor 1.33, cement 1,440 kg/m³, sand 1,600 kg/m³).
-  The only difference is the waste: instead of a flat 10%, the bond pattern
-  sets it, because a herringbone floor cuts far more bricks than a running-bond
+  The only difference is the waste. Instead of a flat 10%, the bond pattern
+  sets it, because a herringbone floor cuts far more bricks than a running bond
   wall. Labour uses the published 2026 range from the
-  <a href="/guides/brick-wall-cost-guide/">brick wall cost guide</a> — $10 to
+  <a href="/guides/brick-wall-cost-guide/">brick wall cost guide</a> . $10 To
   $20 per square foot, defaulting to $15.</p>
 
   <h2>How the calculation works</h2>
   <div class="formula">
-    <p><strong>Bricks per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)) — all in inches.</p>
+    <p><strong>Bricks per sq ft</strong> = 144 ÷ ((brick length + joint) × (brick height + joint)), all in inches.</p>
     <p><strong>Gross area</strong> = sum of (wall length × wall height) over all walls.</p>
     <p><strong>Openings</strong> = doors × 20 + windows × 12 + garage doors × 56 sq ft, plus any custom opening area.</p>
     <p><strong>Net area</strong> = gross area − openings.</p>
     <p><strong>Bricks needed</strong> = net area × bricks per sq ft, rounded up.</p>
     <p><strong>Bricks to order</strong> = bricks needed × (1 + bond waste %).</p>
-    <p><strong>Courses</strong> = sum over walls of (wall height ÷ course height), each rounded up; course height = brick height + joint.</p>
-    <p><strong>Mortar volume</strong> = wall volume − brick volume (one brick cell minus the brick itself, through the full depth of the wall), plus 15% for mortar waste. One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³ — an assumption used across this site, not a verified manufacturer figure; check your bag. Site mix uses a 1:4 cement-to-sand ratio by volume, with dry volume = wet volume × 1.33, cement at 1,440&nbsp;kg/m³ and sand at 1,600&nbsp;kg/m³.</p>
-    <p><strong>Brick weight</strong> = bricks to order × weight per brick. A US modular brick weighs about 4.3 lb; other sizes scale by brick volume.</p>
+    <p><strong>Courses</strong> = sum over walls of (wall height ÷ course height), each rounded up. Course height = brick height + joint.</p>
+    <p><strong>Mortar volume</strong> = wall volume − brick volume (one brick cell minus the brick itself, through the full depth of the wall), plus 15% for mortar waste. One 25&nbsp;kg bag of premixed mortar is assumed to yield about 0.012&nbsp;m³, an assumption used across this site, not a verified manufacturer figure. Check your bag. Site mix uses a 1:4 cement to sand ratio by volume, with dry volume = wet volume × 1.33, cement at 1,440&nbsp;kg/m³ and sand at 1,600&nbsp;kg/m³.</p>
+    <p><strong>Brick weight</strong> = bricks to order × weight per brick. A US modular brick weighs about 4.3 lb. Other sizes scale by brick volume.</p>
     <p><strong>Materials cost</strong> = bricks to order × price per 1,000 ÷ 1,000. <strong>Labour cost</strong> = net area × labour per sq ft. <strong>Total cost</strong> = materials cost + labour cost.</p>
-    <p id="workedExample"><strong>Worked example:</strong> two 10 × 8 ft walls are 160 sq ft gross. Less one door (20 sq ft) leaves 140 sq ft net. US modular brick with a 3/8 in joint takes 6.86 bricks per sq ft, so 140 × 6.86 = 961 bricks. Running bond adds 5%: 961 × 1.05 = 1,010 bricks to order. At $650 per 1,000, the bricks cost $656.50; labour at $15 per sq ft over 140 sq ft is $2,100.00; total $2,756.50.</p>
+    <p id="workedExample"><strong>Worked example:</strong> two 10 × 8 ft walls are 160 sq ft gross. Less one door (20 sq ft) leaves 140 sq ft net. US modular brick with a 3/8 in joint takes 6.86 bricks per sq ft, so 140 × 6.86 = 961 bricks. Running bond adds 5%. 961 × 1.05 = 1,010 bricks to order. At $650 per 1,000, the bricks cost $656.50. Labour at $15 per sq ft over 140 sq ft is $2,100.00. Total $2,756.50.</p>
   </div>
 
   <h2>Bond patterns and their waste</h2>
-  <p>The waste figure is the extra bricks to allow for the cuts each bond needs. Herringbone is the hungriest bond on this site; stack bond, with its straight vertical joints, cuts the least.</p>
+  <p>The waste figure is the extra bricks to allow for the cuts each bond needs. Herringbone is the hungriest bond on this site. Stack bond, with its straight vertical joints, cuts the least.</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -357,18 +357,18 @@
   <section class="faq">
     <details>
       <summary>How many bricks do I need for two 10x8 ft walls with a door?</summary>
-      <p>Two 10 by 8 ft walls are 160 sq ft; subtracting one 3 by 6.67 ft door
+      <p>Two 10 by 8 ft walls are 160 sq ft. Subtracting one 3 by 6.67 ft door
       (20 sq ft) leaves 140 sq ft. In US modular brick at 6.86 bricks per sq
-      ft that is 961 bricks before waste, or 1,010 with the 5% running-bond
+      ft that is 961 bricks before waste, or 1,010 with the 5% running bond
       allowance. The mortar for those 961 bricks is about 0.25 m³ (8.9 cu ft)
-      including 15% waste, or about 22 bags of 25 kg pre-mixed mortar.</p>
+      including 15% waste, or about 22 bags of 25 kg premixed mortar.</p>
     </details>
     <details>
       <summary>How much extra waste does a herringbone bond need?</summary>
       <p>About 15% extra bricks for a 45-degree herringbone bond, against 5%
       for running bond, 3% for stack bond, 7% for English bond, 10% for
-      Flemish bond and 8% for basket weave. On the default two-wall job above,
-      herringbone would need 1,106 bricks instead of 1,010 — nearly 100 extra
+      Flemish bond and 8% for basket weave. On the default two wall job above,
+      herringbone would need 1,106 bricks instead of 1,010, nearly 100 extra
       bricks for the same wall area, all of it in cuts.</p>
     </details>
     <details>
@@ -376,8 +376,8 @@
       <p>Published 2026 guides put bricklaying labour at roughly $10 to $20
       per square foot of wall. The calculator defaults to $15 per square foot,
       the middle of that range. For the default job (140 sq ft net) that is
-      $2,100 in labour — more than three times the $656.50 the bricks cost,
-      which is normal: on most brickwork the laying costs more than the bricks.
+      $2,100 in labour, more than three times the $656.50 the bricks cost,
+      which is normal. On most brickwork the laying costs more than the bricks.
       Enter your bricklayer's quote for a figure that matches your job, and
       see the <a href="/guides/brick-wall-cost-guide/">brick wall cost guide</a>
       for the full breakdown.</p>
@@ -386,9 +386,9 @@
       <summary>How much does a brick weigh?</summary>
       <p>A US modular brick weighs about 4.3 lb, and a pallet of about 525 of
       them weighs around 2,250 lb. Larger bricks weigh more in proportion to
-      their volume: a US standard brick is about 4.5 lb, a UK standard brick
+      their volume. A US standard brick is about 4.5 lb, a UK standard brick
       about 6.1 lb and an Australian standard brick about 8.1 lb. The default
-      job's 1,010 modular bricks weigh about 4,343 lb — just under two tons,
+      job's 1,010 modular bricks weigh about 4,343 lb, just under two tons,
       so check the delivery vehicle and the ground they will sit on.</p>
     </details>
     <details>
@@ -397,7 +397,7 @@
       before multiplying by bricks per square foot. A standard door is about
       20 sq ft, a window about 12 sq ft and a single garage door about 56 sq
       ft. Do not subtract the brickwork around the opening, such as soldier
-      courses or lintel bearings — those bricks are still laid, so the
+      courses or lintel bearings, those bricks are still laid, so the
       calculator's opening sizes cover the clear opening only.</p>
     </details>
   </section>
@@ -405,17 +405,17 @@
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/brick-calculator/">Brick Calculator</a> — bricks, mortar and cost for a single wall.</li>
-      <li><a href="/courses-planner/">Courses Planner</a> — courses, heights and the exact joint width for your wall.</li>
-      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
-      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> — the full cost of a wall, labour included.</li>
-      <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a> — the bonds, how they look and how they are laid.</li>
-      <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a> — the step-by-step method, including openings.</li>
-      <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a> — pallet counts and weights by brick size.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> . Bricks, mortar and cost for a single wall.</li>
+      <li><a href="/courses-planner/">Courses Planner</a> . Courses, heights and the exact joint width for your wall.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> . Mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a> . The full cost of a wall, labour included.</li>
+      <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a> . The bonds, how they look and how they are laid.</li>
+      <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a> . The step by step method, including openings.</li>
+      <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a> . Pallet counts and weights by brick size.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Brick sizes, joint widths, bag
-  yields and prices vary by maker and region — always confirm quantities with
+  yields and prices vary by maker and region, always confirm quantities with
   your supplier before ordering.</p>
 </main>
 
@@ -507,7 +507,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

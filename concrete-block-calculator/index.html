@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Concrete Block Calculator — How Many CMU Blocks Do I Need? | BrickWise</title>
-<meta name="description" content="Free concrete block calculator: how many CMU blocks, mortar bags, grout and rebar your wall needs. Standard 8x8x16 in blocks, with waste and cost.">
+<title>Concrete Block Calculator, How Many CMU Blocks Do I Need? | BrickWise</title>
+<meta name="description" content="Free concrete block calculator. How many CMU blocks, mortar bags, grout and rebar your wall needs. Standard 8x8x16 in blocks, with waste and cost.">
 <link rel="canonical" href="https://www.brickwisecalc.com/concrete-block-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -140,12 +140,12 @@
 <section class="hero">
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Block Calculator</p>
-    <h1>Concrete Block Calculator — How Many Blocks Do I Need?</h1>
+    <h1>Concrete Block Calculator, How Many Blocks Do I Need?</h1>
     <p class="lede">Enter your wall size and block type, and get the number of concrete
     blocks to order, the mortar to lay them, the grout and rebar if the wall is
     reinforced, and an estimated block cost.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ 1.125 blocks per sq ft</li>
       <li>✓ Mortar, grout &amp; rebar included</li>
     </ul>
@@ -177,7 +177,7 @@
         </div>
       </div>
       <p class="hint">Measure the face of the wall. Subtract doors and windows from
-      the area first if your wall has openings — or run them through the
+      the area first if your wall has openings, or run them through the
       calculator separately and subtract the blocks.</p>
     </fieldset>
 
@@ -186,28 +186,28 @@
       <div class="field">
         <label for="blockSize">Block size</label>
         <select id="blockSize">
-          <option value="standard" selected>Standard CMU — 8 × 8 × 16 in (203 × 203 × 406 mm)</option>
-          <option value="half">Half block — 8 × 8 × 8 in (for corners and ends)</option>
-          <option value="lintel">Lintel / bond beam block — 8 × 8 × 16 in (U-shaped, for bond beams)</option>
+          <option value="standard" selected>Standard CMU, 8 × 8 × 16 in (203 × 203 × 406 mm)</option>
+          <option value="half">Half block, 8 × 8 × 8 in (for corners and ends)</option>
+          <option value="lintel">Lintel / bond beam block, 8 × 8 × 16 in (U shaped, for bond beams)</option>
         </select>
       </div>
       <div class="field">
         <label for="joint">Mortar joint</label>
         <select id="joint">
           <option value="0.25">1/4 in (6.4 mm)</option>
-          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.375" selected>3/8 in (9.5 mm), standard</option>
           <option value="0.5">1/2 in (12.7 mm)</option>
         </select>
       </div>
       <div class="field">
         <label for="wallType">Wall type</label>
         <select id="wallType">
-          <option value="hollow" selected>Single skin, hollow — no grout, no rebar</option>
+          <option value="hollow" selected>Single skin, hollow, no grout, no rebar</option>
           <option value="partial">Grouted cores with rebar every 48 in</option>
           <option value="full">Fully grouted + rebar every 48 in</option>
         </select>
         <span class="hint">Most garden and partition walls are left hollow. Grout only
-        where the design calls for it — reinforced walls, walls below grade,
+        where the design calls for it, reinforced walls, walls below grade,
         and the cells that carry vertical rebar.</span>
       </div>
     </fieldset>
@@ -218,7 +218,7 @@
         <div class="field">
           <label for="waste">Waste allowance (%)</label>
           <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
-          <span class="hint">5% covers normal cuts and breakage; use 7–10% for walls
+          <span class="hint">5% covers normal cuts and breakage. Use 7–10% for walls
           with many openings, corners or intersections.</span>
         </div>
         <div class="field">
@@ -240,18 +240,18 @@
       <div class="result-line"><span>Courses high</span><span class="value" id="outCourses">12</span></div>
       <div class="result-line"><span>Blocks per course</span><span class="value" id="outPerCourse">15</span></div>
       <div class="result-line"><span>Mortar volume (incl. 15% waste)</span><span class="value" id="outMortarVol">0.23 m³ (8.1 cu ft)</span></div>
-      <div class="result-line"><span>Pre-mixed mortar, 25 kg bags*</span><span class="value" id="outBags25">20 bags</span></div>
-      <div class="result-line"><span>Pre-mixed mortar, 80 lb bags</span><span class="value" id="outBags80">15 bags</span></div>
+      <div class="result-line"><span>Premixed mortar, 25 kg bags*</span><span class="value" id="outBags25">20 bags</span></div>
+      <div class="result-line"><span>Premixed mortar, 80 lb bags</span><span class="value" id="outBags80">15 bags</span></div>
       <div class="result-line"><span>Or site mix: masonry cement</span><span class="value" id="outCement">6 bags</span></div>
       <div class="result-line"><span>Or site mix: sand</span><span class="value" id="outSand">0.86 cu yd</span></div>
-      <div class="result-line"><span>Grout for filled cores</span><span class="value" id="outGrout">None — wall left hollow</span></div>
-      <div class="result-line"><span>Vertical rebar</span><span class="value" id="outRebar">None — wall left hollow</span></div>
+      <div class="result-line"><span>Grout for filled cores</span><span class="value" id="outGrout">None, wall left hollow</span></div>
+      <div class="result-line"><span>Vertical rebar</span><span class="value" id="outRebar">None, wall left hollow</span></div>
       <div class="result-line"><span>Joint reinforcement (ladder wire)</span><span class="value" id="outWire">6 runs × 20 ft</span></div>
       <div class="result-line"><span>Estimated block cost</span><span class="value" id="outCost">$378.00</span></div>
-      <p class="notice">Block cost only — mortar, grout, rebar and delivery are
-      extra. *One 25&nbsp;kg bag of pre-mixed mortar is assumed to yield about
-      0.012&nbsp;m³ — check the bag you are buying, because the maker's yield
-      is the one that governs. All figures are estimates; confirm quantities
+      <p class="notice">Block cost only, mortar, grout, rebar and delivery are
+      extra. *One 25&nbsp;kg bag of premixed mortar is assumed to yield about
+      0.012&nbsp;m³, check the bag you are buying, because the maker's yield
+      is the one that governs. All figures are estimates. Confirm quantities
       with your supplier.</p>
     </div>
   </section>
@@ -260,21 +260,19 @@
     <h2>Your wall</h2>
     <svg id="wallSvg" viewBox="0 0 560 360" role="img" aria-label="Diagram of the block wall with courses">
       <rect x="80" y="25" width="400" height="320" fill="#c9c2b8" stroke="#6b655c" stroke-width="2"></rect>
-      <text x="280" y="350" text-anchor="middle" font-size="14">20 ft long × 8 ft high — 12 courses</text>
+      <text x="280" y="350" text-anchor="middle" font-size="14">20 ft long × 8 ft high, 12 courses</text>
     </svg>
-    <p id="diagramCaption">A 20 ft × 8 ft wall in standard 8 × 8 × 16 in blocks:
-    12 courses high, 15 blocks per course.</p>
+    <p id="diagramCaption">A 20 ft × 8 ft wall in standard 8 × 8 × 16 in blocks. 12 courses high, 15 blocks per course.</p>
   </section>
 
   <p>A concrete block wall is the fast way to build. A single 8&times;8&times;16
   inch block covers 8/9 of a square foot, so a wall goes up roughly six times
-  faster than the same wall in brick — and the count is simpler too, because
+  faster than the same wall in brick, and the count is simpler too, because
   every width of block, from 4 inch to 12 inch, shares the same 8&times;16
-  inch nominal face. The number that matters is 1.125 blocks per square foot:
-  multiply your wall area by it, add waste, and you have the order.</p>
+  inch nominal face. The number that matters is 1.125 blocks per square foot. Multiply your wall area by it, add waste, and you have the order.</p>
   <p>What complicates the order is everything that goes with the blocks. This
-  calculator works out the mortar two ways — as bags of pre-mixed mortar, and
-  as separate masonry cement and sand for site mixing — and, for reinforced
+  calculator works out the mortar two ways, as bags of premixed mortar, and
+  as separate masonry cement and sand for site mixing, and, for reinforced
   walls, the grout for the filled cores and the vertical rebar that goes in
   them, plus the ladder wire that ties the courses together. It works in feet
   or metres, and the diagram shows your wall drawn with its block courses, so
@@ -283,19 +281,19 @@
 
   <h2>How the calculation works</h2>
   <div class="formula">
-    <p><strong>Blocks per sq ft</strong> = 144 ÷ ((block length + joint) × (block height + joint)) — all in inches. For a standard block with a 3/8 in joint that is 144 ÷ (16 × 8) = 1.125.</p>
+    <p><strong>Blocks per sq ft</strong> = 144 ÷ ((block length + joint) × (block height + joint)), all in inches. For a standard block with a 3/8 in joint that is 144 ÷ (16 × 8) = 1.125.</p>
     <p><strong>Wall area</strong> = wall length × wall height.</p>
     <p><strong>Blocks needed</strong> = wall area × blocks per sq ft, rounded up.</p>
     <p><strong>Blocks to order</strong> = blocks needed × (1 + waste %).</p>
     <p><strong>Mortar volume</strong> = cell volume minus block volume, through
     the full depth of the wall, plus 15% for mortar waste. One 25&nbsp;kg bag
-    of pre-mixed mortar is assumed to yield about 0.012&nbsp;m³ (an assumption,
-    not a verified figure — check the bag). As a cross-check, about 12 to 13
-    blocks go per 80&nbsp;lb bag of pre-mixed mortar. Site mix uses about
+    of premixed mortar is assumed to yield about 0.012&nbsp;m³ (an assumption,
+    not a verified figure, check the bag). As a cross check, about 12 to 13
+    blocks go per 80&nbsp;lb bag of premixed mortar. Site mix uses about
     3 bags of masonry cement per 100 blocks and 1 cubic yard of sand per
     7 bags of cement.</p>
     <p><strong>Grout</strong> = wall area × 1.12 cu yd per 100 sq ft for a solid
-    fill of 8-inch block; grouted cores only (rebar every 48 in) use one-sixth
+    fill of 8-inch block. Grouted cores only (rebar every 48 in) use one sixth
     of that. <strong>Rebar</strong> = one vertical bar every 4 ft of wall
     length, each bar as long as the wall is high. <strong>Ladder wire</strong>
     = one run every second course.</p>
@@ -303,19 +301,18 @@
     160 sq ft. A standard 8 × 8 × 16 in block takes 1.125 blocks per sq ft.
     160 × 1.125 = 180 blocks, and 180 × 1.05 = 189 blocks to order.</p>
   </div>
-  <p>The 1.125 figure comes from the nominal face: a standard block is sold as
+  <p>The 1.125 figure comes from the nominal face. A standard block is sold as
   8&times;8&times;16 inches, but the actual block is 7&#8538;&times;7&#8538;&times;15&#8538;
   inches and the &#8540;-inch mortar joint makes up the difference, so one
   block plus its joint covers 16&times;8 = 128 square inches, or 8/9 of a
   square foot. The industry's estimating guide, NCMA TEK 04-02A, lists 119
-  blocks per 100 square feet — and that figure already includes about 5 percent
+  blocks per 100 square feet, and that figure already includes about 5 percent
   for waste (112.5 &times; 1.05 = 118.1, rounded up), so using 1.125 and adding
   5% yourself lands on the same number the trade uses.</p>
 
   <h2>Blocks per square foot by block size</h2>
   <p>Counts below assume a 3/8-inch joint. Every width of block shares the same
-  nominal face, so the count per square foot does not change with the width —
-  only the grout volume does.</p>
+  nominal face, so the count per square foot does not change with the width, only the grout volume does.</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -331,8 +328,8 @@
 
   <h2>Grout for a solid fill, by block width</h2>
   <p>Only the cores that are filled take grout. A wall filled solid needs the
-  following per 100 square feet of wall; grouted cores only (one cell in six)
-  need one-sixth of these figures.</p>
+  following per 100 square feet of wall. Grouted cores only (one cell in six)
+  need one sixth of these figures.</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -353,8 +350,8 @@
       <summary>How many concrete blocks per square foot?</summary>
       <p>1.125 standard 8 × 8 × 16 inch blocks per square foot of wall, or
       112.5 blocks per 100 square feet, before waste. The nominal face is
-      16 × 8 inches with a 3/8-inch mortar joint — 128 square inches, or 8/9
-      of a square foot — so one square foot needs 9 ÷ 8 of a block. Half
+      16 × 8 inches with a 3/8-inch mortar joint, 128 square inches, or 8/9
+      of a square foot, so one square foot needs 9 ÷ 8 of a block. Half
       blocks take 2.25 per square foot.</p>
     </details>
     <details>
@@ -362,13 +359,13 @@
       <p>For counting, yes. Cinder block, concrete block and CMU (concrete
       masonry unit) are the same nominal 8 × 8 × 16 inch unit, so they all
       take 1.125 blocks per square foot. The names describe what the block is
-      made of — cinder blocks historically used cinders as aggregate — not a
+      made of, cinder blocks historically used cinders as aggregate, not a
       different size.</p>
     </details>
     <details>
       <summary>How much mortar do I need for concrete blocks?</summary>
-      <p>About 12 to 13 standard blocks per 80 lb bag of pre-mixed mortar, or
-      about 9 blocks per 60 lb bag, at a 3/8-inch joint with face-shell
+      <p>About 12 to 13 standard blocks per 80 lb bag of premixed mortar, or
+      about 9 blocks per 60 lb bag, at a 3/8-inch joint with face shell
       bedding. For a wall of 100 blocks, buy about 8 bags of 80 lb mix. If
       you mix on site, allow about 3 bags of masonry cement per 100 blocks
       and 1 cubic yard of sand per 7 bags of cement. Check the bag you are
@@ -377,7 +374,7 @@
     </details>
     <details>
       <summary>Do I need to fill concrete block cores with grout?</summary>
-      <p>Only where the design calls for it — reinforced walls, walls below
+      <p>Only where the design calls for it, reinforced walls, walls below
       grade, and the cells that carry vertical rebar. An 8-inch block wall
       filled solid needs about 1.12 cubic yards of grout per 100 square feet
       of wall. Most garden and partition walls are left hollow, and filling
@@ -386,9 +383,9 @@
     </details>
     <details>
       <summary>How many blocks for a 20x8 ft wall?</summary>
-      <p>A 20 ft by 8 ft wall is 160 square feet: 180 standard blocks before
+      <p>A 20 ft by 8 ft wall is 160 square feet. 180 standard blocks before
       waste, or 189 with a 5% waste allowance. Mortar is about 15 bags of
-      80 lb pre-mixed mortar (about 20 bags of 25 kg, at the assumed yield of
+      80 lb premixed mortar (about 20 bags of 25 kg, at the assumed yield of
       0.012 m³ per bag). The wall is 12 courses high with 15 blocks per
       course, and with rebar every 4 ft it takes 5 vertical bars.</p>
     </details>
@@ -396,10 +393,10 @@
       <summary>How much does a concrete block wall cost?</summary>
       <p>A standard hollow 8 × 8 × 16 inch block costs roughly $1.25 to $3.60
       each, depending on region, block type and whether it is a standard,
-      lightweight or split-face unit. At the calculator's default of $2.00 per
+      lightweight or split face unit. At the calculator's default of $2.00 per
       block, a 20 × 8 ft wall needing 189 blocks costs about $378 for the
       blocks alone. Mortar adds about $8 to $13 per 80 lb bag. Get a local
-      quote before budgeting — block prices move with haul distance more than
+      quote before budgeting, block prices move with haul distance more than
       most materials.</p>
     </details>
   </section>
@@ -407,16 +404,16 @@
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a> — the counts behind this calculator, with mortar, grout and rebar.</li>
-      <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar, cement and sand for any brick or block count.</li>
-      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — convert grout and sand volumes into the unit suppliers sell in.</li>
-      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> — site-mix ratios for block and brick work.</li>
-      <li><a href="/brick-calculator/">Brick Calculator</a> — for brick walls rather than block.</li>
-      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> — the brick counts, size by size.</li>
+      <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a> . The counts behind this calculator, with mortar, grout and rebar.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> . Mortar, cement and sand for any brick or block count.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> . Convert grout and sand volumes into the unit suppliers sell in.</li>
+      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> . Site mix ratios for block and brick work.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> . For brick walls rather than block.</li>
+      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> . The brick counts, size by size.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Block sizes, joint widths, bag
-  yields and prices vary by maker and region — always confirm quantities with
+  yields and prices vary by maker and region, always confirm quantities with
   your supplier before ordering.</p>
 </main>
 
@@ -508,7 +505,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

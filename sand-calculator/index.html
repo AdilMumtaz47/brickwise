@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sand Calculator — Tons, Cubic Yards &amp; Bags | BrickWise</title>
-<meta name="description" content="Free sand calculator: how much sand your patio, paver base or mortar job needs, in cubic feet, cubic yards, tons and 50 lb bags, with cost.">
+<title>Sand Calculator, Tons, Cubic Yards &amp; Bags | BrickWise</title>
+<meta name="description" content="Free sand calculator. How much sand your patio, paver base or mortar job needs, in cubic feet, cubic yards, tons and 50 lb bags, with cost.">
 <link rel="canonical" href="https://www.brickwisecalc.com/sand-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -140,12 +140,12 @@
 <section class="hero">
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Sand Calculator</p>
-    <h1>Sand Calculator — Tons, Cubic Yards &amp; Bags</h1>
+    <h1>Sand Calculator, Tons, Cubic Yards &amp; Bags</h1>
     <p class="lede">Enter your area and depth, and get the sand you need in
-    cubic feet, cubic yards and tons — plus how many 50 lb bags that is, and
+    cubic feet, cubic yards and tons, plus how many 50 lb bags that is, and
     the cost either way.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ Bulk tons or bags</li>
       <li>✓ Density you can adjust</li>
     </ul>
@@ -179,7 +179,7 @@
       <div class="field">
         <label for="depth">Depth (in)</label>
         <input type="number" id="depth" value="1" min="0.25" max="12" step="0.25" inputmode="decimal">
-        <span class="hint">1 in for paver bedding sand; 2–4 in for a sand
+        <span class="hint">1 in for paver bedding sand. 2–4 in for a sand
         base under a shed or play area.</span>
       </div>
     </fieldset>
@@ -191,13 +191,13 @@
           <label for="density">Density (lb per cu ft)</label>
           <input type="number" id="density" value="100" min="80" max="130" step="1" inputmode="decimal">
           <span class="hint">Dry sand is about 100 lb/cu ft. Wet sand can
-          reach 110–120 lb/cu ft — the weight changes with moisture, the
+          reach 110–120 lb/cu ft, the weight changes with moisture, the
           volume does not.</span>
         </div>
         <div class="field">
           <label for="pricePerTon">Bulk price per ton ($)</label>
           <input type="number" id="pricePerTon" value="40" min="0" step="1" inputmode="decimal">
-          <span class="hint">Loose sand delivered by the ton — the cheapest
+          <span class="hint">Loose sand delivered by the ton, the cheapest
           way to buy it.</span>
         </div>
       </div>
@@ -205,7 +205,7 @@
         <label for="pricePerBag">Price per 50 lb bag ($)</label>
         <input type="number" id="pricePerBag" value="5" min="0" step="0.5" inputmode="decimal">
         <span class="hint">Bagged sand from the store. Bags cost several times
-        more per ton than bulk — worth it only for small jobs.</span>
+        more per ton than bulk, worth it only for small jobs.</span>
       </div>
     </fieldset>
 
@@ -217,47 +217,46 @@
       <div class="result-line"><span>Volume</span><span class="value" id="outVolume">12.0 cu ft (0.44 cu yd, 0.34 m³)</span></div>
       <div class="result-line"><span>Weight</span><span class="value" id="outWeight">1,200 lb</span></div>
       <div class="result-line"><span>50 lb bags</span><span class="value" id="outBags">24 bags</span></div>
-      <div class="result-line"><span>Cost — bulk, per ton</span><span class="value" id="outCostBulk">$24.00</span></div>
-      <div class="result-line"><span>Cost — 50 lb bags</span><span class="value" id="outCostBags">$120.00</span></div>
+      <div class="result-line"><span>Cost, bulk, per ton</span><span class="value" id="outCostBulk">$24.00</span></div>
+      <div class="result-line"><span>Cost, 50 lb bags</span><span class="value" id="outCostBags">$120.00</span></div>
       <p class="notice">Bagged sand costs several times more per ton than
-      bulk — for anything over a few bags, order loose sand by the ton. All
-      figures are estimates; confirm quantities with your supplier.</p>
+      bulk, for anything over a few bags, order loose sand by the ton. All
+      figures are estimates. Confirm quantities with your supplier.</p>
     </div>
   </section>
 
   <p>Sand is the one material where the unit you buy in changes the price
-  several times over. The volume is the same either way — area times depth —
-  but a ton of loose sand at $40 is the same sand as 40 bags of 50 lb at $5
+  several times over. The volume is the same either way, area times depth, but a ton of loose sand at $40 is the same sand as 40 bags of 50 lb at $5
   each, which is $200. For a patio that is the difference between $24 and
-  $120 for the same 1,200 lb. So this calculator shows both prices: bulk by
+  $120 for the same 1,200 lb. So this calculator shows both prices. Bulk by
   the ton, and bagged, so you can see what the convenience costs.</p>
   <p>The density is the number to watch. Dry sand is about 100 lb per cubic
   foot, but sand that has been rained on can reach 110 to 120 lb per cubic
   foot, because the water fills the gaps between the grains. The volume does
-  not change — a cubic yard is still 27 cubic feet — but the weight does. That
+  not change, a cubic yard is still 27 cubic feet, but the weight does. That
   is why sand is best ordered by volume, in cubic yards, rather than by
-  weight, and why the density here is editable: if your sand is wet, raise it
+  weight, and why the density here is editable. If your sand is wet, raise it
   and the weight and bag count follow.</p>
 
   <h2>How the calculation works</h2>
   <div class="formula">
     <p><strong>Area</strong> = length × width.</p>
-    <p><strong>Volume</strong> = area × depth ÷ 12 (inches to feet), in cubic feet; divide by 27 for cubic yards, multiply by 0.0283168 for cubic metres.</p>
-    <p><strong>Weight</strong> = volume in cubic feet × density (100 lb/cu ft dry sand); divide by 2,000 for short tons.</p>
+    <p><strong>Volume</strong> = area × depth ÷ 12 (inches to feet), in cubic feet. Divide by 27 for cubic yards, multiply by 0.0283168 for cubic metres.</p>
+    <p><strong>Weight</strong> = volume in cubic feet × density (100 lb/cu ft dry sand). Divide by 2,000 for short tons.</p>
     <p><strong>50 lb bags</strong> = weight in lb ÷ 50, rounded up.</p>
-    <p><strong>Cost — bulk</strong> = tons × price per ton. <strong>Cost — bags</strong> = bags × price per 50 lb bag.</p>
+    <p><strong>Cost, bulk</strong> = tons × price per ton. <strong>Cost, bags</strong> = bags × price per 50 lb bag.</p>
     <p id="workedExample"><strong>Worked example:</strong> a 12 × 12 ft
     patio is 144 sq ft. At 1 in deep, 144 × 1 ÷ 12 = 12 cu ft = 0.44 cu yd.
     12 × 100 = 1,200 lb = 0.60 tons, or 1,200 ÷ 50 = 24 bags of 50 lb.</p>
   </div>
   <p>Depth is where most sand orders go wrong, and it goes wrong in both
   directions. Under pavers, the bedding sand is a levelling layer of exactly
-  1 inch, screeded flat — deeper sand is not compacted by foot traffic and
+  1 inch, screeded flat, deeper sand is not compacted by foot traffic and
   the pavers sink into it. Under a shed or a play area, 2 to 4 inches is the
   usual depth, and the sand needs edging to hold it in. Either way, measure
-  the depth you actually want and let the calculator do the volume: guessing
+  the depth you actually want and let the calculator do the volume. Guessing
   the tonnage from the area alone is how a patio ends up with a mountain of
-  sand or a half-finished bed.</p>
+  sand or a half finished bed.</p>
 
   <h2>Sand needed per 100 sq ft</h2>
   <p>At 100 lb per cubic foot (dry sand), before waste. Bags are 50 lb,
@@ -282,29 +281,28 @@
       <summary>How much sand do I need for a 12x12 patio?</summary>
       <p>A 12 by 12 foot patio with 1 inch of bedding sand needs 12 cubic
       feet, or 0.44 cubic yards. At 100 lb per cubic foot that is 1,200 lb, or
-      0.60 tons — 24 bags of 50 lb. Bulk sand at $40 per ton costs about $24;
-      the same sand in bags costs far more.</p>
+      0.60 tons, 24 bags of 50 lb. Bulk sand at $40 per ton costs about $24. The same sand in bags costs far more.</p>
     </details>
     <details>
       <summary>How many bags of sand are in a cubic yard?</summary>
       <p>One cubic yard is 27 cubic feet. At 100 lb per cubic foot, a cubic
       yard of dry sand weighs about 2,700 lb, which is 54 bags of 50 lb. A
       cubic yard is also 1.35 short tons, so a bulk order of a yard costs
-      about $54 at $40 per ton — against roughly $270 for the same sand in 54
+      about $54 at $40 per ton, against roughly $270 for the same sand in 54
       bags at $5 a bag.</p>
     </details>
     <details>
       <summary>How much area does a ton of sand cover?</summary>
       <p>A ton is 2,000 lb. At 100 lb per cubic foot, a ton of dry sand is 20
-      cubic feet. At 1 inch deep that covers 240 square feet; at 2 inches it
+      cubic feet. At 1 inch deep that covers 240 square feet. At 2 inches it
       covers 120 square feet, and at 4 inches it covers 60 square feet. Wet
       sand is heavier, so a ton of wet sand covers a little less.</p>
     </details>
     <details>
       <summary>What sand should I use under pavers?</summary>
       <p>Use coarse concrete sand, also called sharp sand, for the 1 inch
-      bedding layer under pavers — its angular grains lock together and screed
-      level. Do not use soft play sand or fine plastering sand for bedding; it
+      bedding layer under pavers, its angular grains lock together and screed
+      level. Do not use soft play sand or fine plastering sand for bedding. It
       shifts under load. For the joints, use polymeric sand, which sets hard
       when misted, or fine jointing sand. The guide on which sand to use for
       mortar and paving covers each type in detail.</p>
@@ -314,29 +312,29 @@
       <p>Yes. Dry sand is about 100 lb per cubic foot, but sand that has been
       rained on can reach 110 to 120 lb per cubic foot, because the water
       fills the gaps between the grains. That is why sand is best ordered by
-      volume — cubic yards — rather than by weight, and why this calculator
+      volume, cubic yards, rather than by weight, and why this calculator
       lets you change the density if your sand is wet.</p>
     </details>
     <details>
       <summary>How deep should bedding sand be under pavers?</summary>
       <p>1 inch of bedding sand, screeded level, on top of the compacted
-      gravel base. Do not go deeper: a thick sand layer is not compacted by
+      gravel base. Do not go deeper. A thick sand layer is not compacted by
       foot traffic and the pavers sink into it. The sand is a levelling layer,
-      not a base — the gravel underneath does the load-bearing.</p>
+      not a base, the gravel underneath does the load bearing.</p>
     </details>
   </section>
 
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/paver-calculator/">Paver Calculator</a> — the full patio order: pavers, gravel base, bedding sand and joint sand.</li>
-      <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a> — bedding sand depths and coverage in detail.</li>
-      <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a> — sharp sand, soft sand, plastering sand and polymeric sand, type by type.</li>
-      <li><a href="/mortar-calculator/">Mortar Calculator</a> — sand and cement for the mortar that goes with the brickwork.</li>
+      <li><a href="/paver-calculator/">Paver Calculator</a> . The full patio order. Pavers, gravel base, bedding sand and joint sand.</li>
+      <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a> . Bedding sand depths and coverage in detail.</li>
+      <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a> . Sharp sand, soft sand, plastering sand and polymeric sand, type by type.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> . Sand and cement for the mortar that goes with the brickwork.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Sand density varies with
-  moisture and type — always confirm quantities with your supplier before
+  moisture and type, always confirm quantities with your supplier before
   ordering.</p>
 </main>
 
@@ -428,7 +426,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stone Veneer Calculator — Flats, Corners &amp; Boxes | BrickWise</title>
-<meta name="description" content="Free stone veneer calculator: how many boxes of flats and corner pieces your wall needs, with waste included. Flats cover about 10 sq ft per box, corners about 8 lin ft per box.">
+<title>Stone Veneer Calculator, Flats, Corners &amp; Boxes | BrickWise</title>
+<meta name="description" content="Free stone veneer calculator. How many boxes of flats and corner pieces your wall needs, with waste included. Flats cover about 10 sq ft per box, corners about 8 lin ft per box.">
 <link rel="canonical" href="https://www.brickwisecalc.com/stone-veneer-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -140,12 +140,12 @@
 <section class="hero">
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Stone Veneer Calculator</p>
-    <h1>Stone Veneer Calculator — Flats, Corners &amp; Boxes</h1>
+    <h1>Stone Veneer Calculator, Flats, Corners &amp; Boxes</h1>
     <p class="lede">Enter your wall area and corner length, and get the boxes of
-    flats and corner pieces to order — with waste included, so you do not run
+    flats and corner pieces to order, with waste included, so you do not run
     short halfway up the wall.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ Flats and corners counted separately</li>
       <li>✓ Waste allowance included</li>
     </ul>
@@ -170,7 +170,7 @@
         <div class="field">
           <label for="flatsArea">Flats area (<span class="unit-label">sq ft</span>)</label>
           <input type="number" id="flatsArea" value="100" min="0.1" step="0.1" inputmode="decimal">
-          <span class="hint">The flat wall face to cover, in square feet — length ×
+          <span class="hint">The flat wall face to cover, in square feet, length ×
           height, minus windows and doors.</span>
         </div>
         <div class="field">
@@ -188,20 +188,20 @@
         <div class="field">
           <label for="flatsPerBox">Flats coverage per box (sq ft)</label>
           <input type="number" id="flatsPerBox" value="10" min="1" step="0.5" inputmode="decimal">
-          <span class="hint">About 10 sq ft per box is typical — check your box
+          <span class="hint">About 10 sq ft per box is typical, check your box
           label, as it varies by maker and stone style.</span>
         </div>
         <div class="field">
           <label for="cornersPerBox">Corners coverage per box (lin ft)</label>
           <input type="number" id="cornersPerBox" value="8" min="1" step="0.5" inputmode="decimal">
-          <span class="hint">About 8 lin ft per box is typical — check your box
+          <span class="hint">About 8 lin ft per box is typical, check your box
           label.</span>
         </div>
       </div>
       <div class="field">
         <label for="waste">Waste allowance (%)</label>
         <input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="decimal">
-        <span class="hint">10% for a straightforward wall; 15% for irregular
+        <span class="hint">10% for a straightforward wall. 15% for irregular
         stone or many cuts around openings and corners.</span>
       </div>
     </fieldset>
@@ -216,26 +216,26 @@
       <div class="result-line"><span>Corner boxes</span><span class="value" id="outCornerBoxes">3 boxes</span></div>
       <div class="result-line"><span>Flats coverage per box</span><span class="value" id="outFlatsCov">10 sq ft</span></div>
       <div class="result-line"><span>Corners coverage per box</span><span class="value" id="outCornerCov">8 lin ft</span></div>
-      <p class="notice">Coverage per box varies by maker and stone style — the
+      <p class="notice">Coverage per box varies by maker and stone style, the
       figures above are typical, not universal. Check the label on the box you
       are buying and adjust the coverage fields if it differs. All figures are
-      estimates; confirm quantities with your supplier.</p>
+      estimates. Confirm quantities with your supplier.</p>
     </div>
   </section>
 
-  <p>Stone veneer is ordered as two different products: flats for the wall
+  <p>Stone veneer is ordered as two different products. Flats for the wall
   face, and corners for the outside corners. They are sold in separate boxes
-  with different coverage — about 10 square feet per box for flats, about 8
-  linear feet per box for corners — so the count has to be worked out for each
+  with different coverage, about 10 square feet per box for flats, about 8
+  linear feet per box for corners, so the count has to be worked out for each
   one on its own. This calculator does that, and adds the waste allowance to
-  both: stone veneer is cut to fit around openings and corners, and the
+  both. Stone veneer is cut to fit around openings and corners, and the
   offcuts from irregular stone shapes are usually not reusable.</p>
   <p>Do not borrow the figures from brick veneer. A box of brick veneer flats
   covers a different area, and the two products are not interchangeable in the
-  count. And do not skip the corners: a wall finished with cut flats wrapped
+  count. And do not skip the corners. A wall finished with cut flats wrapped
   around an outside corner looks like a cut edge, while a corner piece gives
-  the full stone return. Measure every outside corner — house corners, chimney
-  breasts, columns, fireplace surrounds — and add their heights together for
+  the full stone return. Measure every outside corner, house corners, chimney
+  breasts, columns, fireplace surrounds, and add their heights together for
   the corner length.</p>
 
   <h2>How the calculation works</h2>
@@ -245,18 +245,17 @@
     <p><strong>Flats boxes</strong> = flats area with waste ÷ flats coverage per box, rounded up.</p>
     <p><strong>Corner boxes</strong> = corner length with waste ÷ corners coverage per box, rounded up.</p>
     <p><strong>Total boxes</strong> = flats boxes + corner boxes.</p>
-    <p>Coverage used here: flats 10 sq ft per box, corners 8 lin ft per box —
-    typical figures that vary by maker, so check your box label.</p>
+    <p>Coverage used here. Flats 10 sq ft per box, corners 8 lin ft per box, typical figures that vary by maker, so check your box label.</p>
     <p id="workedExample"><strong>Worked example:</strong> 100 sq ft of flats
     and 20 lin ft of corners, at 10% waste, is 110 sq ft of flats and 22 lin
     ft of corners. 110 ÷ 10 = 11 boxes of flats, and 22 ÷ 8 = 2.75, rounded
-    up to 3 boxes of corners — 14 boxes in total.</p>
+    up to 3 boxes of corners, 14 boxes in total.</p>
   </div>
   <p>The waste allowance matters more with stone than with brick, because the
-  pieces are irregular: a cut stone rarely fits the next gap the way a cut
+  pieces are irregular. A cut stone rarely fits the next gap the way a cut
   brick does. On a plain rectangular wall 10% is enough. Where the stone is
   very irregular, or the wall has many windows, doors and corners, allow 15%.
-  Buying one spare box of flats is cheap insurance either way — a shortfall
+  Buying one spare box of flats is cheap insurance either way, a shortfall
   discovered halfway up a wall means a second delivery and a possible batch
   colour difference.</p>
 
@@ -285,31 +284,31 @@
       <summary>How many square feet does a box of stone veneer cover?</summary>
       <p>A box of manufactured stone veneer flats typically covers about 10
       square feet, and a box of corner pieces covers about 8 linear feet.
-      Coverage varies by maker and by stone style — some boxes cover 8 square
-      feet, others 12 — so always check the label on the box you are buying
+      Coverage varies by maker and by stone style, some boxes cover 8 square
+      feet, others 12, so always check the label on the box you are buying
       and use that figure if it differs.</p>
     </details>
     <details>
       <summary>How much waste should I allow for stone veneer?</summary>
       <p>Allow 10% waste for a straightforward stone veneer wall. Irregular
       stone shapes, lots of cuts around windows and doors, and walls with many
-      corners take more — 15% is a safer allowance there. The calculator
+      corners take more, 15% is a safer allowance there. The calculator
       defaults to 10% and you can adjust it.</p>
     </details>
     <details>
       <summary>Do I need corner pieces for stone veneer?</summary>
       <p>You need corner pieces for every outside corner the veneer wraps
-      around — the corner of a house, a chimney breast, a column, or a
+      around, the corner of a house, a chimney breast, a column, or a
       fireplace surround. Measure the height of each outside corner in linear
-      feet and add them together; that is your corner length. Inside corners
+      feet and add them together. That is your corner length. Inside corners
       are usually finished with cut flats, not corner pieces.</p>
     </details>
     <details>
       <summary>What is the difference between stone veneer and brick veneer?</summary>
-      <p>Stone veneer is made to look like natural stone — irregular shapes,
-      varied sizes, and a rough texture — while brick veneer is made to look
+      <p>Stone veneer is made to look like natural stone, irregular shapes,
+      varied sizes, and a rough texture, while brick veneer is made to look
       like brick, in regular rectangular units. Stone veneer is sold as flats
-      for the wall face and corners for outside corners; brick veneer is sold
+      for the wall face and corners for outside corners. Brick veneer is sold
       the same way, but a box of brick veneer flats covers a different area, so
       do not use the stone figures for brick, or the brick figures for
       stone.</p>
@@ -318,16 +317,15 @@
       <summary>How much mortar do I need for stone veneer?</summary>
       <p>Mortar coverage for stone veneer varies a lot with the stone style,
       the joint width, and whether you are buttering the backs and filling
-      joints or dry-stacking tight. There is no single reliable figure across
-      makers, so work from the bag label: the veneer mortar you buy states its
+      joints or dry stacking tight. There is no single reliable figure across
+      makers, so work from the bag label. The veneer mortar you buy states its
       coverage per bag for the joint style you are using, and your supplier can
       confirm the count for your area.</p>
     </details>
     <details>
       <summary>How many boxes of stone veneer for a 100 sq ft wall?</summary>
       <p>A 100 square foot wall with 20 linear feet of corners, at 10% waste,
-      needs 110 square feet of flats — 11 boxes at 10 square feet per box —
-      and 22 linear feet of corners — 3 boxes at 8 linear feet per box — for a
+      needs 110 square feet of flats, 11 boxes at 10 square feet per box, and 22 linear feet of corners, 3 boxes at 8 linear feet per box, for a
       total of 14 boxes. That is the worked example in the calculator
       above.</p>
     </details>
@@ -336,16 +334,16 @@
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a> — how stone veneer is installed, from lath and scratch coat to grouting the joints.</li>
-      <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a> — the same count for brick veneer, which uses different box coverage.</li>
-      <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a> — brick veneer installation and how its counts differ from stone.</li>
-      <li><a href="/mortar-calculator/">Mortar Calculator</a> — work out the mortar for the wall behind the veneer.</li>
-      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> — the mixes used for veneer bedding and pointing.</li>
-      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> — for the block wall the veneer often goes over.</li>
+      <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a> . How stone veneer is installed, from lath and scratch coat to grouting the joints.</li>
+      <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a> . The same count for brick veneer, which uses different box coverage.</li>
+      <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a> . Brick veneer installation and how its counts differ from stone.</li>
+      <li><a href="/mortar-calculator/">Mortar Calculator</a> . Work out the mortar for the wall behind the veneer.</li>
+      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> . The mixes used for veneer bedding and pointing.</li>
+      <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a> . For the block wall the veneer often goes over.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Box coverage varies by maker
-  and stone style — always check the box label and confirm quantities with
+  and stone style, always check the box label and confirm quantities with
   your supplier before ordering.</p>
 </main>
 
@@ -437,7 +435,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

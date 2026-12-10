@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brick Courses Planner — Courses, Height &amp; Joint Solver | BrickWise</title>
-<meta name="description" content="Free brick courses planner: how many courses for a wall height, the height of a given number of courses, and the exact joint width that lands courses on your target height. US, UK and Australian brick sizes.">
+<title>Brick Courses Planner, Courses, Height &amp; Joint Solver | BrickWise</title>
+<meta name="description" content="Free brick courses planner. How many courses for a wall height, the height of a given number of courses, and the exact joint width that lands courses on your target height. US, UK and Australian brick sizes.">
 <link rel="canonical" href="https://www.brickwisecalc.com/courses-planner/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -133,13 +133,13 @@
   <div class="hero-inner">
     <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Courses Planner</p>
     <h1>Brick Courses Planner</h1>
-    <p class="lede">Plan your coursing before you lay a brick: how many courses a wall
+    <p class="lede">Plan your coursing before you lay a brick. How many courses a wall
     height needs, how tall a number of courses stands, and the exact joint
     width that makes your courses land exactly on your target height.</p>
     <ul class="trust">
-      <li>✓ Free — no sign-up</li>
+      <li>✓ Free, no sign up</li>
       <li>✓ US, UK &amp; Australian sizes</li>
-      <li>✓ Exact-joint solver included</li>
+      <li>✓ Exact joint solver included</li>
     </ul>
   </div>
 </section>
@@ -173,20 +173,20 @@
       <div class="field">
         <label for="brickSize">Brick size</label>
         <select id="brickSize">
-          <option value="modular" selected>US modular — 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
-          <option value="standard">US standard — 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
-          <option value="uk">UK standard — 215 × 102.5 × 65 mm</option>
-          <option value="au">Australian standard — 230 × 110 × 76 mm</option>
+          <option value="modular" selected>US modular, 194 × 92 × 57 mm (7⅝ × 3⅝ × 2¼ in)</option>
+          <option value="standard">US standard, 203 × 92 × 57 mm (8 × 3⅝ × 2¼ in)</option>
+          <option value="uk">UK standard, 215 × 102.5 × 65 mm</option>
+          <option value="au">Australian standard, 230 × 110 × 76 mm</option>
         </select>
       </div>
       <div class="field" id="jointField">
         <label for="joint">Mortar joint</label>
         <select id="joint">
           <option value="0.25">1/4 in (6.4 mm)</option>
-          <option value="0.375" selected>3/8 in (9.5 mm) — standard</option>
+          <option value="0.375" selected>3/8 in (9.5 mm), standard</option>
           <option value="0.5">1/2 in (12.7 mm)</option>
         </select>
-        <span class="hint">In exact-joint mode the joint is the answer, not an input — change the course count if the solved joint falls outside 6–13 mm.</span>
+        <span class="hint">In exact joint mode the joint is the answer, not an input, change the course count if the solved joint falls outside 6–13 mm.</span>
       </div>
     </fieldset>
 
@@ -200,7 +200,7 @@
         <div class="field" id="coursesField">
           <label for="coursesInput">Number of courses</label>
           <input type="number" id="coursesInput" value="37" min="1" max="500" step="1" inputmode="numeric">
-          <span class="hint">Used in height-for-courses and exact-joint modes.</span>
+          <span class="hint">Used in height for courses and exact joint modes.</span>
         </div>
       </div>
       <div class="field-row">
@@ -228,24 +228,24 @@
       <div class="result-line"><span>Bricks per course</span><span class="value" id="outPerCourse">15</span></div>
       <div class="result-line"><span>Total bricks (no waste)</span><span class="value" id="outBase">555</span></div>
       <div class="result-line"><span>Bricks to order (incl. waste)</span><span class="value" id="outWithWaste">611</span></div>
-      <p class="notice" id="outWarning">All figures are estimates; confirm quantities with your supplier.</p>
+      <p class="notice" id="outWarning">All figures are estimates. Confirm quantities with your supplier.</p>
     </div>
   </section>
 
   <p>Coursing is where a brick wall is won or lost. A wall that is planned in
-  whole courses meets its lintels, sills and wall plate cleanly; a wall that is
+  whole courses meets its lintels, sills and wall plate cleanly. A wall that is
   planned by height alone ends with a cut course, a fat joint or a brick
   trimmed to a sliver at the top. This planner works in three directions. If
   you know the height you need, it tells you how many courses that takes and
   how tall the wall will actually stand, because whole courses almost never
-  land exactly on a round height. If you know the course count — say, the
-  courses up to a window sill — it tells you the height. And if the height is
+  land exactly on a round height. If you know the course count, say, the
+  courses up to a window sill, it tells you the height. And if the height is
   fixed and cannot move, for example to meet an existing wall plate, the
-  exact-joint mode solves the joint width that makes your courses land exactly
+  exact joint mode solves the joint width that makes your courses land exactly
   on it.</p>
   <p>The planner uses the same four brick sizes as the
-  <a href="/brick-calculator/">brick calculator</a> — US modular, US standard,
-  UK standard and Australian standard — and the same course-height maths: a
+  <a href="/brick-calculator/">brick calculator</a> . US modular, US standard,
+  UK standard and Australian standard, and the same course height maths. A
   course is one brick plus one bed joint. It also works out the bricks per
   course for your wall length, so a course count turns straight into a brick
   count, with the usual 10% waste allowance.</p>
@@ -261,17 +261,17 @@
     <p><strong>Bricks to order</strong> = courses × bricks per course × (1 + waste %).</p>
     <p id="workedExample"><strong>Worked example:</strong> an 8 ft (2,438 mm) wall in US modular brick (57 mm high) with a 3/8 in (9.5 mm) joint has a course height of 66.5 mm. 2,438 ÷ 66.5 = 36.7, so 37 courses, building to 37 × 66.5 = 2,461 mm (8.08 ft). At 15 bricks per course, that is 555 bricks, or 611 with 10% waste.</p>
   </div>
-  <p>A joint should stay within a sensible range — roughly 6 mm to 13 mm
+  <p>A joint should stay within a sensible range, roughly 6 mm to 13 mm
   (about 1/4 in to 1/2 in). A joint thinner than about 6 mm leaves too little
   mortar to bed the brick properly, and a joint thicker than about 13 mm
-  shrinks as it cures and weakens the wall. If the exact-joint solver gives you
-  a joint outside that range, do not force it: add or remove a course and solve
-  again. The same applies to the other two modes — if the actual height overshoots
+  shrinks as it cures and weakens the wall. If the exact joint solver gives you
+  a joint outside that range, do not force it. Add or remove a course and solve
+  again. The same applies to the other two modes, if the actual height overshoots
   your target by more than you can accept, a slightly thinner or thicker joint
   within the range, or one course more or fewer, is the honest fix.</p>
 
   <h2>Course heights by brick size</h2>
-  <p>Course height with a standard joint — the figure that decides how many courses fit in your wall.</p>
+  <p>Course height with a standard joint, the figure that decides how many courses fit in your wall.</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -290,10 +290,10 @@
   <section class="faq">
     <details>
       <summary>How many brick courses are in an 8 ft wall?</summary>
-      <p>37 courses in US modular brick with a 3/8-inch joint — each course is
+      <p>37 courses in US modular brick with a 3/8-inch joint, each course is
       66.5 mm high, and 8 ft is 2,438 mm, so 2,438 ÷ 66.5 = 36.7, rounded up to
       37 courses, building to about 8 ft 1 in. In UK standard brick the same
-      wall is 33 courses; in Australian standard brick it is 29.</p>
+      wall is 33 courses. In Australian standard brick it is 29.</p>
     </details>
     <details>
       <summary>How tall is 10 courses of brick?</summary>
@@ -304,19 +304,19 @@
     </details>
     <details>
       <summary>What joint width makes my courses land exactly on my target height?</summary>
-      <p>Use the exact-joint mode: enter the target height and the number of
+      <p>Use the exact joint mode. Enter the target height and the number of
       courses, and the planner solves the joint as (target height − courses ×
       brick height) ÷ courses. For example, 37 courses of US modular brick
       (57 mm) to reach exactly 8 ft (2,438 mm) need a joint of
       (2,438 − 37 × 57) ÷ 37 = 8.9 mm. Keep the answer between about 6 mm and
-      13 mm — outside that range, change the course count instead.</p>
+      13 mm, outside that range, change the course count instead.</p>
     </details>
     <details>
       <summary>What is a brick course?</summary>
       <p>One horizontal layer of bricks plus the mortar bed joint under it. The
       course height is the brick height plus one joint, so for US modular brick
       with a 3/8-inch joint a course is 2⅝ inches (66.5 mm) high. Bricklayers
-      often work to a gauge — a marked rod showing each course height — so the
+      often work to a gauge, a marked rod showing each course height, so the
       wall stays level as it rises.</p>
     </details>
     <details>
@@ -324,7 +324,7 @@
       <p>About 15 US modular bricks per course for a 10 ft wall with a 3/8-inch
       joint, before cuts. Each brick plus its vertical joint takes 8 inches of
       wall length, so 120 inches ÷ 8 = 15 bricks. Corners, piers and openings
-      change the count, so treat it as a per-course guide rather than an order
+      change the count, so treat it as a per course guide rather than an order
       quantity on its own.</p>
     </details>
   </section>
@@ -332,16 +332,16 @@
   <section class="related">
     <h2>Related calculators and guides</h2>
     <ul>
-      <li><a href="/brick-calculator/">Brick Calculator</a> — bricks, mortar and cost for a single wall.</li>
-      <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a> — several walls and openings in one calculation.</li>
-      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> — the counts behind these calculators, size by size.</li>
-      <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a> — US, UK and Australian brick dimensions explained.</li>
-      <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a> — coursing, gauge rods and keeping a wall level.</li>
-      <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a> — how the bond changes the look and the waste.</li>
+      <li><a href="/brick-calculator/">Brick Calculator</a> . Bricks, mortar and cost for a single wall.</li>
+      <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a> . Several walls and openings in one calculation.</li>
+      <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a> . The counts behind these calculators, size by size.</li>
+      <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a> . US, UK and Australian brick dimensions explained.</li>
+      <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a> . Coursing, gauge rods and keeping a wall level.</li>
+      <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a> . How the bond changes the look and the waste.</li>
     </ul>
   </section>
   <p class="notice">All calculations are estimates. Brick sizes, joint widths and
-  quantities vary by maker and region — always confirm quantities with your
+  quantities vary by maker and region, always confirm quantities with your
   supplier before ordering.</p>
 </main>
 
@@ -433,7 +433,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 

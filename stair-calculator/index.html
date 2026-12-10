@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stair Calculator — Risers, Treads &amp; Stringer Length | BrickWise</title>
-<meta name="description" content="Free stair calculator: enter total rise and tread depth to get the number of risers, actual riser height, total run and stringer length, checked against US IRC limits. Includes a live stair diagram.">
+<title>Stair Calculator, Risers, Treads &amp; Stringer Length | BrickWise</title>
+<meta name="description" content="Free stair calculator. Enter total rise and tread depth to get the number of risers, actual riser height, total run and stringer length, checked against US IRC limits. Includes a live stair diagram.">
 <link rel="canonical" href="https://www.brickwisecalc.com/stair-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -83,10 +83,10 @@
 <main class="wrap narrow">
 <p class="breadcrumb"><a href="/">Home</a> › Stair Calculator</p>
 <h1>Stair Calculator</h1>
-<p class="lede">Risers, treads, total run and stringer length from one measurement — the total rise.</p>
+<p class="lede">Risers, treads, total run and stringer length from one measurement, the total rise.</p>
 
-<p>A staircase is a piece of arithmetic before it is a piece of carpentry. You know the total rise — the floor-to-floor height, measured from the finished floor below to the finished floor above — and from that one number the whole flight follows: how many risers you need, how high each one actually is, how many treads, how far the stair runs across the floor, and how long the stringer board must be. This stair calculator does all of it as you type, draws the flight to scale, and checks the result against the building code, so a stair that looks right on paper is also one you are allowed to build.</p>
-<p>The code limits matter because they are safety limits, not suggestions. Under the US International Residential Code (IRC R311.7.5), a riser may be no higher than 7&nbsp;¾ inches and a tread no less than 10 inches deep, and the largest riser in a flight may not exceed the smallest by more than ⅜ inch — which is why every riser in a flight is cut to exactly the same height. The UK Building Regulations (Approved Document K) differ: a maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm. Comfort has its own rule of thumb on top of the code: twice the riser plus the tread (2R&nbsp;+&nbsp;T) should land between 24 and 26 inches. Measure the rise carefully, including the thickness of the finished flooring at both ends, because a quarter inch of error there is spread across every step.</p>
+<p>A staircase is a piece of arithmetic before it is a piece of carpentry. You know the total rise, the floor to floor height, measured from the finished floor below to the finished floor above, and from that one number the whole flight follows. How many risers you need, how high each one actually is, how many treads, how far the stair runs across the floor, and how long the stringer board must be. This stair calculator does all of it as you type, draws the flight to scale, and checks the result against the building code, so a stair that looks right on paper is also one you are allowed to build.</p>
+<p>The code limits matter because they are safety limits, not suggestions. Under the US International Residential Code (IRC R311.7.5), a riser may be no higher than 7&nbsp;¾ inches and a tread no less than 10 inches deep, and the largest riser in a flight may not exceed the smallest by more than ⅜ inch, which is why every riser in a flight is cut to exactly the same height. The UK Building Regulations (Approved Document K) differ. A maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm. Comfort has its own rule of thumb on top of the code. Twice the riser plus the tread (2R&nbsp;+&nbsp;T) should land between 24 and 26 inches. Measure the rise carefully, including the thickness of the finished flooring at both ends, because a quarter inch of error there is spread across every step.</p>
 
 <section class="calc" aria-label="Stair calculator">
   <fieldset>
@@ -135,7 +135,7 @@
     <div class="result-line"><span>Total run</span><span class="value" id="outRun">154.0 in (12 ft 10 in)</span></div>
     <div class="result-line"><span>Stringer length</span><span class="value" id="outStringer">188.1 in (15 ft 8 in)</span></div>
     <div class="result-line"><span>Stair angle</span><span class="value" id="outAngle">35.0°</span></div>
-    <div class="result-line"><span>Comfort check (2R + T)</span><span class="value" id="outComfort">25.4 in — comfortable</span></div>
+    <div class="result-line"><span>Comfort check (2R + T)</span><span class="value" id="outComfort">25.4 in, comfortable</span></div>
     <div class="result-line"><span>IRC riser ≤ 7¾ in</span><span class="value" id="checkRiser">✓ Pass</span></div>
     <div class="result-line"><span>IRC tread ≥ 10 in</span><span class="value" id="checkTread">✓ Pass</span></div>
     <p class="notice" id="warnNote"></p>
@@ -152,20 +152,20 @@
   <p><code>Stringer length = √(total rise² + total run²)</code></p>
   <p><code>Stair angle = arctan(total rise ÷ total run)</code></p>
 </div>
-<p>Risers are rounded <em>up</em>, never down: rounding down would make each riser taller than the one you asked for, and a riser over the code maximum is the one mistake that forces a rebuild. Because the total rise is divided evenly, every riser in the flight is identical, which also satisfies the code rule that risers in one flight vary by no more than ⅜ inch. There is one fewer tread than risers, because the top step is the upper floor itself. The stringer is the hypotenuse of the right triangle formed by the total rise and the total run, so Pythagoras gives its length directly — add a little extra board length for the cuts at each end. The limits checked on this page are the US IRC: maximum riser 7&nbsp;¾&nbsp;in (R311.7.5.1) and minimum tread 10&nbsp;in (R311.7.5.2). In the UK, Approved Document K allows a maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm, and also requires 2R&nbsp;+&nbsp;G to fall between 550&nbsp;mm and 700&nbsp;mm. Your local code may amend these figures — always confirm with your building department.</p>
+<p>Risers are rounded <em>up</em>, never down. Rounding down would make each riser taller than the one you asked for, and a riser over the code maximum is the one mistake that forces a rebuild. Because the total rise is divided evenly, every riser in the flight is identical, which also satisfies the code rule that risers in one flight vary by no more than ⅜ inch. There is one fewer tread than risers, because the top step is the upper floor itself. The stringer is the hypotenuse of the right triangle formed by the total rise and the total run, so Pythagoras gives its length directly, add a little extra board length for the cuts at each end. The limits checked on this page are the US IRC. Maximum riser 7&nbsp;¾&nbsp;in (R311.7.5.1) and minimum tread 10&nbsp;in (R311.7.5.2). In the UK, Approved Document K allows a maximum riser of 220&nbsp;mm and a minimum going of 220&nbsp;mm, and also requires 2R&nbsp;+&nbsp;G to fall between 550&nbsp;mm and 700&nbsp;mm. Your local code may amend these figures, always confirm with your building department.</p>
 
 <h2>Worked example</h2>
-<p>A 9&nbsp;ft floor-to-floor rise is 108 inches. With a desired riser of 7.5 inches: 108 ÷ 7.5 = 14.4, rounded up to 15 risers, so the actual riser is 108 ÷ 15 = 7.2 inches. There are 14 treads; at 11 inches each the total run is 154 inches (12&nbsp;ft 10&nbsp;in). The stringer is √(108² + 154²) = √35,380 ≈ 188.1 inches (15&nbsp;ft 8&nbsp;in), at an angle of 35.0°. The comfort check is 2 × 7.2 + 11 = 25.4 inches, inside the 24–26 inch band, and both IRC limits pass.</p>
+<p>A 9&nbsp;ft floor to floor rise is 108 inches. With a desired riser of 7.5 inches. 108 ÷ 7.5 = 14.4, rounded up to 15 risers, so the actual riser is 108 ÷ 15 = 7.2 inches. There are 14 treads. At 11 inches each the total run is 154 inches (12&nbsp;ft 10&nbsp;in). The stringer is √(108² + 154²) = √35,380 ≈ 188.1 inches (15&nbsp;ft 8&nbsp;in), at an angle of 35.0°. The comfort check is 2 × 7.2 + 11 = 25.4 inches, inside the 24–26 inch band, and both IRC limits pass.</p>
 
 <section class="faq">
 <h2>Frequently asked questions</h2>
 <details>
   <summary>What is the maximum riser height allowed by code?</summary>
-  <p>Under the US International Residential Code (IRC R311.7.5.1), the maximum riser height is 7&nbsp;¾ inches (197&nbsp;mm). Local amendments can allow more — some jurisdictions permit 8&nbsp;¼ inches. The UK Building Regulations (Approved Document K) allow a maximum riser of 220&nbsp;mm. There is no IRC minimum riser, but risers under 4 inches are a tripping hazard.</p>
+  <p>Under the US International Residential Code (IRC R311.7.5.1), the maximum riser height is 7&nbsp;¾ inches (197&nbsp;mm). Local amendments can allow more, some jurisdictions permit 8&nbsp;¼ inches. The UK Building Regulations (Approved Document K) allow a maximum riser of 220&nbsp;mm. There is no IRC minimum riser, but risers under 4 inches are a tripping hazard.</p>
 </details>
 <details>
   <summary>What is the minimum tread depth for stairs?</summary>
-  <p>The IRC requires a minimum tread depth of 10 inches (254&nbsp;mm), measured nosing to nosing. The UK Building Regulations require a minimum going of 220&nbsp;mm. Deeper treads are more comfortable; 11 inches is a common choice, and the nosing projection of ¾ to 1&nbsp;¼ inches adds to the usable depth.</p>
+  <p>The IRC requires a minimum tread depth of 10 inches (254&nbsp;mm), measured nosing to nosing. The UK Building Regulations require a minimum going of 220&nbsp;mm. Deeper treads are more comfortable. 11 inches is a common choice, and the nosing projection of ¾ to 1&nbsp;¼ inches adds to the usable depth.</p>
 </details>
 <details>
   <summary>How many risers do I need for a 9 foot rise?</summary>
@@ -173,7 +173,7 @@
 </details>
 <details>
   <summary>How do you calculate stringer length?</summary>
-  <p>By Pythagoras: stringer length is the square root of (total rise squared + total run squared). For a 108 inch rise and a 154 inch run, that is the square root of 35,380, or about 188 inches. Buy the board a little long — the plumb and level cuts at each end eat into the length.</p>
+  <p>By Pythagoras. Stringer length is the square root of (total rise squared + total run squared). For a 108 inch rise and a 154 inch run, that is the square root of 35,380, or about 188 inches. Buy the board a little long, the plumb and level cuts at each end eat into the length.</p>
 </details>
 <details>
   <summary>What is the 2R + T rule for comfortable stairs?</summary>
@@ -184,10 +184,10 @@
 <section class="related">
 <h2>Related calculators and guides</h2>
 <ul>
-  <li><a href="/brick-calculator/">Brick Calculator</a> — bricks and mortar for the walls around the stair.</li>
-  <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> — volume for a concrete stair base or landing.</li>
-  <li><a href="/mortar-calculator/">Mortar Calculator</a> — mortar for a brick or block stair.</li>
-  <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a> — the code limits and comfort rules in full.</li>
+  <li><a href="/brick-calculator/">Brick Calculator</a> . Bricks and mortar for the walls around the stair.</li>
+  <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> . Volume for a concrete stair base or landing.</li>
+  <li><a href="/mortar-calculator/">Mortar Calculator</a> . Mortar for a brick or block stair.</li>
+  <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a> . The code limits and comfort rules in full.</li>
 </ul>
 </section>
 
@@ -282,7 +282,7 @@
       </ul>
     </div>
   </div>
-  <p class="footer-base">© 2026 BrickWise. All calculations are estimates — always confirm
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
   quantities with your supplier before ordering.</p>
 </footer>
 
