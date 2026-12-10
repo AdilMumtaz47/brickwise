@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Steps Calculator, Volume, Bags and Cost | BrickWise</title>
+<meta name="description" content="Work out the concrete volume, bags of mix and cost for solid concrete steps. Enter the number of steps, the tread run, the riser height and the width, and get the volume, the bag count and the installed cost per step.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-steps-calculator/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Steps Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-steps-calculator/",
+      "description": "Calculate concrete volume, bags of mix, ready mix quantity, weight and installed cost for solid concrete steps.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Steps Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-steps-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you calculate concrete for steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Work out the volume of each step as a solid box, width times tread run times riser height, then add the steps together. For solid steps the total is width times run times rise times N times N plus 1 divided by 2, where N is the number of steps. Add a waste allowance, typically 5 percent, then divide by the bag yield or by 27 to get cubic yards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to pour concrete steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Installed concrete steps typically cost $300 to $500 per step in the US, so 4 steps typically cost $1,200 to $2,000. The concrete itself is a small part of that price, ready mix for 4 steps is typically about $150 at $150 per cubic yard ordered as 1 cubic yard. Labour, formwork, reinforcement and finishing make up the rest, and figures vary by region and supplier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bags of concrete do I need for 4 steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For 4 steps 4 ft wide with an 11 in tread and a 7 in riser, you need 38 bags of 80 lb mix, 50 bags of 60 lb mix, or 75 bags of 40 lb mix, including 5 percent waste. That is 22.46 cubic feet of concrete, or 0.83 cubic yards. Check your own sizes with the calculator above, because a wider step or a taller riser changes the bag count fast."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size should concrete steps be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A riser of 7 in and a tread run of 11 in is the usual comfortable size, and most building codes allow a riser up to 7 and three quarter in with a tread of at least 10 in. Keep every riser the same height, because a step that is higher or lower than the rest is the one people trip on. The width is usually at least as wide as the door it serves, and 4 ft is a common choice for a front entrance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do concrete steps need rebar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in most cases. A bar or two of rebar in each step, tied together and tied into the house foundation or the slab below, holds the steps together and stops them settling apart from the house. Steps poured without reinforcement can settle and crack at the joints, especially where the ground is soft or the steps are built on fill. A solid compacted base matters as much as the steel, so strip the topsoil and compact the ground before you pour."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Steps Calculator</p>
+    <h1>Concrete Steps Calculator</h1>
+    <p class="lede">How much concrete for a set of solid steps, the volume in
+    cubic feet and cubic yards, the bags of mix to buy, the ready mix to
+    order, the weight, and the installed cost per step.</p>
+    <ul class="trust">
+      <li>✓ Free, no sign up</li>
+      <li>✓ Solid steps, any size</li>
+      <li>✓ Bags vs ready mix priced</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete steps calculator">
+    <h2>Calculate your concrete steps</h2>
+
+    <fieldset>
+      <legend>Step size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="steps">Number of steps</label>
+          <input type="number" id="steps" value="4" min="1" max="20" step="1" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="width">Width (ft)</label>
+          <input type="number" id="width" value="4" min="0.5" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="run">Tread run (in)</label>
+          <input type="number" id="run" value="11" min="1" step="0.5" inputmode="decimal">
+          <span class="hint">11 in is the usual comfortable tread run.</span>
+        </div>
+        <div class="field">
+          <label for="rise">Riser height (in)</label>
+          <input type="number" id="rise" value="7" min="1" step="0.5" inputmode="decimal">
+          <span class="hint">7 in is the usual comfortable riser height.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and prices</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">5% covers spillage and uneven ground. Use 10% on rough or sloping ground.</span>
+        </div>
+        <div class="field">
+          <label for="readyMixPrice">Ready mix price per cu yd ($)</label>
+          <input type="number" id="readyMixPrice" value="150" min="0" step="5" inputmode="decimal">
+          <span class="hint">Delivered ready mix, per cubic yard. Enter your supplier's quote.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outVolume">22.5 cu ft</span><br>
+      <span id="outVolumeSub">including 5% waste, 0.83 cu yd</span></p>
+      <div class="result-line"><span>Volume before waste</span><span class="value" id="outBaseVolume">21.4 cu ft (0.79 cu yd)</span></div>
+      <div class="result-line"><span>80 lb bags (0.60 cu ft each)</span><span class="value" id="outBags80">38 bags</span></div>
+      <div class="result-line"><span>60 lb bags (0.45 cu ft each)</span><span class="value" id="outBags60">50 bags</span></div>
+      <div class="result-line"><span>40 lb bags (0.30 cu ft each)</span><span class="value" id="outBags40">75 bags</span></div>
+      <div class="result-line"><span>Ready mix to order</span><span class="value" id="outReadyMix">1.0 cu yd</span></div>
+      <div class="result-line"><span>Weight</span><span class="value" id="outWeight">3,369 lb</span></div>
+      <div class="result-line"><span>Cost as ready mix</span><span class="value" id="outReadyMixCost">$150.00</span></div>
+      <div class="result-line"><span>Installed cost, $300 to $500 per step</span><span class="value" id="outInstalledCost">$1,200 to $2,000</span></div>
+      <p class="notice">Ready mix is rounded up to the nearest 0.5 cu yd, suppliers do not
+      sell smaller fractions, and a short load costs more than a little extra
+      concrete. All figures are estimates. Confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>A solid set of concrete steps is a stack of boxes. The bottom step is the
+  longest, each step above it is one tread shorter, and the top step is a
+  single tread deep. Add the boxes together and you get the volume of
+  concrete the steps need, and that stack is exactly what the formula on
+  this page counts.</p>
+  <p>A 7 in riser and an 11 in tread are the usual comfortable sizes. A riser
+  much taller than 7 in feels steep, a tread much shorter than 11 in leaves
+  no room for a foot, and keeping every riser the same height matters more
+  than the exact size you pick. Steps need reinforcement and a solid base
+  too, or they settle and crack at the joints, so the calculator covers the
+  volume and the cost, and the answers below cover the steel and the base.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Total volume</strong> = width × run × rise × N(N+1) ÷ 2, with run and rise converted from inches to feet.</p>
+    <p><strong>Volume with waste</strong> = volume × (1 + waste %).</p>
+    <p><strong>1 cu yd = 27 cu ft</strong>.</p>
+    <p><strong>Bags needed</strong> = volume with waste ÷ bag yield (80 lb 0.60 cu ft, 60 lb 0.45 cu ft, 40 lb 0.30 cu ft), rounded up.</p>
+    <p><strong>Ready mix to order</strong> = volume with waste in cu yd, rounded up to the nearest 0.5 cu yd.</p>
+    <p><strong>Weight</strong> = volume with waste × 150 lb per cu ft.</p>
+    <p><strong>Ready mix cost</strong> = ready mix cu yd × price per cu yd.</p>
+    <p><strong>Installed cost</strong> = number of steps × $300 to $500 per step.</p>
+    <p id="workedExample"><strong>Worked example:</strong> 4 steps, width 4 ft, run 11 in (0.9167 ft), rise 7 in (0.5833 ft). N(N+1) ÷ 2 = 4 × 5 ÷ 2 = 10. Volume 4 × 0.9167 × 0.5833 × 10 = 21.39 cu ft, 21.39 ÷ 27 = 0.79 cu yd. With 5% waste 22.46 cu ft, 0.83 cu yd. Bags of 80 lb mix. 22.46 ÷ 0.60 = 37.4 so 38 bags. Ready mix. 0.83 cu yd rounded up to 1.0 cu yd. Weight. 22.46 × 150 = 3,369 lb. Installed at $300 to $500 per step. 4 × 300 = $1,200 to 4 × 500 = $2,000.</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How do you calculate concrete for steps?</summary>
+      <p>Work out the volume of each step as a solid box, width times tread run times riser height, then add the steps together. For solid steps the total is width times run times rise times N times N plus 1 divided by 2, where N is the number of steps. Add a waste allowance, typically 5 percent, then divide by the bag yield or by 27 to get cubic yards.</p>
+    </details>
+    <details>
+      <summary>How much does it cost to pour concrete steps?</summary>
+      <p>Installed concrete steps typically cost $300 to $500 per step in the US, so 4 steps typically cost $1,200 to $2,000. The concrete itself is a small part of that price, ready mix for 4 steps is typically about $150 at $150 per cubic yard ordered as 1 cubic yard. Labour, formwork, reinforcement and finishing make up the rest, and figures vary by region and supplier.</p>
+    </details>
+    <details>
+      <summary>How many bags of concrete do I need for 4 steps?</summary>
+      <p>For 4 steps 4 ft wide with an 11 in tread and a 7 in riser, you need 38 bags of 80 lb mix, 50 bags of 60 lb mix, or 75 bags of 40 lb mix, including 5 percent waste. That is 22.46 cubic feet of concrete, or 0.83 cubic yards. Check your own sizes with the calculator above, because a wider step or a taller riser changes the bag count fast.</p>
+    </details>
+    <details>
+      <summary>What size should concrete steps be?</summary>
+      <p>A riser of 7 in and a tread run of 11 in is the usual comfortable size, and most building codes allow a riser up to 7 and three quarter in with a tread of at least 10 in. Keep every riser the same height, because a step that is higher or lower than the rest is the one people trip on. The width is usually at least as wide as the door it serves, and 4 ft is a common choice for a front entrance.</p>
+    </details>
+    <details>
+      <summary>Do concrete steps need rebar?</summary>
+      <p>Yes, in most cases. A bar or two of rebar in each step, tied together and tied into the house foundation or the slab below, holds the steps together and stops them settling apart from the house. Steps poured without reinforcement can settle and crack at the joints, especially where the ground is soft or the steps are built on fill. A solid compacted base matters as much as the steel, so strip the topsoil and compact the ground before you pour.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> . Volume, bags and cost for slabs, footings and columns.</li>
+      <li><a href="/stair-calculator/">Stair Calculator</a> . Rise, run and tread sizes for wood steps, to compare with a concrete flight.</li>
+      <li><a href="/guides/concrete-cost/">Concrete Cost Guide</a> . What concrete costs per cubic yard and per square foot.</li>
+      <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a> . How much your steps weigh, for handling and for the base below them.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Bag yields, ready mix prices and
+  concrete weights vary by maker and region, always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+        <li><a href="/concrete-steps-calculator/">Concrete Steps Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+        <li><a href="/guides/stucco-mix-and-coverage-guide/">Stucco Mix &amp; Coverage Guide</a></li>
+        <li><a href="/guides/sonotube-footing-guide/">Sonotube Footing Size Guide</a></li>
+        <li><a href="/guides/concrete-slab-weight-guide/">Concrete Slab Weight &amp; Dumpster Guide</a></li>
+        <li><a href="/guides/brick-course-height-chart/">Brick Course Height Chart</a></li>
+        <li><a href="/guides/how-to-pour-a-concrete-slab/">How to Pour a Concrete Slab</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var CUFT_PER_CUYD = 27;
+  var WEIGHT_LB_PER_CUFT = 150;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  var money = function (n) { return "$" + n.toFixed(2); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var steps = parseInt($("steps").value, 10);
+    if (!isFinite(steps) || steps < 1) steps = 4;
+    if (steps > 20) steps = 20;
+    var runIn = readNum("run", 11);
+    var riseIn = readNum("rise", 7);
+    var widthFt = readNum("width", 4);
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 5;
+    if (wastePct > 50) wastePct = 50;
+    var readyMixPrice = parseFloat($("readyMixPrice").value);
+    if (!isFinite(readyMixPrice) || readyMixPrice < 0) readyMixPrice = 150;
+
+    var runFt = runIn / 12;
+    var riseFt = riseIn / 12;
+    var factor = steps * (steps + 1) / 2;
+    var baseCuFt = widthFt * runFt * riseFt * factor;
+    var volCuFt = baseCuFt * (1 + wastePct / 100);
+    var baseCuYd = baseCuFt / CUFT_PER_CUYD;
+    var volCuYd = volCuFt / CUFT_PER_CUYD;
+    var bags80 = Math.ceil(volCuFt / 0.60);
+    var bags60 = Math.ceil(volCuFt / 0.45);
+    var bags40 = Math.ceil(volCuFt / 0.30);
+    var readyMixCuYd = Math.ceil(volCuYd * 2) / 2;
+    var weightLb = volCuFt * WEIGHT_LB_PER_CUFT;
+    var readyMixCost = readyMixCuYd * readyMixPrice;
+    var installedLow = steps * 300;
+    var installedHigh = steps * 500;
+
+    $("outVolume").textContent = volCuFt.toFixed(1) + " cu ft";
+    $("outVolumeSub").textContent = "including " + wastePct + "% waste, " +
+      volCuYd.toFixed(2) + " cu yd";
+    $("outBaseVolume").textContent = baseCuFt.toFixed(1) + " cu ft (" + baseCuYd.toFixed(2) + " cu yd)";
+    $("outBags80").textContent = fmt(bags80) + (bags80 === 1 ? " bag" : " bags");
+    $("outBags60").textContent = fmt(bags60) + (bags60 === 1 ? " bag" : " bags");
+    $("outBags40").textContent = fmt(bags40) + (bags40 === 1 ? " bag" : " bags");
+    $("outReadyMix").textContent = readyMixCuYd.toFixed(1) + " cu yd";
+    $("outWeight").textContent = fmt(weightLb) + " lb";
+    $("outReadyMixCost").textContent = money(readyMixCost);
+    $("outInstalledCost").textContent = "$" + fmt(installedLow) + " to $" + fmt(installedHigh);
+
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> " + steps +
+      " steps, width " + widthFt + " ft, run " + runIn + " in (" + runFt.toFixed(4) +
+      " ft), rise " + riseIn + " in (" + riseFt.toFixed(4) + " ft). N(N+1) ÷ 2 = " +
+      steps + " × " + (steps + 1) + " ÷ 2 = " + factor + ". Volume " + widthFt + " × " +
+      runFt.toFixed(4) + " × " + riseFt.toFixed(4) + " × " + factor + " = " +
+      baseCuFt.toFixed(2) + " cu ft, " + baseCuFt.toFixed(2) + " ÷ 27 = " +
+      baseCuYd.toFixed(2) + " cu yd. With " + wastePct + "% waste " +
+      volCuFt.toFixed(2) + " cu ft, " + volCuYd.toFixed(2) + " cu yd. Bags of 80 lb mix. " +
+      volCuFt.toFixed(2) + " ÷ 0.60 = " + (volCuFt / 0.60).toFixed(1) + " so " + bags80 +
+      " bags. Ready mix. " + volCuYd.toFixed(2) + " cu yd rounded up to " +
+      readyMixCuYd.toFixed(1) + " cu yd. Weight. " + volCuFt.toFixed(2) + " × 150 = " +
+      fmt(weightLb) + " lb. Installed at $300 to $500 per step. " + steps + " × 300 = $" +
+      fmt(installedLow) + " to " + steps + " × 500 = $" + fmt(installedHigh) + ".";
+  }
+
+  var inputs = ["steps", "run", "rise", "width", "waste", "readyMixPrice"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Patio Calculator, Volume, Bags and Cost | BrickWise</title>
+<meta name="description" content="Work out patio concrete volume in cubic yards, how many bags of mix you need, the gravel base, and the installed cost for a broom, stamped or exposed aggregate finish. Free calculator, no sign up.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-patio-calculator/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Patio Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-patio-calculator/",
+      "description": "Calculate concrete volume, bags of mix, ready mix quantity, base gravel and installed cost for a concrete patio.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Patio Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-patio-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How thick should a concrete patio be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4 in is the standard thickness for a patio that carries foot traffic and garden furniture. Go to 5 or 6 in if vehicles will cross it, for example a patio that doubles as a parking pad, or if the ground underneath is soft or prone to frost heave. A thicker slab costs more in concrete, but it is far cheaper than replacing a cracked patio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a concrete patio cost per square foot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A broom finish patio typically costs $6 to $12 per square foot installed, an exposed aggregate finish typically costs $10 to $16 per square foot, and a stamped finish typically costs $12 to $18 per square foot. These are typical US ranges and the final price varies by region, supplier, site access and the amount of prep work the site needs. Get two or three local quotes before you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bags of concrete do I need for a 12 by 10 ft patio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 12 by 10 ft patio 4 in thick needs 70 bags of 80 lb mix with the default 5% waste allowance, or 94 bags of 60 lb mix, or 140 bags of 40 lb mix. That is 42 cubic feet of concrete in total. For a patio this size, ready mix delivered by truck is usually cheaper and much faster than mixing that many bags by hand, so order 2 cubic yards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best finish for a concrete patio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A broom finish is the best all round choice for most patios, since it is cheap, hard wearing and non slip when wet. Stamped concrete suits patios where looks matter most, because it can copy stone or brick, but it costs more and can be slippery when wet unless a grip additive is used. Exposed aggregate sits between the two on price, shows the stone in the mix, and gives good grip, so it suits pool surrounds and paths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need gravel under a concrete patio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a compacted gravel base about 4 in deep is recommended under every patio. It drains water away from the slab, gives the concrete a firm bed to sit on, and stops the ground underneath from shifting with frost or rain. Without a base, a patio laid straight on soil is far more likely to settle and crack. This calculator works out the gravel alongside the concrete, so order both at once."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Patio Calculator</p>
+    <h1>Concrete Patio Calculator</h1>
+    <p class="lede">How much concrete for your patio, the volume in cubic yards,
+    the bags of mix to buy, the ready mix to order, the gravel base, and the
+    installed cost for a broom, stamped or exposed aggregate finish.</p>
+    <ul class="trust">
+      <li>✓ Free, no sign up</li>
+      <li>✓ Rectangle, round or L shape</li>
+      <li>✓ Gravel base included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete patio calculator">
+    <h2>Calculate your patio</h2>
+
+    <fieldset>
+      <legend>Shape</legend>
+      <div class="field">
+        <label for="shape">What shape is your patio?</label>
+        <select id="shape">
+          <option value="rectangle" selected>Rectangle</option>
+          <option value="round">Round</option>
+          <option value="lshape">L shape, two rectangles</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset id="rectFields">
+      <legend>Rectangle size</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="length">Length (ft)</label>
+          <input type="number" id="length" value="12" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="width">Width (ft)</label>
+          <input type="number" id="width" value="10" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset id="roundFields" style="display:none">
+      <legend>Round size</legend>
+      <div class="field">
+        <label for="diameter">Diameter (ft)</label>
+        <input type="number" id="diameter" value="12" min="0.1" step="0.1" inputmode="decimal">
+      </div>
+    </fieldset>
+
+    <fieldset id="lshapeFields" style="display:none">
+      <legend>L shape size, two rectangles</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="lengthA">Part A, length (ft)</label>
+          <input type="number" id="lengthA" value="12" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="widthA">Part A, width (ft)</label>
+          <input type="number" id="widthA" value="8" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="lengthB">Part B, length (ft)</label>
+          <input type="number" id="lengthB" value="8" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="widthB">Part B, width (ft)</label>
+          <input type="number" id="widthB" value="6" min="0.1" step="0.1" inputmode="decimal">
+        </div>
+      </div>
+      <span class="hint">Measure the two rectangles so they meet but do not overlap, or the area will be counted twice.</span>
+    </fieldset>
+
+    <fieldset>
+      <legend>Thickness and finish</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="thickness">Thickness (in)</label>
+          <input type="number" id="thickness" value="4" min="2" step="0.5" inputmode="decimal">
+          <span class="hint">4 in is standard for a patio. Use 5 or 6 in where vehicles will cross it.</span>
+        </div>
+        <div class="field">
+          <label for="finish">Finish</label>
+          <select id="finish">
+            <option value="broom" selected>Broom</option>
+            <option value="stamped">Stamped</option>
+            <option value="exposed">Exposed aggregate</option>
+          </select>
+          <span class="hint">Broom is the standard non slip finish. Stamped and exposed aggregate cost more.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste and prices</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="waste">Waste allowance (%)</label>
+          <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
+          <span class="hint">5% covers spillage and uneven ground. Use 10% on rough or sloping ground.</span>
+        </div>
+        <div class="field">
+          <label for="bagPrice">Price per 80 lb bag ($)</label>
+          <input type="number" id="bagPrice" value="5.50" min="0" step="0.1" inputmode="decimal">
+          <span class="hint">Enter your supplier's price for the 80 lb bag.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="readyMixPrice">Ready mix price per cu yd ($)</label>
+        <input type="number" id="readyMixPrice" value="150" min="0" step="5" inputmode="decimal">
+        <span class="hint">Delivered ready mix, per cubic yard. Enter your supplier's quote.</span>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outVolume">42.0 cu ft</span><br>
+      <span id="outVolumeSub">including 5% waste, 1.56 cu yd</span></p>
+      <div class="result-line"><span>Area</span><span class="value" id="outArea">120 sq ft</span></div>
+      <div class="result-line"><span>Volume before waste</span><span class="value" id="outBaseVolume">40.0 cu ft (1.48 cu yd)</span></div>
+      <div class="result-line"><span>80 lb bags (0.60 cu ft each)</span><span class="value" id="outBags80">70 bags</span></div>
+      <div class="result-line"><span>60 lb bags (0.45 cu ft each)</span><span class="value" id="outBags60">94 bags</span></div>
+      <div class="result-line"><span>40 lb bags (0.30 cu ft each)</span><span class="value" id="outBags40">140 bags</span></div>
+      <div class="result-line"><span>Ready mix to order</span><span class="value" id="outReadyMix">2.0 cu yd</span></div>
+      <div class="result-line"><span>Base gravel, 4 in deep</span><span class="value" id="outGravel">1.48 cu yd</span></div>
+      <div class="result-line"><span>Installed cost, broom finish</span><span class="value" id="outInstalled">$720 to $1,440</span></div>
+      <div class="result-line"><span>Cost as ready mix</span><span class="value" id="outReadyMixCost">$300.00</span></div>
+      <p class="notice">Ready mix is rounded up to the nearest 0.5 cu yd, suppliers do not
+      sell smaller fractions, and a short load costs more than a little extra
+      concrete. Installed cost is a typical US range and varies by region and
+      supplier. All figures are estimates. Confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>The finish is the choice that changes both the look of a patio and the
+  price. A broom finish is the standard non slip surface for a patio, made by
+  dragging a broom over the fresh concrete, and it is the cheapest of the
+  three. Stamped concrete costs more because the pattern is pressed in while
+  the slab is still wet, and exposed aggregate costs more than broom too,
+  since the top layer is washed away to show the stone underneath.</p>
+  <p>A patio needs the same firm base as a driveway, a layer of compacted
+  gravel about 4 in deep under the slab. The gravel drains water away and
+  stops the slab settling into soft ground, and this calculator works out how
+  much gravel to order alongside the concrete.</p>
+  <p>Control joints are the cuts that let a patio crack where you want it to,
+  instead of where it wants to. Space them every 8 to 12 ft in both
+  directions, and line them up with corners and changes in shape, so each
+  panel of concrete can move a little on its own.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Rectangle area</strong> = length × width.</p>
+    <p><strong>Round area</strong> = π × (diameter ÷ 2)².</p>
+    <p><strong>L shape area</strong> = area of part A + area of part B.</p>
+    <p><strong>Volume</strong> = area × thickness in feet. Thickness in feet = inches ÷ 12.</p>
+    <p><strong>Volume with waste</strong> = volume × (1 + waste %).</p>
+    <p><strong>1 cu yd = 27 cu ft</strong>.</p>
+    <p><strong>Bags needed</strong> = volume with waste ÷ bag yield (80 lb bag 0.60 cu ft, 60 lb bag 0.45 cu ft, 40 lb bag 0.30 cu ft), rounded up.</p>
+    <p><strong>Ready mix to order</strong> = volume with waste in cu yd, rounded up to the nearest 0.5 cu yd.</p>
+    <p><strong>Base gravel</strong> = area × 4 in deep, in cu yd.</p>
+    <p><strong>Installed cost</strong> = area × dollars per sq ft for the selected finish. Broom $6 to $12 per sq ft, stamped $12 to $18 per sq ft, exposed aggregate $10 to $16 per sq ft.</p>
+    <p><strong>Cost as ready mix</strong> = ready mix cu yd × price per cu yd.</p>
+    <p id="workedExample"><strong>Worked example:</strong> a 12 by 10 ft rectangular patio, 4 in thick. Area 120 sq ft. Volume 120 × 0.333 = 40 cu ft, 40 ÷ 27 = 1.48 cu yd. With 5% waste 42 cu ft, 1.56 cu yd. Bags of 80 lb mix. 42 ÷ 0.60 = 70 bags. Ready mix. 1.56 cu yd rounded up to 2.0 cu yd. Base gravel at 4 in deep. 40 cu ft = 1.48 cu yd. Installed broom finish at $6 to $12 per sq ft. 120 × 6 = $720 to 120 × 12 = $1,440.</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>How thick should a concrete patio be?</summary>
+      <p>4 in is the standard thickness for a patio that carries foot traffic
+      and garden furniture. Go to 5 or 6 in if vehicles will cross it, for
+      example a patio that doubles as a parking pad, or if the ground
+      underneath is soft or prone to frost heave. A thicker slab costs more
+      in concrete, but it is far cheaper than replacing a cracked patio.</p>
+    </details>
+    <details>
+      <summary>How much does a concrete patio cost per square foot?</summary>
+      <p>A broom finish patio typically costs $6 to $12 per square foot
+      installed, an exposed aggregate finish typically costs $10 to $16 per
+      square foot, and a stamped finish typically costs $12 to $18 per
+      square foot. These are typical US ranges and the final price varies by
+      region, supplier, site access and the amount of prep work the site
+      needs. Get two or three local quotes before you book.</p>
+    </details>
+    <details>
+      <summary>How many bags of concrete do I need for a 12 by 10 ft patio?</summary>
+      <p>A 12 by 10 ft patio 4 in thick needs 70 bags of 80 lb mix with the
+      default 5% waste allowance, or 94 bags of 60 lb mix, or 140 bags of 40
+      lb mix. That is 42 cubic feet of concrete in total. For a patio this
+      size, ready mix delivered by truck is usually cheaper and much faster
+      than mixing that many bags by hand, so order 2 cubic yards.</p>
+    </details>
+    <details>
+      <summary>What is the best finish for a concrete patio?</summary>
+      <p>A broom finish is the best all round choice for most patios, since
+      it is cheap, hard wearing and non slip when wet. Stamped concrete suits
+      patios where looks matter most, because it can copy stone or brick, but
+      it costs more and can be slippery when wet unless a grip additive is
+      used. Exposed aggregate sits between the two on price, shows the stone
+      in the mix, and gives good grip, so it suits pool surrounds and
+      paths.</p>
+    </details>
+    <details>
+      <summary>Do I need gravel under a concrete patio?</summary>
+      <p>Yes, a compacted gravel base about 4 in deep is recommended under
+      every patio. It drains water away from the slab, gives the concrete a
+      firm bed to sit on, and stops the ground underneath from shifting with
+      frost or rain. Without a base, a patio laid straight on soil is far
+      more likely to settle and crack. This calculator works out the gravel
+      alongside the concrete, so order both at once.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> . Volume, bags and cost for any slab, footing or column.</li>
+      <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a> . How much your pour weighs, before the truck arrives.</li>
+      <li><a href="/rebar-calculator/">Rebar Calculator</a> . Steel for the slab, lengths and weight.</li>
+      <li><a href="/guides/concrete-cost/">Concrete Cost Guide</a> . Prices per cubic yard, per bag and per square foot.</li>
+      <li><a href="/guides/stamped-concrete-cost/">Stamped Concrete Cost Guide</a> . What a stamped finish adds to the price.</li>
+      <li><a href="/paver-calculator/">Paver Calculator</a> . Price a paver patio instead, and compare it with poured concrete.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Bag yields, ready mix prices and
+  concrete weights vary by maker and region, always confirm quantities with
+  your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+        <li><a href="/concrete-driveway-calculator/">Concrete Driveway Calculator</a></li>
+        <li><a href="/concrete-patio-calculator/">Concrete Patio Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+        <li><a href="/guides/stucco-mix-and-coverage-guide/">Stucco Mix &amp; Coverage Guide</a></li>
+        <li><a href="/guides/sonotube-footing-guide/">Sonotube Footing Size Guide</a></li>
+        <li><a href="/guides/concrete-slab-weight-guide/">Concrete Slab Weight &amp; Dumpster Guide</a></li>
+        <li><a href="/guides/brick-course-height-chart/">Brick Course Height Chart</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var CUFT_PER_CUYD = 27;
+  var GRAVEL_DEPTH_FT = 4 / 12;
+  var RATES = {
+    broom: { low: 6, high: 12, label: "broom" },
+    stamped: { low: 12, high: 18, label: "stamped" },
+    exposed: { low: 10, high: 16, label: "exposed aggregate" }
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString("en-US"); };
+  var money = function (n) { return "$" + n.toFixed(2); };
+  var trim = function (n) { return (Math.round(n * 10) / 10).toString(); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function calc() {
+    var shape = $("shape").value || "rectangle";
+    var thick = readNum("thickness", 4);
+    var finish = $("finish").value || "broom";
+    var rate = RATES[finish] || RATES.broom;
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 5;
+    if (wastePct > 50) wastePct = 50;
+    var bagPrice = parseFloat($("bagPrice").value);
+    if (!isFinite(bagPrice) || bagPrice < 0) bagPrice = 5.50;
+    var readyMixPrice = parseFloat($("readyMixPrice").value);
+    if (!isFinite(readyMixPrice) || readyMixPrice < 0) readyMixPrice = 150;
+
+    var area, shapeLabel;
+    if (shape === "round") {
+      var dia = readNum("diameter", 12);
+      area = Math.PI * Math.pow(dia / 2, 2);
+      shapeLabel = "round patio " + trim(dia) + " ft across";
+    } else if (shape === "lshape") {
+      var lenA = readNum("lengthA", 12);
+      var widA = readNum("widthA", 8);
+      var lenB = readNum("lengthB", 8);
+      var widB = readNum("widthB", 6);
+      area = lenA * widA + lenB * widB;
+      shapeLabel = "L shape patio, part A " + trim(lenA) + " by " + trim(widA) +
+        " ft and part B " + trim(lenB) + " by " + trim(widB) + " ft";
+    } else {
+      var len = readNum("length", 12);
+      var wid = readNum("width", 10);
+      area = len * wid;
+      shapeLabel = "rectangular patio " + trim(len) + " by " + trim(wid) + " ft";
+    }
+
+    var thickFt = thick / 12;
+    var baseCuFt = area * thickFt;
+    var baseCuYd = baseCuFt / CUFT_PER_CUYD;
+    var volCuFt = baseCuFt * (1 + wastePct / 100);
+    var volCuYd = volCuFt / CUFT_PER_CUYD;
+    var bags80 = Math.ceil(volCuFt / 0.60);
+    var bags60 = Math.ceil(volCuFt / 0.45);
+    var bags40 = Math.ceil(volCuFt / 0.30);
+    var readyMixCuYd = Math.ceil(volCuYd * 2) / 2;
+    var gravelCuFt = area * GRAVEL_DEPTH_FT;
+    var gravelCuYd = gravelCuFt / CUFT_PER_CUYD;
+    var instLow = area * rate.low;
+    var instHigh = area * rate.high;
+    var readyMixCost = readyMixCuYd * readyMixPrice;
+    var thickStr = (Math.round(thickFt * 1000) / 1000).toString();
+
+    $("outVolume").textContent = volCuFt.toFixed(1) + " cu ft";
+    $("outVolumeSub").textContent = "including " + wastePct + "% waste, " +
+      volCuYd.toFixed(2) + " cu yd";
+    $("outArea").textContent = trim(area) + " sq ft";
+    $("outBaseVolume").textContent = baseCuFt.toFixed(1) + " cu ft (" + baseCuYd.toFixed(2) + " cu yd)";
+    $("outBags80").textContent = fmt(bags80) + (bags80 === 1 ? " bag" : " bags");
+    $("outBags60").textContent = fmt(bags60) + (bags60 === 1 ? " bag" : " bags");
+    $("outBags40").textContent = fmt(bags40) + (bags40 === 1 ? " bag" : " bags");
+    $("outReadyMix").textContent = readyMixCuYd.toFixed(1) + " cu yd";
+    $("outGravel").textContent = gravelCuYd.toFixed(2) + " cu yd";
+    $("outInstalled").textContent = "$" + fmt(instLow) + " to $" + fmt(instHigh);
+    $("outReadyMixCost").textContent = money(readyMixCost);
+
+    $("workedExample").innerHTML = "<strong>Worked example:</strong> " +
+      (shape === "lshape" ? "an " : "a ") + shapeLabel + ", " + trim(thick) + " in thick. Area " + trim(area) +
+      " sq ft. Volume " + trim(area) + " × " + thickStr + " = " +
+      trim(baseCuFt) + " cu ft, " + trim(baseCuFt) + " ÷ 27 = " +
+      baseCuYd.toFixed(2) + " cu yd. With " + wastePct + "% waste " +
+      trim(volCuFt) + " cu ft, " + volCuYd.toFixed(2) + " cu yd. Bags of 80 lb mix. " +
+      trim(volCuFt) + " ÷ 0.60 = " + bags80 + " bags. Ready mix. " +
+      volCuYd.toFixed(2) + " cu yd rounded up to " + readyMixCuYd.toFixed(1) +
+      " cu yd. Base gravel at 4 in deep. " + trim(gravelCuFt) + " cu ft = " +
+      gravelCuYd.toFixed(2) + " cu yd. Installed " + rate.label +
+      " finish at $" + rate.low + " to $" + rate.high + " per sq ft. " +
+      trim(area) + " × " + rate.low + " = $" + fmt(instLow) + " to " +
+      trim(area) + " × " + rate.high + " = $" + fmt(instHigh) + ".";
+
+    if ($("rectFields")) $("rectFields").style.display = (shape === "rectangle") ? "" : "none";
+    if ($("roundFields")) $("roundFields").style.display = (shape === "round") ? "" : "none";
+    if ($("lshapeFields")) $("lshapeFields").style.display = (shape === "lshape") ? "" : "none";
+  }
+
+  var inputs = ["shape", "length", "width", "diameter", "lengthA", "widthA",
+    "lengthB", "widthB", "thickness", "finish", "waste", "bagPrice", "readyMixPrice"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>

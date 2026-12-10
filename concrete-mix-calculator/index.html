@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Mix Calculator, Cement, Sand and Aggregate | BrickWise</title>
+<meta name="description" content="Free concrete mix calculator. Work out cement bags, sand, aggregate and water for any mix ratio, with dry volume, bag count and a worked example.">
+<link rel="canonical" href="https://www.brickwisecalc.com/concrete-mix-calculator/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Concrete Mix Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": "https://www.brickwisecalc.com/concrete-mix-calculator/",
+      "description": "Calculate cement, sand, aggregate and water for a concrete mix by ratio, with dry volume and 94 lb bag count.",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.brickwisecalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concrete Mix Calculator",
+          "item": "https://www.brickwisecalc.com/concrete-mix-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the 1:2:4 concrete mix ratio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is 1 part cement to 2 parts sand to 4 parts aggregate, by volume, known as M15. For 10 cubic feet of finished concrete it needs 2.2 cubic feet of cement, or 3 bags of 94 lb cement rounded up, with 4.4 cubic feet of sand and 8.8 cubic feet of aggregate. It suits a patio slab and other general work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bags of cement do I need for 1 cubic yard of concrete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 6 bags of 94 lb cement for a 1:2:4 mix, before waste. A cubic yard is 27 cubic feet finished, so the dry volume is 27 × 1.54 = 41.6 cubic feet. Cement is one seventh of that, about 5.9 cubic feet, which rounds up to 6 bags. Add 5% waste and the count rises to 7 bags."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much water do I add to a concrete mix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About half the weight of the cement, a water cement ratio of 0.5 by weight. For 2.2 cubic feet of cement, which weighs 206.8 lb, that is 103.4 lb of water, or about 12.4 gallons. Add the water a little at a time and stop when the mix holds together, too much water weakens the set concrete."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What mix ratio should I use for a driveway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 1 to 1.5 to 3 mix, known as M20, is the usual choice for a driveway, because it is stronger than the 1:2:4 general mix and stands up to vehicles. For a patio slab, the 1:2:4 mix is enough. For anything structural, order ready mix to a specified strength instead of mixing on site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between concrete and mortar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Concrete contains coarse aggregate, stone of about 10 to 20 mm, as well as cement, sand and water, and it is used for slabs, footings and driveways. Mortar contains no coarse aggregate, only cement, sand and water, and it is used to bond bricks and blocks and to point joints."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">▦</span>
+      <span class="brand-text">BrickWise</span>
+      <span class="brand-tag">Masonry &amp; Materials Calculators</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/brick-calculator/">Brick Calculator</a>
+      <a href="/gravel-calculator/">Gravel</a>
+      <a href="/mulch-calculator/">Mulch</a>
+      <a href="/cubic-yard-calculator/">Cubic Yard</a>
+      <a href="/stair-calculator/">Stair</a>
+      <a href="/mortar-calculator/">Mortar</a>
+      <a href="/concrete-block-calculator/">Concrete Block</a>
+      <a href="/retaining-wall-calculator/">Retaining Wall</a>
+      <a href="/paver-calculator/">Paver</a>
+      <a href="/brick-veneer-calculator/">Brick Veneer</a>
+      <a href="/repointing-calculator/">Repointing</a>
+      <a href="/chimney-calculator/">Chimney</a>
+      <a href="/courses-planner/">Courses Planner</a>
+      <a href="/combined-brick-calculator/">Combined Brick</a>
+      <a href="/concrete-calculator/">Concrete</a>
+      <a href="/rebar-calculator/">Rebar</a>
+      <a href="/asphalt-calculator/">Asphalt</a>
+      <a href="/sand-calculator/">Sand</a>
+      <a href="/stone-veneer-calculator/">Stone Veneer</a>
+      <a href="/concrete-weight-calculator/">Concrete Weight</a>
+      <a href="/stucco-calculator/">Stucco</a>
+      <a href="/sonotube-calculator/">Sonotube</a>
+      <a href="/guides/">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Concrete Mix Calculator</p>
+    <h1>Concrete Mix Calculator</h1>
+    <p class="lede">How much cement, sand, aggregate and water for your mix, the dry
+    volume, the bags of cement to buy, and the water to add, for any mix
+    ratio you choose.</p>
+    <ul class="trust">
+      <li>✓ Free, no sign up</li>
+      <li>✓ Any mix ratio</li>
+      <li>✓ Bags and water included</li>
+    </ul>
+  </div>
+</section>
+
+<main class="wrap narrow">
+  <section class="calc" aria-label="Concrete mix calculator">
+    <h2>Calculate your concrete mix</h2>
+
+    <fieldset>
+      <legend>Your mix</legend>
+      <div class="field">
+        <label for="volume">Finished volume (cu ft)</label>
+        <input type="number" id="volume" value="10" min="0.1" step="0.1" inputmode="decimal">
+        <span class="hint">The volume of set concrete you need, in cubic feet. Use the concrete calculator if you are starting from a slab size.</span>
+      </div>
+      <div class="field">
+        <label for="ratio">Mix ratio</label>
+        <select id="ratio">
+          <option value="1:2:4" selected>1:2:4, M15 general purpose</option>
+          <option value="1:1.5:3">1 to 1.5 to 3, M20 medium strength</option>
+          <option value="1:2:3">1:2:3, general mix</option>
+          <option value="1:3:6">1:3:6, M10 lean mix</option>
+          <option value="custom">Custom ratio</option>
+        </select>
+      </div>
+    </fieldset>
+
+    <fieldset id="customFields" style="display:none">
+      <legend>Custom ratio parts</legend>
+      <div class="field-row">
+        <div class="field">
+          <label for="customCement">Cement parts</label>
+          <input type="number" id="customCement" value="1" min="0" step="0.5" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="customSand">Sand parts</label>
+          <input type="number" id="customSand" value="2" min="0" step="0.5" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="customAggregate">Aggregate parts</label>
+          <input type="number" id="customAggregate" value="4" min="0" step="0.5" inputmode="decimal">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Waste</legend>
+      <div class="field">
+        <label for="waste">Waste allowance (%)</label>
+        <input type="number" id="waste" value="5" min="0" max="50" step="1" inputmode="decimal">
+        <span class="hint">5% covers spillage and uneven measuring. Use 10% if you are measuring by shovel on site.</span>
+      </div>
+    </fieldset>
+
+    <div class="results" aria-live="polite">
+      <h2>Your results</h2>
+      <p><span class="result-big" id="outDryVolume">16.2 cu ft</span><br>
+      <span id="outDryVolumeSub">dry volume, from 10.5 cu ft finished with 5% waste</span></p>
+      <div class="result-line"><span>Volume with waste</span><span class="value" id="outVolumeWithWaste">10.5 cu ft</span></div>
+      <div class="result-line"><span>Cement</span><span class="value" id="outCement">2.3 cu ft</span></div>
+      <div class="result-line"><span>94 lb bags of cement</span><span class="value" id="outBags">3 bags</span></div>
+      <div class="result-line"><span>Sand</span><span class="value" id="outSand">4.6 cu ft</span></div>
+      <div class="result-line"><span>Aggregate</span><span class="value" id="outAggregate">9.2 cu ft</span></div>
+      <div class="result-line"><span>Water</span><span class="value" id="outWater">13.0 gallons</span></div>
+      <p class="notice">Bags are rounded up, so buy the full bag count shown. All figures are estimates. Confirm quantities with your supplier.</p>
+    </div>
+  </section>
+
+  <p>Dry ingredients take up more space than set concrete, because the sand
+  and the stone have air gaps between them, and the cement paste fills those
+  gaps. The 1.54 factor in the calculation below covers those gaps. It turns
+  the finished volume you need into the dry volume you must mix.</p>
+  <p>The ratio sets the strength. A 1:2:4 mix, known as M15, suits a patio
+  slab and other general work. A 1 to 1.5 to 3 mix, known as M20, suits a
+  driveway and any slab that takes vehicles. A 1:3:6 mix, known as M10, is a
+  lean mix for blinding and fill, not for a slab that carries a load.</p>
+  <p>Site mixed concrete varies with the measuring, a shovel of sand is never
+  quite the same twice, so the strength varies too. For anything structural,
+  a footing that carries a wall or a slab that carries a building, a ready
+  mix truck is the safer choice, because the mix arrives batched to a known
+  strength. Use this calculator for small non structural work, and get a
+  ready mix quote for the rest.</p>
+
+  <h2>How the calculation works</h2>
+  <div class="formula">
+    <p><strong>Dry volume</strong> = wet volume × 1.54, where wet volume is the finished volume plus the waste allowance.</p>
+    <p><strong>Total parts</strong> = cement parts + sand parts + aggregate parts.</p>
+    <p><strong>Cement share</strong> = cement parts ÷ total parts. <strong>Sand share</strong> = sand parts ÷ total parts. <strong>Aggregate share</strong> = aggregate parts ÷ total parts.</p>
+    <p><strong>Cement volume</strong> = dry volume × cement share. <strong>Sand volume</strong> = dry volume × sand share. <strong>Aggregate volume</strong> = dry volume × aggregate share.</p>
+    <p><strong>Cement bags</strong> = cement volume ÷ 1 cu ft per bag, rounded up. One 94 lb bag is about 1 cu ft of cement.</p>
+    <p><strong>Water</strong> = cement weight × 0.5 ÷ 8.34, where cement weight = cement volume × 94 lb per cu ft, and 8.34 is the weight of a gallon of water in lb.</p>
+    <p id="workedExample"><strong>Worked example:</strong> 10 cu ft finished, ratio 1:2:4, with no waste allowance. Dry volume 10 × 1.54 = 15.4 cu ft. Total parts 7. Cement 15.4 ÷ 7 = 2.2 cu ft, so 3 bags of 94 lb cement rounded up. Sand 15.4 × 2 ÷ 7 = 4.4 cu ft. Aggregate 15.4 × 4 ÷ 7 = 8.8 cu ft. Cement weight 2.2 × 94 = 206.8 lb. Water 206.8 × 0.5 = 103.4 lb, 103.4 ÷ 8.34 = 12.4 gallons.</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+  <section class="faq">
+    <details>
+      <summary>What is the 1:2:4 concrete mix ratio?</summary>
+      <p>It is 1 part cement to 2 parts sand to 4 parts aggregate, by volume, known as M15. For 10 cubic feet of finished concrete it needs 2.2 cubic feet of cement, or 3 bags of 94 lb cement rounded up, with 4.4 cubic feet of sand and 8.8 cubic feet of aggregate. It suits a patio slab and other general work.</p>
+    </details>
+    <details>
+      <summary>How many bags of cement do I need for 1 cubic yard of concrete?</summary>
+      <p>About 6 bags of 94 lb cement for a 1:2:4 mix, before waste. A cubic yard is 27 cubic feet finished, so the dry volume is 27 × 1.54 = 41.6 cubic feet. Cement is one seventh of that, about 5.9 cubic feet, which rounds up to 6 bags. Add 5% waste and the count rises to 7 bags.</p>
+    </details>
+    <details>
+      <summary>How much water do I add to a concrete mix?</summary>
+      <p>About half the weight of the cement, a water cement ratio of 0.5 by weight. For 2.2 cubic feet of cement, which weighs 206.8 lb, that is 103.4 lb of water, or about 12.4 gallons. Add the water a little at a time and stop when the mix holds together, too much water weakens the set concrete.</p>
+    </details>
+    <details>
+      <summary>What mix ratio should I use for a driveway?</summary>
+      <p>A 1 to 1.5 to 3 mix, known as M20, is the usual choice for a driveway, because it is stronger than the 1:2:4 general mix and stands up to vehicles. For a patio slab, the 1:2:4 mix is enough. For anything structural, order ready mix to a specified strength instead of mixing on site.</p>
+    </details>
+    <details>
+      <summary>What is the difference between concrete and mortar?</summary>
+      <p>Concrete contains coarse aggregate, stone of about 10 to 20 mm, as well as cement, sand and water, and it is used for slabs, footings and driveways. Mortar contains no coarse aggregate, only cement, sand and water, and it is used to bond bricks and blocks and to point joints.</p>
+    </details>
+  </section>
+
+  <section class="related">
+    <h2>Related calculators and guides</h2>
+    <ul>
+      <li><a href="/concrete-calculator/">Concrete Calculator</a> . Work out the volume and the bag count for a slab, a footing or a column.</li>
+      <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a> . Mortar vs concrete, and the mixes used in brickwork.</li>
+      <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a> . Convert any volume into the unit suppliers sell in.</li>
+      <li><a href="/guides/concrete-cost/">Concrete Cost Guide</a> . Typical prices per cubic yard and per square foot, with delivery fees.</li>
+    </ul>
+  </section>
+  <p class="notice">All calculations are estimates. Mix ratios, bag weights and water needs vary by maker and region, always confirm quantities with your supplier before ordering.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <strong>BrickWise</strong>
+      <p>Free masonry and materials calculators for builders, DIYers and
+      homeowners. Work out what you need before you buy it.</p>
+    </div>
+    <div class="footer-col">
+      <strong>Calculators</strong>
+      <ul>
+        <li><a href="/brick-calculator/">Brick Calculator</a></li>
+        <li><a href="/gravel-calculator/">Gravel Calculator</a></li>
+        <li><a href="/mulch-calculator/">Mulch Calculator</a></li>
+        <li><a href="/cubic-yard-calculator/">Cubic Yard Calculator</a></li>
+        <li><a href="/stair-calculator/">Stair Calculator</a></li>
+        <li><a href="/mortar-calculator/">Mortar Calculator</a></li>
+        <li><a href="/concrete-block-calculator/">Concrete Block Calculator</a></li>
+        <li><a href="/retaining-wall-calculator/">Retaining Wall Calculator</a></li>
+        <li><a href="/paver-calculator/">Paver Calculator</a></li>
+        <li><a href="/brick-veneer-calculator/">Brick Veneer Calculator</a></li>
+        <li><a href="/repointing-calculator/">Repointing Calculator</a></li>
+        <li><a href="/chimney-calculator/">Chimney Calculator</a></li>
+        <li><a href="/courses-planner/">Courses Planner</a></li>
+        <li><a href="/combined-brick-calculator/">Combined Brick Calculator</a></li>
+        <li><a href="/concrete-calculator/">Concrete Calculator</a></li>
+        <li><a href="/rebar-calculator/">Rebar Calculator</a></li>
+        <li><a href="/asphalt-calculator/">Asphalt Calculator</a></li>
+        <li><a href="/sand-calculator/">Sand Calculator</a></li>
+        <li><a href="/stone-veneer-calculator/">Stone Veneer Calculator</a></li>
+        <li><a href="/concrete-weight-calculator/">Concrete Weight Calculator</a></li>
+        <li><a href="/stucco-calculator/">Stucco Calculator</a></li>
+        <li><a href="/sonotube-calculator/">Sonotube Calculator</a></li>
+        <li><a href="/concrete-mix-calculator/">Concrete Mix Calculator</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Guides</strong>
+      <ul>
+        <li><a href="/guides/how-many-bricks-per-square-foot/">How Many Bricks per Square Foot?</a></li>
+        <li><a href="/guides/brick-sizes-by-country/">Brick Sizes by Country</a></li>
+        <li><a href="/guides/how-to-calculate-bricks-for-a-wall/">How to Calculate Bricks for a Wall</a></li>
+        <li><a href="/guides/mortar-mix-ratios/">Mortar Mix Ratios</a></li>
+        <li><a href="/guides/how-much-gravel-for-a-driveway/">How Much Gravel for a Driveway?</a></li>
+        <li><a href="/guides/mulch-depth-guide/">Mulch Depth Guide</a></li>
+        <li><a href="/guides/cubic-yard-conversions/">Cubic Yard Conversions</a></li>
+        <li><a href="/guides/stair-rise-and-run-rules/">Stair Rise and Run Rules</a></li>
+        <li><a href="/guides/what-1000-bricks-cost/">What Do 1,000 Bricks Cost?</a></li>
+        <li><a href="/guides/brick-wall-cost-guide/">Brick Wall Cost Guide</a></li>
+        <li><a href="/guides/how-many-bricks-in-a-pallet/">How Many Bricks in a Pallet?</a></li>
+        <li><a href="/guides/brick-bond-patterns/">Brick Bond Patterns</a></li>
+        <li><a href="/guides/how-many-concrete-blocks/">How Many Concrete Blocks Do I Need?</a></li>
+        <li><a href="/guides/brick-veneer-guide/">Brick Veneer Guide</a></li>
+        <li><a href="/guides/how-many-bricks-chimney-fireplace/">How Many Bricks for a Chimney, Fireplace &amp; Fire Pit?</a></li>
+        <li><a href="/guides/how-much-mortar-per-1000-bricks/">How Much Mortar per 1,000 Bricks?</a></li>
+        <li><a href="/guides/how-many-retaining-wall-blocks/">How Many Retaining Wall Blocks Do I Need?</a></li>
+        <li><a href="/guides/how-many-pavers-for-a-patio/">How Many Pavers for a Patio?</a></li>
+        <li><a href="/guides/brick-types-explained/">Brick Types Explained</a></li>
+        <li><a href="/guides/how-to-build-a-brick-wall/">How to Build a Brick Wall</a></li>
+        <li><a href="/guides/repointing-guide/">How to Repoint Brickwork</a></li>
+        <li><a href="/guides/brick-wall-footing-guide/">Brick Wall Footing Guide</a></li>
+        <li><a href="/guides/which-sand-for-mortar-and-paving/">Which Sand for Mortar and Paving?</a></li>
+        <li><a href="/guides/lintel-guide/">Lintel Guide</a></li>
+        <li><a href="/guides/stone-veneer-guide/">Stone Veneer Guide</a></li>
+        <li><a href="/guides/how-much-sand-for-a-patio/">How Much Sand for a Patio?</a></li>
+        <li><a href="/guides/common-brick-calculator-mistakes/">Common Brick Calculator Mistakes</a></li>
+        <li><a href="/guides/how-many-bricks-for-a-house/">How Many Bricks for a House?</a></li>
+        <li><a href="/guides/how-to-lay-a-paver-patio/">How to Lay a Paver Patio</a></li>
+        <li><a href="/guides/retaining-wall-cost/">Retaining Wall Cost Guide</a></li>
+        <li><a href="/guides/concrete-slab-cost/">Concrete Slab Cost Guide</a></li>
+        <li><a href="/guides/asphalt-driveway-cost/">Asphalt Driveway Cost Guide</a></li>
+        <li><a href="/guides/how-to-mix-mortar/">How to Mix Mortar</a></li>
+        <li><a href="/guides/brick-mailbox/">Brick Mailbox &amp; Brick Steps</a></li>
+        <li><a href="/guides/stucco-mix-and-coverage-guide/">Stucco Mix &amp; Coverage Guide</a></li>
+        <li><a href="/guides/sonotube-footing-guide/">Sonotube Footing Size Guide</a></li>
+        <li><a href="/guides/concrete-slab-weight-guide/">Concrete Slab Weight &amp; Dumpster Guide</a></li>
+        <li><a href="/guides/brick-course-height-chart/">Brick Course Height Chart</a></li>
+        <li><a href="/guides/concrete-cost/">Concrete Cost Guide</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <strong>Site</strong>
+      <ul>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-base">© 2026 BrickWise. All calculations are estimates, always confirm
+  quantities with your supplier before ordering.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var DRY_FACTOR = 1.54;
+  var CEMENT_LB_PER_CUFT = 94;
+  var WATER_CEMENT_RATIO = 0.5;
+  var WATER_LB_PER_GAL = 8.34;
+  var CUFT_PER_BAG = 1;
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function readNum(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v > 0) ? v : fallback;
+  }
+
+  function readParts(id, fallback) {
+    var v = parseFloat($(id).value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+
+  function getParts() {
+    var ratio = $("ratio").value || "1:2:4";
+    if (ratio === "custom") {
+      var c = readParts("customCement", 1);
+      var s = readParts("customSand", 2);
+      var a = readParts("customAggregate", 4);
+      if (c + s + a <= 0) return { c: 1, s: 2, a: 4 };
+      return { c: c, s: s, a: a };
+    }
+    var bits = ratio.split(":");
+    return { c: parseFloat(bits[0]), s: parseFloat(bits[1]), a: parseFloat(bits[2]) };
+  }
+
+  function calc() {
+    var finished = readNum("volume", 10);
+    var wastePct = parseFloat($("waste").value);
+    if (!isFinite(wastePct) || wastePct < 0) wastePct = 5;
+    if (wastePct > 50) wastePct = 50;
+    var parts = getParts();
+    var total = parts.c + parts.s + parts.a;
+
+    var wetCuFt = finished * (1 + wastePct / 100);
+    var dryCuFt = wetCuFt * DRY_FACTOR;
+    var cementCuFt = dryCuFt * parts.c / total;
+    var sandCuFt = dryCuFt * parts.s / total;
+    var aggCuFt = dryCuFt * parts.a / total;
+    var bags = Math.ceil(cementCuFt / CUFT_PER_BAG);
+    var cementLb = cementCuFt * CEMENT_LB_PER_CUFT;
+    var waterGal = cementLb * WATER_CEMENT_RATIO / WATER_LB_PER_GAL;
+
+    $("outDryVolume").textContent = dryCuFt.toFixed(1) + " cu ft";
+    $("outDryVolumeSub").textContent = "dry volume, from " + wetCuFt.toFixed(1) +
+      " cu ft finished with " + wastePct + "% waste";
+    $("outVolumeWithWaste").textContent = wetCuFt.toFixed(1) + " cu ft";
+    $("outCement").textContent = cementCuFt.toFixed(1) + " cu ft";
+    $("outBags").textContent = bags + (bags === 1 ? " bag" : " bags");
+    $("outSand").textContent = sandCuFt.toFixed(1) + " cu ft";
+    $("outAggregate").textContent = aggCuFt.toFixed(1) + " cu ft";
+    $("outWater").textContent = waterGal.toFixed(1) + " gallons";
+
+    if ($("customFields")) {
+      $("customFields").style.display = ($("ratio").value === "custom") ? "" : "none";
+    }
+  }
+
+  var inputs = ["volume", "ratio", "customCement", "customSand", "customAggregate", "waste"];
+  for (var i = 0; i < inputs.length; i++) {
+    $(inputs[i]).addEventListener("input", calc);
+    $(inputs[i]).addEventListener("change", calc);
+  }
+  calc();
+})();
+</script>
+</body>
+</html>
