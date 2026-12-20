@@ -131,7 +131,7 @@ th { background: var(--sand); }
 .footer-col li { margin-bottom: .25rem; }
 .footer-col a { color: #e9e1d6; text-decoration: none; }
 .footer-col a:hover { text-decoration: underline; }
-.footer-base { text-align: center; font-size: .85rem; color: #b7ada0; padding: 0 1rem 1.2rem; margin: 0; }
+.footer-base { display: flex; justify-content: space-between; gap: .6rem 1.5rem; flex-wrap: wrap; text-align: left; font-size: .85rem; color: #b7ada0; padding: 0 1rem 1.2rem; margin: 0; } .footer-base a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (min-width: 640px) {
   .cards { grid-template-columns: 1fr 1fr; }
