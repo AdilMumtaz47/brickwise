@@ -197,3 +197,14 @@ th { background: var(--sand); }
 @media (min-width: 900px) {
   .cards { grid-template-columns: 1fr 1fr 1fr; }
 }
+
+/* AEO and SXO pass, Dec 27 2026. Focus, tap targets and table safety only. */
+:focus-visible { outline: 3px solid var(--brick); outline-offset: 2px; }
+.site-nav a { padding: .35rem 0; }
+.faq summary { padding: .25rem 0; }
+.table-wrap { -webkit-overflow-scrolling: touch; max-width: 100%; }
+.result-line .value { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover { transform: none; }
+}
