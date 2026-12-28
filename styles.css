@@ -208,3 +208,7 @@ th { background: var(--sand); }
   .card { transition: none; }
   .card:hover { transform: none; }
 }
+
+.hero-visual{margin:1rem 0 1.2rem}.hero-visual img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.trust-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1rem 0}.trust-strip div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem}.trust-strip strong{display:block;color:var(--brick-dark)}
+@media(max-width:680px){.trust-strip{grid-template-columns:1fr}.hero-visual img{border-radius:10px}}
