@@ -218,3 +218,29 @@ th { background: var(--sand); }
 .trust-strip{align-items:start}
 .trust-strip div{color:#3a2b25;padding:.65rem .8rem;line-height:1.35;height:auto}
 .trust-strip strong{margin-bottom:.12rem}
+
+/* Header pass Dec 28 2026. Compact professional menu, logo left, clear name. */
+.site-header{position:sticky;top:0;z-index:50;background:linear-gradient(100deg,#211a17 0%,#33211b 58%,#4a241a 100%);border-bottom:3px solid var(--brick);box-shadow:0 8px 24px rgba(35,32,29,.22)}
+.header-inner{max-width:1180px;padding:.62rem 1rem .58rem;display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem}
+.brand{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:.65rem;align-items:center;margin-right:auto;line-height:1.05}
+.brand-mark{grid-row:1/3;width:44px;height:44px;display:grid;place-items:center;padding:0;border-radius:10px;background:linear-gradient(145deg,#c24a32,#7e2b1d);color:#fff;font-size:1.35rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 5px 14px rgba(0,0,0,.28)}
+.brand-text{font-size:1.58rem;font-weight:900;letter-spacing:.015em;color:#fff}
+.brand-tag{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#efc4b4;white-space:nowrap}
+.site-nav{order:2;width:100%;margin-left:0;display:flex;flex-wrap:nowrap;gap:.42rem;overflow-x:auto;overflow-y:hidden;padding:.08rem .05rem .22rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{flex:0 0 auto;color:#f7efe8;text-decoration:none;font-size:.88rem;font-weight:650;line-height:1;padding:.48rem .68rem;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.07)}
+.site-nav a:hover{background:rgba(255,255,255,.16);color:#fff;text-decoration:none}
+.site-nav a[aria-current="page"]{background:var(--brick);border-color:#d9775f;color:#fff;text-decoration:none;box-shadow:0 4px 12px rgba(168,60,42,.35)}
+@media(max-width:680px){
+  .header-inner{padding:.55rem .8rem .5rem}
+  .brand-mark{width:40px;height:40px;border-radius:9px;font-size:1.22rem}
+  .brand-text{font-size:1.42rem}
+  .brand-tag{font-size:.6rem;letter-spacing:.11em}
+  .site-nav{gap:.36rem}
+  .site-nav a{font-size:.84rem;padding:.44rem .62rem}
+}
+@media(min-width:1100px){
+  .header-inner{flex-wrap:nowrap}
+  .brand{flex:0 0 auto}
+  .site-nav{order:initial;width:auto;flex:1 1 auto;justify-content:flex-start;padding-bottom:.1rem}
+}
